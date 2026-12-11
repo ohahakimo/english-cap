@@ -1,0 +1,124 @@
+import fs from 'fs';
+
+const API_KEY = process.env.GEMINI_API_KEY;
+if (!API_KEY) {
+  console.error('找不到 GEMINI_API_KEY，請確認 GitHub Secrets 已設定！');
+  process.exit(1);
+}
+
+// 1. 讀取現有的題庫（如果還沒有，就建立空的）
+const DATA_FILE = './data.json';
+let allDays = [];
+if (fs.existsSync(DATA_FILE)) {
+  allDays = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
+}
+
+// 2. 計算今天是第幾天、輪到哪個閱讀主題、以及哪些單字已經教過
+const nextDay = allDays.length + 1;
+const topics = ['日常生活', '科學', '動物', '文化', '運動', '科技'];
+const todayTopic = topics[(nextDay - 1) % topics.length];
+const usedWords = allDays.flatMap(d => d.vocab.map(v => v.word));
+
+// 取得台灣日期 (YYYY/MM/DD)
+const todayDate = new Intl.DateTimeFormat('zh-TW', {
+  timeZone: 'Asia/Taipei',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit'
+}).format(new Date());
+
+// 3. 給 Gemini 的出題指令
+const prompt = `
+你是一位親切、用簡單中文教學的台灣國中會考英文家教。
+請為第 ${nextDay} 天生成全新的國中會考英文複習內容，並嚴格回傳合法的 JSON 格式。
+
+規則：
+1. 單字 (vocab)：10 個台灣國中會考 2000 單字，絕對不能與以下已教過的單字重複：${usedWords.slice(-150).join(', ') || '無'}。
+2. 文法 (grammar)：挑一個國中會考必考文法重點，用簡單中文講解，附 3 個例句與翻譯，再出 5 題選擇題（每題 4 選項、正確答案索引 0-3、中文解析，以及 1 題用來給答錯學生練習的類似題）。
+3. 閱讀 (reading)：一篇約 120 字的國中程度英文短文，今日指定主題為「${todayTopic}」，附 5 個生字、全文中文翻譯、3 題閱讀理解選擇題，以及一句話中文重點總結。
+
+請嚴格遵守以下 JSON 結構：
+{
+  "day": ${nextDay},
+  "date": "${todayDate}",
+  "vocab": [
+    {
+      "word": "achieve",
+      "pos": "v.",
+      "kk": "[əˋtʃiv]",
+      "zh": "達成、實現",
+      "example": "If you study hard, you can achieve your goal.",
+      "exampleZh": "如果你努力讀書，你就能達成你的目標。"
+    }
+  ],
+  "grammar": {
+    "title": "文法名稱",
+    "explanation": "簡單好懂的中文規則講解",
+    "examples": [
+      { "en": "英文例句", "zh": "中文翻譯" }
+    ],
+    "quiz": [
+      {
+        "q": "題目（底線用 ____ 表示）",
+        "options": ["選項A", "選項B", "選項C", "選項D"],
+        "answer": 0,
+        "explain": "答錯時的中文解析",
+        "similar": {
+          "q": "答錯後再練一次的類似題",
+          "options": ["選項A", "選項B", "選項C", "選項D"],
+          "answer": 1,
+          "explain": "類似題解析"
+        }
+      }
+    ]
+  },
+  "reading": {
+    "topic": "${todayTopic}",
+    "title": "英文標題",
+    "content": "約 120 字英文短文",
+    "vocab": [
+      { "word": "生字", "pos": "詞性", "kk": "[音標]", "zh": "中文" }
+    ],
+    "translation": "全文中文翻譯",
+    "quiz": [
+      {
+        "q": "閱讀題目",
+        "options": ["選項A", "選項B", "選項C", "選項D"],
+        "answer": 0,
+        "explain": "中文解析"
+      }
+    ],
+    "summary": "一句中文總結文章重點"
+  }
+}
+`;
+
+// 4. 呼叫 Gemini API
+async function run() {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: { responseMimeType: 'application/json' }
+    })
+  });
+
+  if (!res.ok) {
+    throw new Error(`API 錯誤: ${res.status} ${await res.text()}`);
+  }
+
+  const result = await res.json();
+  const text = result.candidates[0].content.parts[0].text;
+  const newDayData = JSON.parse(text);
+
+  allDays.push(newDayData);
+  fs.writeFileSync(DATA_FILE, JSON.stringify(allDays, null, 2), 'utf-8');
+  console.log(`✅ 成功生成第 ${nextDay} 天（主題：${todayTopic}）並寫入 data.json！`);
+}
+
+run().catch(err => {
+  console.error(err);
+  process.exit(1);
+});
