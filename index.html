@@ -250,21 +250,25 @@
       updateBadges();
     }
 
+    let currentAudio = null;
     function speak(text, lang) {
-      if (!('speechSynthesis' in window)) return alert('此瀏覽器不支援語音朗讀');
-      const synth = window.speechSynthesis;
-      synth.cancel();
-      synth.resume();
-      setTimeout(() => {
-        const u = new SpeechSynthesisUtterance(text);
-        const voices = synth.getVoices();
-        const match = voices.find(v => v.lang.replace('_', '-').startsWith(lang))
-                   || voices.find(v => v.lang.startsWith('en'));
-        if (match) u.voice = match;
-        u.lang = match ? match.lang : lang;
-        u.rate = 0.92;
-        synth.speak(u);
-      }, 60);
+      if (currentAudio) {
+        currentAudio.pause();
+        currentAudio = null;
+      }
+      // type=1 為英式發音，type=2 為美式發音
+      const type = lang === 'en-GB' ? 1 : 2;
+      const url = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&type=${type}`;
+      currentAudio = new Audio(url);
+      currentAudio.play().catch(() => {
+        // 若網路音檔無法播放，自動退回瀏覽器內建語音
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(text);
+          u.lang = lang;
+          window.speechSynthesis.speak(u);
+        }
+      });
     }
 
     function speakReading(lang) {
