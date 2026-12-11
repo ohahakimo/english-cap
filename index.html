@@ -672,7 +672,28 @@ function getDateOffset(days) {
       state.doneDays[dayKey].vocab = true;
       saveState();
     }
-
+function checkOneYesterday(prevIdx, qIdx) {
+    const prev = allDays[prevIdx];
+    if (!prev || !prev.vocab[qIdx]) return;
+    const v = prev.vocab[qIdx];
+    const inp = document.getElementById(`y-in-${qIdx}`);
+    const fb = document.getElementById(`y-fb-${qIdx}`);
+    const ans = (inp.value || '').trim().toLowerCase();
+    if (!ans) {
+      fb.innerHTML = '<span style="color:var(--muted);">請先輸入單字再批改喔！</span>';
+      return;
+    }
+    if (ans === v.word.toLowerCase()) {
+      fb.innerHTML = `<span style="color:var(--success); font-weight:700;">✅ 答對了！</span> ${v.word} (${v.zh})`;
+      inp.style.borderColor = 'var(--success)';
+    } else {
+      fb.innerHTML = `<span style="color:var(--error); font-weight:700;">❌ 正確答案是 ${v.word}</span> (${v.zh})`;
+      inp.style.borderColor = 'var(--error)';
+      if (typeof addMistake === 'function') {
+        addMistake('昨日單字', `${v.example.replace(new RegExp(v.word, 'i'), '______')} (${v.zh})`, v.word, `例句翻譯：${v.exampleZh || ''}`);
+      }
+    }
+  }
     function checkYesterday(prevIdx) {
       const prevVocab = allDays[prevIdx].vocab;
       prevVocab.forEach((v, i) => {
@@ -708,21 +729,23 @@ function getDateOffset(days) {
       const yBox = document.getElementById('yesterdayReview');
       if (idx > 0) {
         const prev = allDays[idx - 1];
-        yBox.innerHTML = `
-          <div class="card" style="background:#fffbeb; border-color:#fde68a;">
-            <div class="card-title">🔄 複習昨天（第 ${prev.day} 天）單字填空</div>
-            <button class="btn-outline" onclick="toggleEl('yQuizBody')">展開 / 收合填空測驗</button>
-            <div id="yQuizBody" class="hidden" style="margin-top:12px;">
-              ${prev.vocab.map((v, i) => `
-                <div style="margin-bottom:10px;">
-                  <div style="font-size:14px;">${i + 1}.${v.example.replace(new RegExp(v.word, 'i'), '______')} <span style="color:var(--muted);">(${v.zh})</span></div>
-                  <input id="y-in-${i}" class="input-blank" placeholder="請拼出英文單字..." />
-                  <div id="y-fb-${i}" style="font-size:13px;"></div>
-                </div>
-              `).join('')}
-              <button class="btn-primary" onclick="checkYesterday(${idx - 1})">批改昨日單字</button>
+yBox.innerHTML = `
+      <div class="card" style="background:#fffbeb; border-color:#fde68a;">
+        <div class="card-title">🔄 複習昨天（第 ${prev.day} 天）單字填空</div>
+        <button class="btn-outline" onclick="toggleEl('yQuizBody')">展開 / 收合填空測驗</button>
+        <div id="yQuizBody" class="hidden" style="margin-top:12px;">
+          ${prev.vocab.map((v, i) => `
+            <div style="margin-bottom:12px;">
+              <div style="font-size:14px; margin-bottom:4px;">${i + 1}. ${v.example.replace(new RegExp(v.word, 'i'), '______')} <span style="color:var(--muted);">(${v.zh})</span></div>
+              <div style="display:flex; gap:8px; align-items:center;">
+                <input id="y-in-${i}" class="input-blank" style="flex:1; margin:0;" placeholder="請拼出英文單字..." onkeydown="if(event.key==='Enter') checkOneYesterday(${idx - 1}, ${i})" />
+                <button class="btn-primary" style="padding:8px 14px; white-space:nowrap;" onclick="checkOneYesterday(${idx - 1}, ${i})">批改</button>
+              </div>
+              <div id="y-fb-${i}" style="font-size:13px; margin-top:4px;"></div>
             </div>
-          </div>`;
+          `).join('')}
+        </div>
+      </div>`;
       } else {
         yBox.innerHTML = '';
       }
