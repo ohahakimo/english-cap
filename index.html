@@ -264,7 +264,7 @@
 
     const CLOUD_SYNC_URL = 'https://script.google.com/macros/s/AKfycbwpbl8LMy224s-LVonQJOJY1sLsFRL3eWxyBJs8hHhVajwmn7i1teOPcLIRqp7Tm5ldrg/exec';
 
-let syncKey = localStorage.getItem('cap_english_sync_key') || '';
+let syncKey = (localStorage.getItem('cap_english_sync_key') || '').trim().toUpperCase();
 
     function updateSyncBtn() {
       const btn = document.getElementById('syncKeyBtn');
@@ -276,7 +276,7 @@ let syncKey = localStorage.getItem('cap_english_sync_key') || '';
       const input = prompt('請輸入你的個人同步代號（留空代表登出雲端同步）：', syncKey);
       if (input === null) return;
       const oldKey = syncKey;
-      const newKey = input.trim();
+      const newKey = input.trim().toUpperCase();
       if (newKey === oldKey) return;
 
       syncKey = newKey;
