@@ -767,18 +767,18 @@ yBox.innerHTML = `
       document.getElementById('vocabList').innerHTML = d.vocab.map((v, i) => `
         <div class="card">
 <div class="vocab-top">
-          <div style="display:flex; align-items:baseline; flex-wrap:wrap; gap:8px;">
-            <div>
-              <span style="color:var(--muted); font-size:13px; margin-right:6px;">${i + 1}</span>
-              <span class="vocab-word">${v.word}</span>
-            </div>
-            <span class="pos-tag">${v.pos}</span>
-            <span class="kk">${v.kk}</span>
+          <div>
+            <span style="color:var(--muted); font-size:13px; margin-right:6px;">${i + 1}</span>
+            <span class="vocab-word">${v.word}</span>
           </div>
           <div class="audio-btns">
             <button class="btn-outline" onclick="speak('${v.word.replace(/'/g, "\\'")}', 'en-GB')">🔊 英式</button>
             <button class="btn-outline" onclick="speak('${v.word.replace(/'/g, "\\'")}', 'en-US')">🔊 美式</button>
           </div>
+        </div>
+        <div class="vocab-meta">
+          <span class="pos-tag">${v.pos}</span>
+          <span class="kk">${v.kk}</span>
         </div>
           <button class="btn-reveal" onclick="revealWord('${v.word.replace(/'/g, "\\'")}', ${i})">👁️ 先想一想，再看意思</button>
 <div id="v-ans-${i}" class="vocab-answer hidden">
