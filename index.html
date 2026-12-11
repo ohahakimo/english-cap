@@ -304,7 +304,17 @@
     let currentIndex = 0;
     let grammarAnswers = {};
     let readingAnswers = {};
-    let state = JSON.parse(localStorage.getItem('cap_english_state') || '{"learnedWords":[],"doneDays":{},"mistakes":[]}');
+    let rawState = {};
+    try {
+      rawState = JSON.parse(localStorage.getItem('cap_english_state') || '{}') || {};
+    } catch (e) {
+      rawState = {};
+    }
+    let state = {
+      learnedWords: Array.isArray(rawState.learnedWords) ? rawState.learnedWords : [],
+      doneDays: rawState.doneDays && typeof rawState.doneDays === 'object' ? rawState.doneDays : {},
+      mistakes: Array.isArray(rawState.mistakes) ? rawState.mistakes : []
+    };
 
     const CLOUD_SYNC_URL = 'https://script.google.com/macros/s/AKfycbwpbl8LMy224s-LVonQJOJY1sLsFRL3eWxyBJs8hHhVajwmn7i1teOPcLIRqp7Tm5ldrg/exec';
 
@@ -366,7 +376,7 @@ function resetProgress() {
 
       const isSwitching = Boolean(oldKey);
       if (isSwitching) {
-        state = { doneDays: {} };
+        state = { learnedWords: [], doneDays: {}, mistakes: [] };
         localStorage.setItem('cap_english_state', JSON.stringify(state));
         if (typeof updateBadges === 'function') updateBadges();
         if (typeof renderSmartReview === 'function') renderSmartReview();
@@ -385,7 +395,7 @@ function resetProgress() {
         const cloudData = await res.json();
         if (cloudData && Object.keys(cloudData).length > 0) {
           // 以雲端紀錄完整覆蓋，不殘留上一個使用者的本機資料
-          state = { doneDays: {}, ...cloudData };
+          state = { learnedWords: [], doneDays: {}, mistakes: [], ...cloudData };
           localStorage.setItem('cap_english_state', JSON.stringify(state));
           if (typeof updateBadges === 'function') updateBadges();
           if (typeof renderSmartReview === 'function') renderSmartReview();
@@ -393,7 +403,8 @@ function resetProgress() {
           if (isManual) alert(`✅ 已成功載入「${syncKey}」的雲端學習紀錄！`);
         } else if (isManual) {
           // 從別人帳號切換到全新代號時建立空白存檔；若是原本未同步的訪客首次綁定，則保留目前進度上傳
-          if (isSwitching) state = { doneDays: {} };
+          if (isSwitching) state = { learnedWords: [], doneDays: {}, mistakes: [] };
+```[cite: 16]
           syncToCloud();
           alert(`✅ 已為「${syncKey}」建立全新專屬雲端存檔！`);
         }
