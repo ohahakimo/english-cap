@@ -145,6 +145,34 @@
     .status-hint { font-size: 12px; color: var(--muted); margin-top: 6px; }
     .review-panel { border-left: 4px solid var(--primary); background: #f8fafc; }
     .review-item { padding: 10px; background: #fff; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 8px; }
+    .sync-modal-backdrop {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55);
+      display: flex; align-items: center; justify-content: center;
+      z-index: 9999; padding: 16px; backdrop-filter: blur(2px);
+    }
+    .sync-modal-backdrop.hidden { display: none; }
+    .sync-modal-box {
+      background: #ffffff; color: #1e293b; width: 100%; max-width: 360px;
+      border-radius: 16px; padding: 24px; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+      text-align: left;
+    }
+    .sync-modal-title { font-size: 18px; font-weight: 700; margin: 0 0 8px; }
+    .sync-modal-desc { font-size: 14px; color: #64748b; margin: 0 0 16px; line-height: 1.5; }
+    .sync-modal-input {
+      width: 100%; box-sizing: border-box; padding: 10px 12px; font-size: 16px;
+      border: 2px solid #cbd5e1; border-radius: 10px; outline: none; margin-bottom: 18px;
+    }
+    .sync-modal-input:focus { border-color: var(--primary, #2563eb); }
+    .sync-modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+    .sync-btn-cancel {
+      padding: 8px 16px; border-radius: 8px; border: 1px solid #cbd5e1;
+      background: #f8fafc; color: #475569; font-size: 14px; cursor: pointer;
+    }
+    .sync-btn-confirm {
+      padding: 8px 18px; border-radius: 8px; border: none;
+      background: var(--primary, #2563eb); color: #ffffff; font-size: 14px;
+      font-weight: 600; cursor: pointer;
+    }
   </style>
 </head>
 <body>
@@ -254,7 +282,18 @@
       </div>
     </div>
   </div>
-
+<div id="syncModal" class="sync-modal-backdrop hidden">
+    <div class="sync-modal-box">
+      <h3 class="sync-modal-title">🔑 登入個人學習紀錄</h3>
+      <p class="sync-modal-desc">請輸入你的專屬同步代號（中英文皆可，不分大小寫；留空代表取消雲端同步）：</p>
+      <input id="syncKeyInput" class="sync-modal-input" type="text" placeholder="例如：KILLUA 或 小明01"
+             onkeydown="if(event.key==='Enter') confirmSyncKey()">
+      <div class="sync-modal-actions">
+        <button class="sync-btn-cancel" onclick="closeSyncModal()">稍後再說</button>
+        <button class="sync-btn-confirm" onclick="confirmSyncKey()">確定同步</button>
+      </div>
+    </div>
+  </div>
   <script>
     let allDays = [];
     let currentIndex = 0;
@@ -272,18 +311,32 @@ let syncKey = (localStorage.getItem('cap_english_sync_key') || '').trim().toUppe
       btn.textContent = syncKey ? `🔑 ${syncKey}` : '🔑 未同步';
     }
 
-    function setSyncKey() {
-      const input = prompt('歡迎回來！請輸入你的英文學習代號：\n（首次使用請自訂一組中英文代號）', syncKey);
-      if (input === null) return;
+function setSyncKey() {
+      const modal = document.getElementById('syncModal');
+      const input = document.getElementById('syncKeyInput');
+      if (!modal || !input) return;
+      input.value = syncKey;
+      modal.classList.remove('hidden');
+      setTimeout(() => { input.focus(); input.select(); }, 50);
+    }
+
+    function closeSyncModal() {
+      const modal = document.getElementById('syncModal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    function confirmSyncKey() {
+      const input = document.getElementById('syncKeyInput');
+      if (!input) return;
       const oldKey = syncKey;
-      const newKey = input.trim().toUpperCase();
+      const newKey = input.value.trim().toUpperCase();
+      closeSyncModal();
       if (newKey === oldKey) return;
 
       syncKey = newKey;
       localStorage.setItem('cap_english_sync_key', syncKey);
       updateSyncBtn();
 
-      // 若原本有登入其他代號，切換或登出時先清空本機暫存，避免把前一個人的進度混進去
       const isSwitching = Boolean(oldKey);
       if (isSwitching) {
         state = { doneDays: {} };
