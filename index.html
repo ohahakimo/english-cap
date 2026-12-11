@@ -488,7 +488,7 @@ function getDateOffset(days) {
     function buildStatusButtons(idx, word) {
       const rec = (state.vocabProgress || {})[word];
       const cur = rec ? rec.status : '';
-const scheduleNote = '📌 複習期程：🔴 排入今日加強複習｜🟡 3天後複習｜🟢 30天後抽考';
+const scheduleNote = '📌 複習期程：🔴 排入今日智慧複習區｜🟡 3天後複習｜🟢 30天後抽考';
   const info = rec
     ? (cur === 'hard' && rec.nextReview <= getDateOffset(0)
       ? `⚡ 已排入下方「智慧複習區」立即加強<div style="margin-top:3px; opacity:0.85;">${scheduleNote}</div>`
