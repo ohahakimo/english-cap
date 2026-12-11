@@ -520,4 +520,37 @@
           fb.innerHTML = `<div class="explain-box">❌ 答錯囉！正確答案是 <strong>${q.options[q.answer]}</strong>。<br>${q.explain}</div>`;
         }
       });
-      const sumBox = document.getElement
+const sumBox = document.getElementById('readingSummary');
+      sumBox.textContent = `💡 一句話重點總結：${r.summary}`;
+      sumBox.classList.remove('hidden');
+      const dayKey = 'd' + allDays[currentIndex].day;
+      state.doneDays[dayKey] = state.doneDays[dayKey] || {};
+      state.doneDays[dayKey].reading = true;
+      saveState();
+    }
+
+    async function init() {
+      try {
+        const res = await fetch('./data.json?t=' + Date.now());
+        if (!res.ok) throw new Error('尚未生成 data.json');
+        const raw = await res.json();
+        allDays = Array.isArray(raw) ? raw : [raw];
+        if (!allDays.length) throw new Error('題庫為空');
+        const sel = document.getElementById('daySelect');
+        sel.innerHTML = allDays.map((d, i) => `<option value="${i}">第 ${d.day} 天 (${d.date || ''})</option>`).join('');
+        sel.value = allDays.length - 1;
+        sel.onchange = () => renderDay(Number(sel.value));
+        document.getElementById('loading').classList.add('hidden');
+        document.getElementById('app').classList.remove('hidden');
+        renderDay(allDays.length - 1);
+      } catch (e) {
+        document.getElementById('loading').innerHTML = `
+          <div style="font-size:16px; font-weight:700; color:var(--primary); margin-bottom:8px;">⏳ 題庫尚未生成</div>
+          <div style="font-size:14px;">請先到 GitHub 的 <strong>Actions → 每日自動生成會考英文 → Run workflow</strong> 執行一次，等出現綠色勾勾後再重新整理這個網頁！</div>
+        `;
+      }
+    }
+    init();
+  </script>
+</body>
+</html>
