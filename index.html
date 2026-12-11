@@ -205,8 +205,8 @@
         <div id="yesterdayReview"></div>
         <div class="section-header">🔤 今日新單字（10 個）</div>
         <div class="section-desc">國中會考 2000 單字範圍。先遮住意思自己想，想好再對照，記得點發音聽一聽。</div>
-        <div id="smartReviewBox"></div>
         <div id="vocabList"></div>
+        <div id="smartReviewBox"></div>
       </div>
 
       <!-- 文法分頁 -->
@@ -318,7 +318,7 @@ function getDateOffset(days) {
       const cur = rec ? rec.status : '';
       const info = rec
         ? (cur === 'hard' && rec.nextReview <= getDateOffset(0)
-            ? '⚡ 已排入上方「智慧複習區」立即加強'
+            ? '⚡ 已排入下方「智慧複習區」立即加強'
             : `📅 下次複習日期：${rec.nextReview}`)
         : '點選下方按鈕記錄你的熟悉度';
       return `
