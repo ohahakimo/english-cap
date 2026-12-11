@@ -310,7 +310,7 @@ function getDateOffset(days) {
     const STATUS_CONFIG = {
       hard:     { days: 0 }, // 還不會：立即排入今日加強複習
       review:   { days: 3 }, // 還要再複習：3 天後複習
-      mastered: { days: 7 }  // 已經學會：7 天後抽考
+      mastered: { days: 30 }  // 已經學會：30 天後抽考
     };
 
     function buildStatusButtons(idx, word) {
@@ -415,7 +415,7 @@ function getDateOffset(days) {
                      <div class="status-btns" style="margin-top:8px;">
                        <button class="status-btn" onclick="updateReviewWord('${enc}', 'hard')">🔴 明天再考</button>
                        <button class="status-btn" onclick="updateReviewWord('${enc}', 'review')">🟡 3天後複習</button>
-                       <button class="status-btn" onclick="updateReviewWord('${enc}', 'mastered')">🟢 7天後複習</button>
+                       <button class="status-btn" onclick="updateReviewWord('${enc}', 'mastered')">🟢 30天後複習</button>
                      </div>
                    </div>
                  `;
