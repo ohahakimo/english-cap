@@ -670,7 +670,7 @@ function getDateOffset(days) {
       readingAnswers = {};
       const d = allDays[idx];
 
-      document.getElementById('dateLine').textContent = d.date || '';
+      document.getElementById('dateLine').textContent = '';
       document.getElementById('dayNum').textContent = `第 ${d.day} 天`;
       document.getElementById('taskGrammarTitle').textContent = `文法：${d.grammar.title}`;
       document.getElementById('taskReadingTitle').textContent = `短文閱讀：${d.reading.topic}`;
@@ -867,7 +867,7 @@ const sumBox = document.getElementById('readingSummary');
         allDays = Array.isArray(raw) ? raw : [raw];
         if (!allDays.length) throw new Error('題庫為空');
         const sel = document.getElementById('daySelect');
-        sel.innerHTML = allDays.map((d, i) => `<option value="${i}">第 ${d.day} 天 (${d.date || ''})</option>`).join('');
+        sel.innerHTML = allDays.map((d, i) => `<option value="${i}">第 ${d.day} 天</option>`).join('');
         sel.value = allDays.length - 1;
         sel.onchange = () => renderDay(Number(sel.value));
         document.getElementById('loading').classList.add('hidden');
