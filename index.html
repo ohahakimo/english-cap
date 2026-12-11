@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
+  <meta name="referrer" content="no-referrer">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>會考英文複習</title>
@@ -253,22 +254,29 @@
     let currentAudio = null;
     function speak(text, lang) {
       if (currentAudio) {
+        currentAudio.onended = null;
         currentAudio.pause();
         currentAudio = null;
       }
-      // type=1 為英式發音，type=2 為美式發音
-      const type = lang === 'en-GB' ? 1 : 2;
-      const url = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&type=${type}`;
-      currentAudio = new Audio(url);
-      currentAudio.play().catch(() => {
-        // 若網路音檔無法播放，自動退回瀏覽器內建語音
-        if ('speechSynthesis' in window) {
-          window.speechSynthesis.cancel();
-          const u = new SpeechSynthesisUtterance(text);
-          u.lang = lang;
-          window.speechSynthesis.speak(u);
-        }
-      });
+      // 依標點自動分段，讓單字、例句與長篇閱讀都能流暢朗讀
+      const chunks = text.match(/[^.!?]+[.!?]*/g) || [text];
+      let idx = 0;
+      function playNext() {
+        if (idx >= chunks.length) return;
+        const part = chunks[idx++].trim();
+        if (!part) return playNext();
+        const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${lang}&q=${encodeURIComponent(part)}`;
+        currentAudio = new Audio(url);
+        currentAudio.onended = playNext;
+        currentAudio.play().catch(() => {
+          // 若 Google 語音暫時無回應，自動改用有道發音備援
+          const type = lang === 'en-GB' ? 1 : 2;
+          currentAudio = new Audio(`https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(part)}&type=${type}`);
+          currentAudio.onended = playNext;
+          currentAudio.play().catch(() => {});
+        });
+      }
+      playNext();
     }
 
     function speakReading(lang) {
