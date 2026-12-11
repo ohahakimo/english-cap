@@ -273,7 +273,7 @@ let syncKey = (localStorage.getItem('cap_english_sync_key') || '').trim().toUppe
     }
 
     function setSyncKey() {
-      const input = prompt('請輸入你的個人同步代號（留空代表登出雲端同步）：', syncKey);
+      const input = prompt('歡迎回來！請輸入你的英文學習代號：\n（首次使用請自訂一組中英文代號）', syncKey);
       if (input === null) return;
       const oldKey = syncKey;
       const newKey = input.trim().toUpperCase();
