@@ -413,10 +413,14 @@
             <span class="kk">${v.kk}</span>
           </div>
           <button class="btn-reveal" onclick="revealWord('${v.word.replace(/'/g, "\\'")}', ${i})">👁️ 先想一想，再看意思</button>
-          <div id="v-ans-${i}" class="vocab-answer hidden">
+<div id="v-ans-${i}" class="vocab-answer hidden">
             <div class="vocab-zh">${v.zh}</div>
-            <div class="vocab-ex">${v.example}</div>
+            <div class="vocab-ex">1. ${v.example}</div>
             <div class="vocab-ex-zh">${v.exampleZh}</div>
+            ${v.example2 ? `
+              <div class="vocab-ex" style="margin-top:8px;">2. ${v.example2}</div>
+              <div class="vocab-ex-zh">${v.example2Zh || ''}</div>
+            ` : ''}
           </div>
         </div>
       `).join('');
