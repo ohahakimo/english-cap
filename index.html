@@ -686,12 +686,23 @@ function checkOneYesterday(prevIdx, qIdx) {
     if (ans === v.word.toLowerCase()) {
       fb.innerHTML = `<span style="color:var(--success); font-weight:700;">✅ 答對了！</span> ${v.word} (${v.zh})`;
       inp.style.borderColor = 'var(--success)';
-    } else {
+} else {
       fb.innerHTML = `<span style="color:var(--error); font-weight:700;">❌ 正確答案是 ${v.word}</span> (${v.zh})`;
       inp.style.borderColor = 'var(--error)';
       if (typeof addMistake === 'function') {
         addMistake('昨日單字', `${v.example.replace(new RegExp(v.word, 'i'), '______')} (${v.zh})`, v.word, `例句翻譯：${v.exampleZh || ''}`);
       }
+      state.vocabProgress = state.vocabProgress || {};
+      state.vocabProgress[v.word] = {
+        word: v.word,
+        pos: v.pos || '',
+        kk: v.kk || '',
+        zh: v.zh || '',
+        status: 'hard',
+        nextReview: getDateOffset(0)
+      };
+      saveState();
+      if (typeof renderSmartReview === 'function') renderSmartReview();
     }
   }
     function checkYesterday(prevIdx) {
