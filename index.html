@@ -180,6 +180,7 @@
     <h1>國中會考英文複習</h1>
     <select id="daySelect" class="day-select"></select>
     <button id="syncKeyBtn" class="btn-outline" onclick="setSyncKey()" style="font-size:12px; padding:4px 8px; margin-left:6px;">🔑 未同步</button>
+    <button id="resetBtn" class="btn-outline" onclick="resetProgress()" style="font-size:12px; padding:4px 8px; margin-left:6px; color:#dc2626; border-color:#fca5a5;">🗑️ 進度刪掉，重新開始</button>
   </div>
 
   <div class="container">
@@ -327,6 +328,28 @@ function setSyncKey() {
       if (modal) modal.classList.add('hidden');
     }
 
+function resetProgress() {
+      const targetName = syncKey ? `「${syncKey}」` : '目前的本機';
+      const ok = confirm(`⚠️ 確定要洗掉 ${targetName} 的所有學習歷程（含單字、錯題與完成天數），從第 1 天重新開始嗎？\n\n此動作無法復原喔！`);
+      if (!ok) return;
+
+      state = { learnedWords: [], doneDays: {}, mistakes: [] };
+      grammarAnswers = {};
+      readingAnswers = {};
+      localStorage.setItem('cap_english_state', JSON.stringify(state));
+
+      currentIndex = 0;
+      const sel = document.getElementById('daySelect');
+      if (sel) sel.value = 0;
+
+      if (typeof updateBadges === 'function') updateBadges();
+      if (typeof renderSmartReview === 'function') renderSmartReview();
+      if (typeof renderDay === 'function' && allDays.length) renderDay(0);
+
+      if (syncKey) syncToCloud();
+      alert(`🔥 已清空 ${targetName} 的所有紀錄，從第 1 天重新挑戰！`);
+    }
+    
     function confirmSyncKey() {
       const input = document.getElementById('syncKeyInput');
       if (!input) return;
