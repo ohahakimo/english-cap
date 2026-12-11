@@ -404,7 +404,7 @@ function resetProgress() {
         } else if (isManual) {
           // 從別人帳號切換到全新代號時建立空白存檔；若是原本未同步的訪客首次綁定，則保留目前進度上傳
           if (isSwitching) state = { learnedWords: [], doneDays: {}, mistakes: [] };
-```[cite: 16]
+
           syncToCloud();
           alert(`✅ 已為「${syncKey}」建立全新專屬雲端存檔！`);
         }
