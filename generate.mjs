@@ -48,7 +48,7 @@ const prompt = `
       "kk": "[əˋtʃiv]",
       "zh": "達成、實現",
       "example": "If you study hard, you can achieve your goal.",
-      "exampleZh": "如果你努力讀書，你就能達成你的目標。"
+      "exampleZh": "如果你努力讀書，你就能達成你的目標。",
       "example2": "She worked very hard to achieve her dream.",
       "example2Zh": "她非常努力工作以實現她的夢想。"
     }
