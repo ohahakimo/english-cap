@@ -795,8 +795,9 @@ const sumBox = document.getElementById('readingSummary');
         document.getElementById('loading').classList.add('hidden');
         document.getElementById('app').classList.remove('hidden');
         renderDay(allDays.length - 1);
-        updateSyncBtn();
-        loadFromCloud();
+      updateSyncBtn();
+      if (syncKey) loadFromCloud();
+      setTimeout(setSyncKey, 300);
       } catch (e) {
         document.getElementById('loading').innerHTML = `
           <div style="font-size:16px; font-weight:700; color:var(--primary); margin-bottom:8px;">⏳ 題庫尚未生成</div>
