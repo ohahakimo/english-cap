@@ -288,5 +288,315 @@
       ],
       "summary": "愛咪分享了他忙碌又充實的週二日常，包含早起上學、喜愛的科目、課後活動以及幫忙家務。"
     }
+  },
+  {
+    "day": 2,
+    "date": "2026/12/11",
+    "vocab": [
+      {
+        "word": "allow",
+        "pos": "v.",
+        "kk": "[əˋlaʊ]",
+        "zh": "允許、准許",
+        "example": "My parents don't allow me to play video games on weekdays.",
+        "exampleZh": "我父母不允許我在平日打電動。",
+        "example2": "Dogs are not allowed in this restaurant.",
+        "example2Zh": "這間餐廳不允許帶狗進入。"
+      },
+      {
+        "word": "boring",
+        "pos": "adj.",
+        "kk": "[ˋbɔrɪŋ]",
+        "zh": "無聊的",
+        "example": "I think this movie is too boring to watch.",
+        "exampleZh": "我覺得這部電影太無聊了，看不下去。",
+        "example2": "Listening to long speeches can be quite boring.",
+        "example2Zh": "聽長篇大論的演講可能會相當無聊。"
+      },
+      {
+        "word": "climate",
+        "pos": "n.",
+        "kk": "[ˋklaɪmɪt]",
+        "zh": "氣候",
+        "example": "The climate in Taiwan is warm and wet.",
+        "exampleZh": "台灣的氣候溫暖而潮濕。",
+        "example2": "Climate change is a big problem for the whole world.",
+        "example2Zh": "氣候變遷對全世界來說是個大問題。"
+      },
+      {
+        "word": "discover",
+        "pos": "v.",
+        "kk": "[dɪˋskʌvɚ]",
+        "zh": "發現",
+        "example": "Columbus discovered America in 1492.",
+        "exampleZh": "哥倫布在 1492 年發現了美洲。",
+        "example2": "Scientists want to discover new life on other planets.",
+        "example2Zh": "科學家們想要在其他星球上發現新的生命。"
+      },
+      {
+        "word": "environment",
+        "pos": "n.",
+        "kk": "[ɪnˋvaɪrənmənt]",
+        "zh": "環境",
+        "example": "We should do our best to protect the environment.",
+        "exampleZh": "我們應該盡全力保護環境。",
+        "example2": "Recycling is a good way to save our environment.",
+        "example2Zh": "回收是拯救我們環境的好方法。"
+      },
+      {
+        "word": "foreign",
+        "pos": "adj.",
+        "kk": "[ˋfɔrɪn]",
+        "zh": "外國的",
+        "example": "She likes to travel to foreign countries during summer.",
+        "exampleZh": "她喜歡在夏天去外國旅行。",
+        "example2": "Learning a foreign language takes time and patience.",
+        "example2Zh": "學習外國語言需要時間與耐心。"
+      },
+      {
+        "word": "global",
+        "pos": "adj.",
+        "kk": "[ˋglobəl]",
+        "zh": "全球的、全世界的",
+        "example": "English has become a global language today.",
+        "exampleZh": "英語如今已成為一種全球性的語言。",
+        "example2": "Global warming is making the earth warmer.",
+        "example2Zh": "全球暖化正讓地球變得更溫暖。"
+      },
+      {
+        "word": "heavy",
+        "pos": "adj.",
+        "kk": "[ˋhɛvɪ]",
+        "zh": "重的、大量的",
+        "example": "The box is too heavy for me to lift.",
+        "exampleZh": "這個箱子太重了，我搬不動。",
+        "example2": "There was heavy rain yesterday afternoon.",
+        "example2Zh": "昨天下午下了大雨。"
+      },
+      {
+        "word": "include",
+        "pos": "v.",
+        "kk": "[ɪnˋklud]",
+        "zh": "包含、包括",
+        "example": "The price includes breakfast and dinner.",
+        "exampleZh": "這個價格包含早餐和晚餐。",
+        "example2": "His hobbies include reading, swimming, and cooking.",
+        "example2Zh": "他的興趣包括閱讀、游泳和烹飪。"
+      },
+      {
+        "word": "jump",
+        "pos": "v. / n.",
+        "kk": "[dʒʌmp]",
+        "zh": "跳躍",
+        "example": "The little boy jumped with joy when he got a gift.",
+        "exampleZh": "當那個小男孩得到禮物時，高興得跳了起来。",
+        "example2": "Can you jump over this high fence?",
+        "example2Zh": "你能跳過這個高籬笆嗎？"
+      }
+    ],
+    "grammar": {
+      "title": "使役動詞 (make, have, let) 與感官動詞 (see, hear, watch)",
+      "explanation": "哈囉！各位同學好，今天我們要來複習國中會考超愛考的「使役動詞」和「感官動詞」。這兩類動詞後面接第二個動詞時，要特別注意變化！\n1. 使役動詞 make（迫使）、have（叫、使）、let（讓）：後面接原形動詞（V.）。\n2. 感官動詞 see（看見）、hear（聽見）、watch（觀看）：後面接原形動詞（V.，強調整個過程）或現在分詞（V-ing，強調動作正在進行）。記得，絕不能直接加 to 喔！",
+      "examples": [
+        {
+          "en": "The teacher made John clean the classroom after school.",
+          "zh": "老師放學後叫約翰打掃教室。"
+        },
+        {
+          "en": "Mom lets me play computer games on weekends.",
+          "zh": "媽媽讓我週末玩電腦遊戲。"
+        },
+        {
+          "en": "I saw a little girl running in the park.",
+          "zh": "我看到一個小女孩正在公園裡跑步。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The boss made his workers ____ overtime without extra pay, which made everyone angry.",
+          "options": [
+            "working",
+            "to work",
+            "work",
+            "worked"
+          ],
+          "answer": 2,
+          "explain": "make 是使役動詞，表示「強迫、叫某人做某事」，後面接原形動詞，因此選 work。",
+          "similar": {
+            "q": "Don't make me ____ you the same thing again and again.",
+            "options": [
+              "tell",
+              "telling",
+              "to tell",
+              "tells"
+            ],
+            "answer": 0,
+            "explain": "make 為使役動詞，其後受格補語須用原形動詞 tell。"
+          }
+        },
+        {
+          "q": "Judy listened to her favorite singer ____ a wonderful song at the concert.",
+          "options": [
+            "sing",
+            "sings",
+            "sang",
+            "to sing"
+          ],
+          "answer": 0,
+          "explain": "listen to 是感官動詞（聽），後面接原形動詞表示聽到整個動作的發生，故選 sing。",
+          "similar": {
+            "q": "Did you hear someone ____ at the door just now?",
+            "options": [
+              "knock",
+              "knocked",
+              "knocks",
+              "to knock"
+            ],
+            "answer": 0,
+            "explain": "hear 為感官動詞，後面接原形動詞 knock 表示聽見敲門的動作。"
+          }
+        },
+        {
+          "q": "My mom won't let me ____ out late on school nights.",
+          "options": [
+            "staying",
+            "stay",
+            "to stay",
+            "stayed"
+          ],
+          "answer": 1,
+          "explain": "let 是使役動詞，表示「允許、讓」，後面要接原形動詞 stay。",
+          "similar": {
+            "q": "Will your parents let you ____ to the party tonight?",
+            "options": [
+              "going",
+              "go",
+              "to go",
+              "went"
+            ],
+            "answer": 1,
+            "explain": "let 是使役動詞，後面接原形動詞 go。"
+          }
+        },
+        {
+          "q": "Look at the cat! It is watching a mouse ____ around the corner.",
+          "options": [
+            "run",
+            "to run",
+            "ran",
+            "runs"
+          ],
+          "answer": 0,
+          "explain": "watch 是感官動詞，後面接原形動詞 run（或 running 也可以），此處選項中只有原形動詞 run 正確。",
+          "similar": {
+            "q": "I watched the old man ____ across the busy street safely.",
+            "options": [
+              "walk",
+              "walks",
+              "walked",
+              "to walk"
+            ],
+            "answer": 0,
+            "explain": "watched 為感官動詞，其後用原形動詞 walk。"
+          }
+        },
+        {
+          "q": "The sad story had everyone in the room ____ tears.",
+          "options": [
+            "shed",
+            "shedding",
+            "to shed",
+            "sheds"
+          ],
+          "answer": 0,
+          "explain": "have 在這裡當作使役動詞，意思是「使得」，後面接原形動詞 shed。",
+          "similar": {
+            "q": "The teacher had us ____ our homework before leaving.",
+            "options": [
+              "hand in",
+              "handing in",
+              "to hand in",
+              "handed in"
+            ],
+            "answer": 0,
+            "explain": "had 為使役動詞，後面接原形動詞片語 hand in。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "科學",
+      "title": "The Magic of Science",
+      "content": "Science is all around us in our daily lives. From the smart phones in our pockets to the cars on the road, science makes everything possible. Scientists work hard every day to discover new things and solve big problems, such as climate change and diseases. By doing experiments and asking questions, they help us understand how the world works. Science is not just a subject in school; it is a way of thinking that helps build a better future for everyone.",
+      "vocab": [
+        {
+          "word": "science",
+          "pos": "n.",
+          "kk": "[ˋsaɪəns]",
+          "zh": "科學"
+        },
+        {
+          "word": "possible",
+          "pos": "adj.",
+          "kk": "[ˋpɑsəbəl]",
+          "zh": "可能的"
+        },
+        {
+          "word": "disease",
+          "pos": "n.",
+          "kk": "[dɪˋziz]",
+          "zh": "疾病"
+        },
+        {
+          "word": "experiment",
+          "pos": "n.",
+          "kk": "[ɪkˋspɛrəmənt]",
+          "zh": "實驗"
+        },
+        {
+          "word": "future",
+          "pos": "n.",
+          "kk": "[ˋfjutʃɚ]",
+          "zh": "未來"
+        }
+      ],
+      "translation": "科學就在我們日常生活中的每一個角落。從我們口袋裡的智慧型手機到路上的汽車，科學讓一切皆有可能。科學家們每天努力工作以發現新事物並解決重大問題，例如氣候變遷和疾病。透過做實驗和提出問題，他們幫助我們理解世界的運作方式。科學不只是學校裡的一個科目；它是一種思考方式，有助於為每個人建立更美好的未來。",
+      "quiz": [
+        {
+          "q": "According to the passage, where can we find science?",
+          "options": [
+            "Only in school laboratories",
+            "All around us in daily life",
+            "Only in smart phones",
+            "Only in science books"
+          ],
+          "answer": 1,
+          "explain": "文章第一句就提到「Science is all around us in our daily lives.」，因此選 B。"
+        },
+        {
+          "q": "What do scientists do to help solve big problems?",
+          "options": [
+            "They do experiments and ask questions.",
+            "They buy new smart phones.",
+            "They stop going to school.",
+            "They drive cars on the road."
+          ],
+          "answer": 0,
+          "explain": "根據文章「By doing experiments and asking questions, they help us understand...」，可知科學家透過做實驗與提問來幫助解決問題。"
+        },
+        {
+          "q": "Which of the following is TRUE about science according to the reading?",
+          "options": [
+            "It only brings us problems.",
+            "It is just a boring school subject.",
+            "It helps build a better future for everyone.",
+            "It has nothing to do with climate change."
+          ],
+          "answer": 2,
+          "explain": "文章結尾提到科學「is a way of thinking that helps build a better future for everyone.」，故選 C。"
+        }
+      ],
+      "summary": "科學不僅充斥在我們的日常生活中，更是透過實驗與探索幫助人類解決難題並創造美好未來的思考方式。"
+    }
   }
 ]
