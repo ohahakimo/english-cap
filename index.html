@@ -335,7 +335,7 @@
     }
 
     function revealWord(word, idx) {
-      document.getElementById('v-ans-' + idx).classList.remove('hidden');
+      document.getElementById('v-ans-' + idx).classList.toggle('hidden');
       if (!state.learnedWords.includes(word)) {
         state.learnedWords.push(word);
       }
