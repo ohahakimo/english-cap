@@ -273,30 +273,49 @@ let syncKey = localStorage.getItem('cap_english_sync_key') || '';
     }
 
     function setSyncKey() {
-      const input = prompt('請輸入你的個人同步代號（留空代表取消雲端同步）：', syncKey);
+      const input = prompt('請輸入你的個人同步代號（留空代表登出雲端同步）：', syncKey);
       if (input === null) return;
-      syncKey = input.trim();
+      const oldKey = syncKey;
+      const newKey = input.trim();
+      if (newKey === oldKey) return;
+
+      syncKey = newKey;
       localStorage.setItem('cap_english_sync_key', syncKey);
       updateSyncBtn();
+
+      // 若原本有登入其他代號，切換或登出時先清空本機暫存，避免把前一個人的進度混進去
+      const isSwitching = Boolean(oldKey);
+      if (isSwitching) {
+        state = { doneDays: {} };
+        localStorage.setItem('cap_english_state', JSON.stringify(state));
+        if (typeof updateBadges === 'function') updateBadges();
+        if (typeof renderSmartReview === 'function') renderSmartReview();
+        if (typeof renderDay === 'function' && allDays.length) renderDay(currentIndex);
+      }
+
       if (syncKey) {
-        loadFromCloud(true);
+        loadFromCloud(true, isSwitching);
       }
     }
 
-    async function loadFromCloud(isManual = false) {
+    async function loadFromCloud(isManual = false, isSwitching = false) {
       if (!CLOUD_SYNC_URL || CLOUD_SYNC_URL.includes('你的網頁') || !syncKey) return;
       try {
         const res = await fetch(`${CLOUD_SYNC_URL}?key=${encodeURIComponent(syncKey)}`);
         const cloudData = await res.json();
         if (cloudData && Object.keys(cloudData).length > 0) {
-          state = { ...state, ...cloudData };
+          // 以雲端紀錄完整覆蓋，不殘留上一個使用者的本機資料
+          state = { doneDays: {}, ...cloudData };
           localStorage.setItem('cap_english_state', JSON.stringify(state));
+          if (typeof updateBadges === 'function') updateBadges();
           if (typeof renderSmartReview === 'function') renderSmartReview();
           if (typeof renderDay === 'function' && allDays.length) renderDay(currentIndex);
-          if (isManual) alert('✅ 已成功同步你的雲端學習紀錄！');
+          if (isManual) alert(`✅ 已成功載入「${syncKey}」的雲端學習紀錄！`);
         } else if (isManual) {
+          // 從別人帳號切換到全新代號時建立空白存檔；若是原本未同步的訪客首次綁定，則保留目前進度上傳
+          if (isSwitching) state = { doneDays: {} };
           syncToCloud();
-          alert('✅ 已建立專屬雲端存檔，並上傳目前進度！');
+          alert(`✅ 已為「${syncKey}」建立全新專屬雲端存檔！`);
         }
       } catch (e) {
         console.log('雲端讀取失敗，先使用本機紀錄', e);
