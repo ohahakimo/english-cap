@@ -178,9 +178,10 @@
 <body>
   <div class="topbar">
     <h1>國中會考英文複習</h1>
-    <select id="daySelect" class="day-select"></select>
-    <button id="syncKeyBtn" class="btn-outline" onclick="setSyncKey()" style="font-size:12px; padding:4px 8px; margin-left:6px;">🔑 未同步</button>
-    <button id="resetBtn" class="btn-outline" onclick="resetProgress()" style="font-size:12px; padding:4px 8px; margin-left:6px; color:#dc2626; border-color:#fca5a5;">🗑️ 進度刪掉，重新開始</button>
+    <div style="display:flex; align-items:center; gap:6px; margin-left:auto;">
+      <button id="syncKeyBtn" class="btn-outline" onclick="setSyncKey()" style="font-size:12px; padding:4px 8px;">🔑 未同步</button>
+      <button id="resetBtn" class="btn-outline" onclick="resetProgress()" style="font-size:12px; padding:4px 8px; color:#dc2626; border-color:#fca5a5;">🗑️ 進度刪掉，重新開始</button>
+    </div>
   </div>
 
   <div class="container">
@@ -193,7 +194,8 @@
       </div>
 
       <div class="badges">
-        <span class="badge" id="badgeDays">🔥 已開放 1 天</span>
+        <select id="daySelect" class="day-select"></select>
+        <span id="badgeDays" style="display:none;"></span>
         <span class="badge" id="badgeWords">🔤 已學 0 個單字</span>
         <span class="badge" id="badgeMistakes">📝 錯題本 0 個</span>
       </div>
