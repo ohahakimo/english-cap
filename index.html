@@ -488,19 +488,20 @@ function getDateOffset(days) {
     function buildStatusButtons(idx, word) {
       const rec = (state.vocabProgress || {})[word];
       const cur = rec ? rec.status : '';
-      const info = rec
-        ? (cur === 'hard' && rec.nextReview <= getDateOffset(0)
-            ? '⚡ 已排入下方「智慧複習區」立即加強'
-            : `📅 下次複習日期：${rec.nextReview}`)
-        : '點選下方按鈕記錄你的熟悉度';
-      return `
-        <div class="status-btns">
-          <button class="status-btn ${cur === 'hard' ? 'active-hard' : ''}" onclick="setVocabStatus(${idx}, 'hard')">🔴 還不會</button>
-          <button class="status-btn ${cur === 'review' ? 'active-review' : ''}" onclick="setVocabStatus(${idx}, 'review')">🟡 還要再複習</button>
-          <button class="status-btn ${cur === 'mastered' ? 'active-mastered' : ''}" onclick="setVocabStatus(${idx}, 'mastered')">🟢 已經學會</button>
-        </div>
-        <div class="status-hint">${info}</div>
-      `;
+const scheduleNote = '📌 複習期程：🔴 還不會（今日立即加強）｜🟡 還要再複習（3 天後）｜🟢 已經學會（30 天後）';
+  const info = rec
+    ? (cur === 'hard' && rec.nextReview <= getDateOffset(0)
+      ? `⚡ 已排入下方「智慧複習區」立即加強<div style="margin-top:3px; opacity:0.85;">${scheduleNote}</div>`
+      : `📅 下次複習日期：${rec.nextReview}<div style="margin-top:3px; opacity:0.85;">${scheduleNote}</div>`)
+    : `點選上方按鈕記錄熟悉度（${scheduleNote.replace('📌 複習期程：', '')}）`;
+  return `
+    <div class="status-btns">
+      <button class="status-btn ${cur === 'hard' ? 'active-hard' : ''}" onclick="setVocabStatus(${idx}, 'hard')">🔴 還不會</button>
+      <button class="status-btn ${cur === 'review' ? 'active-review' : ''}" onclick="setVocabStatus(${idx}, 'review')">🟡 還要再複習</button>
+      <button class="status-btn ${cur === 'mastered' ? 'active-mastered' : ''}" onclick="setVocabStatus(${idx}, 'mastered')">🟢 已經學會</button>
+    </div>
+    <div class="status-hint">${info}</div>
+  `;
     }
 
     function setVocabStatus(idx, status) {
