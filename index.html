@@ -275,6 +275,12 @@
       speak(allDays[currentIndex].reading.content, lang);
     }
 
+    function speakExample(idx, num, lang) {
+  const v = allDays[currentIndex].vocab[idx];
+  const text = num === 1 ? v.example : v.example2;
+  if (text) speak(text, lang);
+}
+    
     function toggleEl(id) {
       document.getElementById(id).classList.toggle('hidden');
     }
@@ -414,14 +420,20 @@
           </div>
           <button class="btn-reveal" onclick="revealWord('${v.word.replace(/'/g, "\\'")}', ${i})">👁️ 先想一想，再看意思</button>
 <div id="v-ans-${i}" class="vocab-answer hidden">
-            <div class="vocab-zh">${v.zh}</div>
-            <div class="vocab-ex">1. ${v.example}</div>
-            <div class="vocab-ex-zh">${v.exampleZh}</div>
-            ${v.example2 ? `
-              <div class="vocab-ex" style="margin-top:8px;">2. ${v.example2}</div>
-              <div class="vocab-ex-zh">${v.example2Zh || ''}</div>
-            ` : ''}
-          </div>
+  <div class="vocab-zh">${v.zh}</div>
+  <div class="vocab-ex">
+    1. ${v.example}
+    <button class="btn-outline" style="padding:2px 8px; margin-left:4px;" onclick="speakExample(${i}, 1, 'en-US')">🔊</button>
+  </div>
+  <div class="vocab-ex-zh">${v.exampleZh}</div>
+  ${v.example2 ? `
+    <div class="vocab-ex" style="margin-top:8px;">
+      2. ${v.example2}
+      <button class="btn-outline" style="padding:2px 8px; margin-left:4px;" onclick="speakExample(${i}, 2, 'en-US')">🔊</button>
+    </div>
+    <div class="vocab-ex-zh">${v.example2Zh || ''}</div>
+  ` : ''}
+</div>
         </div>
       `).join('');
 
