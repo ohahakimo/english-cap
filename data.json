@@ -1,0 +1,292 @@
+[
+  {
+    "day": 1,
+    "date": "2026/12/11",
+    "vocab": [
+      {
+        "word": "accept",
+        "pos": "v.",
+        "kk": "[əkˋsɛpt]",
+        "zh": "接受",
+        "example": "Jack decided to accept the new job offer.",
+        "exampleZh": "傑克決定接受這個新工作機會。"
+      },
+      {
+        "word": "breathe",
+        "pos": "v.",
+        "kk": "[brið]",
+        "zh": "呼吸",
+        "example": "Take a deep breath and relax.",
+        "exampleZh": "深呼吸，放輕鬆。"
+      },
+      {
+        "word": "careful",
+        "pos": "adj.",
+        "kk": "[ˋkɛrfəl]",
+        "zh": "小心、仔細的",
+        "example": "Be careful when you cross the busy street.",
+        "exampleZh": "過這條繁忙的街道時要小心。"
+      },
+      {
+        "word": "decide",
+        "pos": "v.",
+        "kk": "[dɪˋsaɪd]",
+        "zh": "決定",
+        "example": "Have you decided where to go for the trip?",
+        "exampleZh": "你決定好旅行要去哪裡了嗎？"
+      },
+      {
+        "word": "effort",
+        "pos": "n.",
+        "kk": "[ˋɛfɚt]",
+        "zh": "努力",
+        "example": "We made a great effort to finish the project on time.",
+        "exampleZh": "我們付出了巨大的努力來按時完成這個專案。"
+      },
+      {
+        "word": "famous",
+        "pos": "adj.",
+        "kk": "[ˋfeməs]",
+        "zh": "著名的",
+        "example": "This restaurant is famous for its beef noodles.",
+        "exampleZh": "這家餐廳以牛肉麵聞名。"
+      },
+      {
+        "word": "gather",
+        "pos": "v.",
+        "kk": "[ˋgæðɚ]",
+        "zh": "聚集、收集",
+        "example": "Family members gather together during the Chinese New Year.",
+        "exampleZh": "家庭成員在農曆新年期間聚在一起。"
+      },
+      {
+        "word": "habit",
+        "pos": "n.",
+        "kk": "[ˋhæbɪt]",
+        "zh": "習慣",
+        "example": "Reading before sleeping is a good habit.",
+        "exampleZh": "睡前閱讀是個好習慣。"
+      },
+      {
+        "word": "improve",
+        "pos": "v.",
+        "kk": "[ɪmˋpruv]",
+        "zh": "改善、增進",
+        "example": "You need to practice more to improve your English.",
+        "exampleZh": "你需要多練習來進步你的英文。"
+      },
+      {
+        "word": "journey",
+        "pos": "n.",
+        "kk": "[ˋdʒɝnɪ]",
+        "zh": "旅程",
+        "example": "Life is a journey full of surprises.",
+        "exampleZh": "人生是一場充滿驚喜的旅程。"
+      }
+    ],
+    "grammar": {
+      "title": "現在進行式 (Present Continuous Tense)",
+      "explanation": "表示「現在正在發生、進行中的動作」。基本句型為：主詞 + be動詞 (am/is/are) + 動詞ing。常搭配的時間副詞有 now (現在)、right now (現在)、at this moment (此時此刻)。",
+      "examples": [
+        {
+          "en": "Look! The little boy is dancing on the stage.",
+          "zh": "看哪！那個小男孩正在舞台上跳舞。"
+        },
+        {
+          "en": "My mom is cooking dinner in the kitchen right now.",
+          "zh": "我媽媽現在正在廚房煮晚餐。"
+        },
+        {
+          "en": "Are they playing basketball outside? No, they aren't.",
+          "zh": "他們正在外面打籃球嗎？不，他們沒有。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Listen! Someone ____ a beautiful song in the next room.",
+          "options": [
+            "sing",
+            "sings",
+            "is singing",
+            "sang"
+          ],
+          "answer": 2,
+          "explain": "句首有提示詞「Listen! (聽!)」，表示說話的當下這個動作正在進行，因此要用現在進行式 (is singing)。",
+          "similar": {
+            "q": "Be quiet! The baby ____ in the bedroom.",
+            "options": [
+              "sleep",
+              "is sleeping",
+              "slept",
+              "sleeps"
+            ],
+            "answer": 1,
+            "explain": "看到「Be quiet! (安靜!)」就知道寶寶現在正在睡覺，必須使用現在進行式 is sleeping。"
+          }
+        },
+        {
+          "q": "A: What are you doing? B: I ____ my homework.",
+          "options": [
+            "do",
+            "did",
+            "am doing",
+            "will do"
+          ],
+          "answer": 2,
+          "explain": "問句是現在進行式「你在做什麼？」，回答時也要用現在進行式來表達「我正在寫功課」，所以選 am doing。",
+          "similar": {
+            "q": "A: Is your brother fixing the bike? B: Yes, he ____.",
+            "options": [
+              "is",
+              "does",
+              "was",
+              "has"
+            ],
+            "answer": 0,
+            "explain": "現在進行式問句「Is your brother...」，肯定簡答要用 Yes, 主詞代名詞 + is。"
+          }
+        },
+        {
+          "q": "Look at the sky. It ____ heavily right now.",
+          "options": [
+            "rains",
+            "rained",
+            "is raining",
+            "rain"
+          ],
+          "answer": 2,
+          "explain": "句尾有「right now (現在)」這個明確的時間指示詞，代表雨正在下，故選現在進行式 is raining。",
+          "similar": {
+            "q": "Don't call me at 8:00 tonight because I ____ dinner with my family.",
+            "options": [
+              "have",
+              "had",
+              "am having",
+              "will have"
+            ],
+            "answer": 2,
+            "explain": "雖然提到 tonight，但指定了特定的未來時間點「正在進行」的計畫或狀態，通常在國中範圍內強調此時的動作也可視為進行式應用 (am having)。"
+          }
+        },
+        {
+          "q": "The students aren't playing games; instead, they ____ English books.",
+          "options": [
+            "read",
+            "are reading",
+            "reads",
+            "were reading"
+          ],
+          "answer": 1,
+          "explain": "前半句用 aren't playing (現在進行式否定)，表示現在「正在進行另一個動作」，後半句對比也要用現在進行式 are reading。",
+          "similar": {
+            "q": "My father isn't watching TV. He ____ the newspaper in the living room.",
+            "options": [
+              "read",
+              "reads",
+              "is reading",
+              "was reading"
+            ],
+            "answer": 2,
+            "explain": "前半句為現在進行式否定，後半句說明他「正在」做的事，故用 is reading。"
+          }
+        },
+        {
+          "q": "____ your parents working in the garden at this moment?",
+          "options": [
+            "Do",
+            "Are",
+            "Is",
+            "Does"
+          ],
+          "answer": 1,
+          "explain": "句尾有「at this moment (此時此刻)」，主詞是複數名詞 your parents，所以疑問句的助動詞/be動詞要用 Are。",
+          "similar": {
+            "q": "____ your sister studying in her room right now?",
+            "options": [
+              "Is",
+              "Does",
+              "Are",
+              "Do"
+            ],
+            "answer": 0,
+            "explain": "有 right now 提示，且主詞 your sister 是單數第三人稱，因此應用 Is 開頭構成現在進行式問句。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "日常生活",
+      "title": "A Busy and Happy Tuesday",
+      "content": "My name is Amy. Every Tuesday is very busy for me. I usually get up at six o'clock, brush my teeth, and eat a healthy breakfast with my family. Then, I walk to school because my house is close to it. At school, I study Chinese, math, and English. My favorite subject is English. After school, I don't go home right away. I often practice playing the piano with my best friend in the music room. When I get home, I help my mom prepare dinner and finish my homework carefully. I always have a full and happy day.",
+      "vocab": [
+        {
+          "word": "usually",
+          "pos": "adv.",
+          "kk": "[ˋjuʒʊəlɪ]",
+          "zh": "通常"
+        },
+        {
+          "word": "close",
+          "pos": "adj.",
+          "kk": "[klos]",
+          "zh": "接近的、近的"
+        },
+        {
+          "word": "subject",
+          "pos": "n.",
+          "kk": "[ˋsʌbdʒɪkt]",
+          "zh": "科目"
+        },
+        {
+          "word": "right away",
+          "pos": "phr.",
+          "kk": "[raɪt əˋwe]",
+          "zh": "立刻、馬上"
+        },
+        {
+          "word": "prepare",
+          "pos": "v.",
+          "kk": "[prɪˋpɛr]",
+          "zh": "準備"
+        }
+      ],
+      "translation": "我的名字叫愛咪。對我來說，每星期二都非常忙碌。我通常六點起床，刷牙，並和家人吃健康的早餐。接著，我走路去學校，因為我的房子離學校很近。在學校裡，我學習國文、數學和英文。我最喜歡的科目是英文。放學後，我沒有立刻回家。我經常和最好的朋友在音樂教室練習彈鋼琴。當我回到家時，我幫媽媽準備晚餐並仔細完成功課。我總是擁有充實又快樂的一天。",
+      "quiz": [
+        {
+          "q": "How does Amy usually go to school?",
+          "options": [
+            "By bus.",
+            "By bike.",
+            "On foot.",
+            "By car."
+          ],
+          "answer": 2,
+          "explain": "文章中提到「I walk to school (我走路去學校)」，走路也就是用腳走，英文即為 on foot。"
+        },
+        {
+          "q": "What does Amy like best at school?",
+          "options": [
+            "Math.",
+            "English.",
+            "Chinese.",
+            "Music."
+          ],
+          "answer": 1,
+          "explain": "文章提到「My favorite subject is English (我最喜歡的科目是英文)」，故選 English。"
+        },
+        {
+          "q": "What does Amy do right after school?",
+          "options": [
+            "She goes straight home.",
+            "She helps her mom cook dinner.",
+            "She practices playing the piano.",
+            "She does her homework."
+          ],
+          "answer": 2,
+          "explain": "文章指出「After school... I often practice playing the piano with my best friend」，所以放學後她常去練習彈鋼琴。"
+        }
+      ],
+      "summary": "愛咪分享了他忙碌又充實的週二日常，包含早起上學、喜愛的科目、課後活動以及幫忙家務。"
+    }
+  }
+]
