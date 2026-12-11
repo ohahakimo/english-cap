@@ -393,21 +393,32 @@ function resetProgress() {
       try {
         const res = await fetch(`${CLOUD_SYNC_URL}?key=${encodeURIComponent(syncKey)}`);
         const cloudData = await res.json();
-        if (cloudData && Object.keys(cloudData).length > 0) {
-          // 以雲端紀錄完整覆蓋，不殘留上一個使用者的本機資料
-          state = { learnedWords: [], doneDays: {}, mistakes: [], ...cloudData };
-          localStorage.setItem('cap_english_state', JSON.stringify(state));
-          if (typeof updateBadges === 'function') updateBadges();
-          if (typeof renderSmartReview === 'function') renderSmartReview();
-          if (typeof renderDay === 'function' && allDays.length) renderDay(currentIndex);
-          if (isManual) alert(`✅ 已成功載入「${syncKey}」的雲端學習紀錄！`);
-        } else if (isManual) {
-          // 從別人帳號切換到全新代號時建立空白存檔；若是原本未同步的訪客首次綁定，則保留目前進度上傳
-          if (isSwitching) state = { learnedWords: [], doneDays: {}, mistakes: [] };
-
-          syncToCloud();
-          alert(`✅ 已為「${syncKey}」建立全新專屬雲端存檔！`);
+if (cloudData && Object.keys(cloudData).length > 0) {
+        // 舊 ID 登入：載入雲端紀錄，並跳到上次停留的天數
+        state = { learnedWords: [], doneDays: {}, mistakes: [], ...cloudData };
+        localStorage.setItem('cap_english_state', JSON.stringify(state));
+        let targetIdx = 0;
+        if (state.lastDay && allDays.length) {
+          const found = allDays.findIndex(d => d.day === state.lastDay);
+          if (found !== -1) targetIdx = found;
         }
+        const sel = document.getElementById('daySelect');
+        if (sel) sel.value = targetIdx;
+        if (typeof updateBadges === 'function') updateBadges();
+        if (typeof renderSmartReview === 'function') renderSmartReview();
+        if (typeof renderDay === 'function' && allDays.length) renderDay(targetIdx);
+        if (isManual) alert(`✅ 已成功載入「${syncKey}」的雲端學習紀錄！`);
+      } else if (isManual) {
+        // 新 ID 登入：從第 1 天（index 0）重新開始
+        if (isSwitching) state = { learnedWords: [], doneDays: {}, mistakes: [] };
+        state.lastDay = allDays.length ? allDays[0].day : 1;
+        localStorage.setItem('cap_english_state', JSON.stringify(state));
+        const sel = document.getElementById('daySelect');
+        if (sel) sel.value = 0;
+        if (typeof renderDay === 'function' && allDays.length) renderDay(0);
+        syncToCloud();
+        alert(`✅ 已為「${syncKey}」建立全新專屬雲端存檔，從第 1 天開始！`);
+      }
       } catch (e) {
         console.log('雲端讀取失敗，先使用本機紀錄', e);
       }
@@ -679,6 +690,10 @@ function getDateOffset(days) {
 
     function renderDay(idx) {
       currentIndex = idx;
+      if (allDays[idx] && state.lastDay !== allDays[idx].day) {
+      state.lastDay = allDays[idx].day;
+      saveState();
+    }
       grammarAnswers = {};
       readingAnswers = {};
       const d = allDays[idx];
@@ -881,11 +896,16 @@ const sumBox = document.getElementById('readingSummary');
         if (!allDays.length) throw new Error('題庫為空');
         const sel = document.getElementById('daySelect');
         sel.innerHTML = allDays.map((d, i) => `<option value="${i}">第 ${d.day} 天</option>`).join('');
-        sel.value = allDays.length - 1;
-        sel.onchange = () => renderDay(Number(sel.value));
-        document.getElementById('loading').classList.add('hidden');
-        document.getElementById('app').classList.remove('hidden');
-        renderDay(allDays.length - 1);
+let startIdx = 0;
+    if (state.lastDay) {
+      const found = allDays.findIndex(d => d.day === state.lastDay);
+      if (found !== -1) startIdx = found;
+    }
+    sel.value = startIdx;
+    sel.onchange = () => renderDay(Number(sel.value));
+    document.getElementById('loading').classList.add('hidden');
+    document.getElementById('app').classList.remove('hidden');
+    renderDay(startIdx);
       updateSyncBtn();
       if (syncKey) loadFromCloud();
       setTimeout(setSyncKey, 300);
