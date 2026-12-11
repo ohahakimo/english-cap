@@ -151,6 +151,7 @@
   <div class="topbar">
     <h1>國中會考英文複習</h1>
     <select id="daySelect" class="day-select"></select>
+    <button id="syncKeyBtn" class="btn-outline" onclick="setSyncKey()" style="font-size:12px; padding:4px 8px; margin-left:6px;">🔑 未同步</button>
   </div>
 
   <div class="container">
@@ -263,29 +264,53 @@
 
     const CLOUD_SYNC_URL = 'https://script.google.com/macros/s/AKfycbwpbl8LMy224s-LVonQJOJY1sLsFRL3eWxyBJs8hHhVajwmn7i1teOPcLIRqp7Tm5ldrg/exec';
 
-async function loadFromCloud() {
-  if (!CLOUD_SYNC_URL || CLOUD_SYNC_URL.includes('你的網頁')) return;
-  try {
-    const res = await fetch(CLOUD_SYNC_URL);
-    const cloudData = await res.json();
-    if (cloudData && Object.keys(cloudData).length > 0) {
-      state = { ...state, ...cloudData };
-      localStorage.setItem('cap_english_state', JSON.stringify(state));
-      if (typeof renderSmartReview === 'function') renderSmartReview();
-      if (typeof renderDay === 'function' && allDays.length) renderDay(currentIndex);
-    }
-  } catch (e) {
-    console.log('雲端讀取失敗，先使用本機紀錄', e);
-  }
-}
+let syncKey = localStorage.getItem('cap_english_sync_key') || '';
 
-function syncToCloud() {
-  if (!CLOUD_SYNC_URL || CLOUD_SYNC_URL.includes('你的網頁')) return;
-  fetch(CLOUD_SYNC_URL, {
-    method: 'POST',
-    body: JSON.stringify(state)
-  }).catch(e => console.log('雲端上傳失敗', e));
-}
+    function updateSyncBtn() {
+      const btn = document.getElementById('syncKeyBtn');
+      if (!btn) return;
+      btn.textContent = syncKey ? `🔑 ${syncKey}` : '🔑 未同步';
+    }
+
+    function setSyncKey() {
+      const input = prompt('請輸入你的個人同步代號（留空代表取消雲端同步）：', syncKey);
+      if (input === null) return;
+      syncKey = input.trim();
+      localStorage.setItem('cap_english_sync_key', syncKey);
+      updateSyncBtn();
+      if (syncKey) {
+        loadFromCloud(true);
+      }
+    }
+
+    async function loadFromCloud(isManual = false) {
+      if (!CLOUD_SYNC_URL || CLOUD_SYNC_URL.includes('你的網頁') || !syncKey) return;
+      try {
+        const res = await fetch(`${CLOUD_SYNC_URL}?key=${encodeURIComponent(syncKey)}`);
+        const cloudData = await res.json();
+        if (cloudData && Object.keys(cloudData).length > 0) {
+          state = { ...state, ...cloudData };
+          localStorage.setItem('cap_english_state', JSON.stringify(state));
+          if (typeof renderSmartReview === 'function') renderSmartReview();
+          if (typeof renderDay === 'function' && allDays.length) renderDay(currentIndex);
+          if (isManual) alert('✅ 已成功同步你的雲端學習紀錄！');
+        } else if (isManual) {
+          syncToCloud();
+          alert('✅ 已建立專屬雲端存檔，並上傳目前進度！');
+        }
+      } catch (e) {
+        console.log('雲端讀取失敗，先使用本機紀錄', e);
+      }
+    }
+
+    function syncToCloud() {
+      if (!CLOUD_SYNC_URL || CLOUD_SYNC_URL.includes('你的網頁') || !syncKey) return;
+      fetch(CLOUD_SYNC_URL, {
+        method: 'POST',
+        body: JSON.stringify({ key: syncKey, data: state })
+      }).catch(e => console.log('雲端上傳失敗', e));
+    }
+    
     function saveState() {
       localStorage.setItem('cap_english_state', JSON.stringify(state));
       updateBadges();
@@ -751,6 +776,7 @@ const sumBox = document.getElementById('readingSummary');
         document.getElementById('loading').classList.add('hidden');
         document.getElementById('app').classList.remove('hidden');
         renderDay(allDays.length - 1);
+        updateSyncBtn();
         loadFromCloud();
       } catch (e) {
         document.getElementById('loading').innerHTML = `
