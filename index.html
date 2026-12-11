@@ -131,6 +131,20 @@
     }
     .hidden { display: none; }
     .empty-state { text-align: center; padding: 36px 16px; color: var(--muted); }
+    .status-bar { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); }
+    .status-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+    .status-btn {
+      flex: 1; min-width: 88px; padding: 6px 8px; font-size: 13px; font-weight: 600;
+      border-radius: 8px; border: 1px solid var(--border); background: #fff;
+      color: var(--text); cursor: pointer; transition: all 0.15s;
+    }
+    .status-btn:hover { background: #f3f4f6; }
+    .status-btn.active-hard { background: #fee2e2; border-color: #ef4444; color: #b91c1c; }
+    .status-btn.active-review { background: #fef3c7; border-color: #f59e0b; color: #b45309; }
+    .status-btn.active-mastered { background: #dcfce7; border-color: #22c55e; color: #15803d; }
+    .status-hint { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .review-panel { border-left: 4px solid var(--primary); background: #f8fafc; }
+    .review-item { padding: 10px; background: #fff; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 8px; }
   </style>
 </head>
 <body>
@@ -191,6 +205,7 @@
         <div id="yesterdayReview"></div>
         <div class="section-header">🔤 今日新單字（10 個）</div>
         <div class="section-desc">國中會考 2000 單字範圍。先遮住意思自己想，想好再對照，記得點發音聽一聽。</div>
+        <div id="smartReviewBox"></div>
         <div id="vocabList"></div>
       </div>
 
@@ -283,6 +298,133 @@
       speak(allDays[currentIndex].reading.content, lang);
     }
 
+function getDateOffset(days) {
+      const d = new Date();
+      d.setDate(d.getDate() + days);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    }
+
+    const STATUS_CONFIG = {
+      hard:     { days: 0 }, // 還不會：立即排入今日加強複習
+      review:   { days: 3 }, // 還要再複習：3 天後複習
+      mastered: { days: 7 }  // 已經學會：7 天後抽考
+    };
+
+    function buildStatusButtons(idx, word) {
+      const rec = (state.vocabProgress || {})[word];
+      const cur = rec ? rec.status : '';
+      const info = rec
+        ? (cur === 'hard' && rec.nextReview <= getDateOffset(0)
+            ? '⚡ 已排入上方「智慧複習區」立即加強'
+            : `📅 下次複習日期：${rec.nextReview}`)
+        : '點選下方按鈕記錄你的熟悉度';
+      return `
+        <div class="status-btns">
+          <button class="status-btn ${cur === 'hard' ? 'active-hard' : ''}" onclick="setVocabStatus(${idx}, 'hard')">🔴 還不會</button>
+          <button class="status-btn ${cur === 'review' ? 'active-review' : ''}" onclick="setVocabStatus(${idx}, 'review')">🟡 還要再複習</button>
+          <button class="status-btn ${cur === 'mastered' ? 'active-mastered' : ''}" onclick="setVocabStatus(${idx}, 'mastered')">🟢 已經學會</button>
+        </div>
+        <div class="status-hint">${info}</div>
+      `;
+    }
+
+    function setVocabStatus(idx, status) {
+      const v = allDays[currentIndex].vocab[idx];
+      state.vocabProgress = state.vocabProgress || {};
+      state.vocabProgress[v.word] = {
+        word: v.word,
+        pos: v.pos || '',
+        kk: v.kk || '',
+        zh: v.zh || '',
+        status: status,
+        nextReview: getDateOffset(STATUS_CONFIG[status].days)
+      };
+      saveState();
+      const bar = document.getElementById('v-status-' + idx);
+      if (bar) bar.innerHTML = buildStatusButtons(idx, v.word);
+      renderSmartReview();
+    }
+
+    function updateReviewWord(encodedWord, status) {
+      const word = decodeURIComponent(encodedWord);
+      state.vocabProgress = state.vocabProgress || {};
+      const rec = state.vocabProgress[word];
+      if (!rec) return;
+      rec.status = status;
+      // 在複習區點「明天再考」排 +1 天，讓你可以一題一題清空今日複習清單
+      rec.nextReview = getDateOffset(status === 'hard' ? 1 : STATUS_CONFIG[status].days);
+      saveState();
+      renderSmartReview();
+      (allDays[currentIndex]?.vocab || []).forEach((v, i) => {
+        if (v.word === word) {
+          const bar = document.getElementById('v-status-' + i);
+          if (bar) bar.innerHTML = buildStatusButtons(i, v.word);
+        }
+      });
+    }
+
+    function renderSmartReview() {
+      const box = document.getElementById('smartReviewBox');
+      if (!box) return;
+      const allItems = Object.values(state.vocabProgress || {});
+      if (!allItems.length) {
+        box.innerHTML = '';
+        return;
+      }
+      const today = getDateOffset(0);
+      const counts = { hard: 0, review: 0, mastered: 0 };
+      allItems.forEach(item => { if (counts[item.status] !== undefined) counts[item.status]++; });
+
+      const order = { hard: 0, review: 1, mastered: 2 };
+      const due = allItems
+        .filter(item => item.nextReview <= today)
+        .sort((a, b) => (order[a.status] ?? 9) - (order[b.status] ?? 9));
+
+      box.innerHTML = `
+        <div class="card review-panel">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+            <div style="font-weight:700; font-size:16px; color:var(--primary);">🎯 智慧複習區</div>
+            <div style="font-size:12px; color:var(--muted);">
+              🔴 還不會 <strong>${counts.hard}</strong> ｜ 🟡 再複習 <strong>${counts.review}</strong> ｜ 🟢 已學會 <strong>${counts.mastered}</strong>
+            </div>
+          </div>
+          ${due.length === 0
+            ? `<div style="font-size:14px; color:var(--success); background:var(--success-bg); padding:10px 12px; border-radius:8px;">🎉 太棒了！今天的到期單字都複習完畢，系統會在下次到期日自動提醒你。</div>`
+            : `<div style="font-size:13px; color:var(--muted); margin-bottom:10px;">今天有 <strong>${due.length}</strong> 個單字需要複習（優先顯示「還不會」）：</div>
+               ${due.map((item, idx) => {
+                 const enc = encodeURIComponent(item.word);
+                 const safeSpeak = item.word.replace(/'/g, "\\'");
+                 return `
+                   <div class="review-item">
+                     <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+                       <div>
+                         <span style="font-weight:700; font-size:16px;">${item.word}</span>
+                         <span style="font-size:12px; color:var(--muted); margin-left:4px;">${item.pos} ${item.kk}</span>
+                       </div>
+                       <div style="display:flex; gap:6px;">
+                         <button class="btn-outline" style="padding:3px 8px;" onclick="speak('${safeSpeak}', 'en-US')">🔊</button>
+                         <button class="btn-outline" style="padding:3px 8px;" onclick="toggleEl('sr-ans-${idx}')">👁️ 看意思</button>
+                       </div>
+                     </div>
+                     <div id="sr-ans-${idx}" class="hidden" style="margin-top:6px; padding:6px 10px; background:#f8fafc; border-radius:6px; font-size:14px; color:var(--primary); font-weight:600;">
+                       ${item.zh}
+                     </div>
+                     <div class="status-btns" style="margin-top:8px;">
+                       <button class="status-btn" onclick="updateReviewWord('${enc}', 'hard')">🔴 明天再考</button>
+                       <button class="status-btn" onclick="updateReviewWord('${enc}', 'review')">🟡 3天後複習</button>
+                       <button class="status-btn" onclick="updateReviewWord('${enc}', 'mastered')">🟢 7天後複習</button>
+                     </div>
+                   </div>
+                 `;
+               }).join('')}`
+          }
+        </div>
+      `;
+    }
+    
     function speakExample(idx, num, lang) {
   const v = allDays[currentIndex].vocab[idx];
   const text = num === 1 ? v.example : v.example2;
@@ -410,6 +552,7 @@
       }
 
       // 今日單字
+      renderSmartReview();
       document.getElementById('vocabList').innerHTML = d.vocab.map((v, i) => `
         <div class="card">
           <div class="vocab-top">
@@ -442,6 +585,9 @@
     <div class="vocab-ex-zh">${v.example2Zh || ''}</div>
   ` : ''}
 </div>
+<div id="v-status-${i}" class="status-bar">
+            ${buildStatusButtons(i, v.word)}
+          </div>
         </div>
       `).join('');
 
