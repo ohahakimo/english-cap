@@ -261,9 +261,35 @@
     let readingAnswers = {};
     let state = JSON.parse(localStorage.getItem('cap_english_state') || '{"learnedWords":[],"doneDays":{},"mistakes":[]}');
 
+    const CLOUD_SYNC_URL = 'https://script.google.com/macros/s/AKfycbwpbl8LMy224s-LVonQJOJY1sLsFRL3eWxyBJs8hHhVajwmn7i1teOPcLIRqp7Tm5ldrg/exec';
+
+async function loadFromCloud() {
+  if (!CLOUD_SYNC_URL || CLOUD_SYNC_URL.includes('你的網頁')) return;
+  try {
+    const res = await fetch(CLOUD_SYNC_URL);
+    const cloudData = await res.json();
+    if (cloudData && Object.keys(cloudData).length > 0) {
+      state = { ...state, ...cloudData };
+      localStorage.setItem('cap_english_state', JSON.stringify(state));
+      if (typeof renderSmartReview === 'function') renderSmartReview();
+      if (typeof renderDay === 'function' && allDays.length) renderDay(currentIndex);
+    }
+  } catch (e) {
+    console.log('雲端讀取失敗，先使用本機紀錄', e);
+  }
+}
+
+function syncToCloud() {
+  if (!CLOUD_SYNC_URL || CLOUD_SYNC_URL.includes('你的網頁')) return;
+  fetch(CLOUD_SYNC_URL, {
+    method: 'POST',
+    body: JSON.stringify(state)
+  }).catch(e => console.log('雲端上傳失敗', e));
+}
     function saveState() {
       localStorage.setItem('cap_english_state', JSON.stringify(state));
       updateBadges();
+      syncToCloud();
     }
 
     let currentAudio = null;
@@ -725,6 +751,7 @@ const sumBox = document.getElementById('readingSummary');
         document.getElementById('loading').classList.add('hidden');
         document.getElementById('app').classList.remove('hidden');
         renderDay(allDays.length - 1);
+        loadFromCloud();
       } catch (e) {
         document.getElementById('loading').innerHTML = `
           <div style="font-size:16px; font-weight:700; color:var(--primary); margin-bottom:8px;">⏳ 題庫尚未生成</div>
