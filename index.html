@@ -252,11 +252,19 @@
 
     function speak(text, lang) {
       if (!('speechSynthesis' in window)) return alert('此瀏覽器不支援語音朗讀');
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = lang;
-      u.rate = 0.92;
-      window.speechSynthesis.speak(u);
+      const synth = window.speechSynthesis;
+      synth.cancel();
+      synth.resume();
+      setTimeout(() => {
+        const u = new SpeechSynthesisUtterance(text);
+        const voices = synth.getVoices();
+        const match = voices.find(v => v.lang.replace('_', '-').startsWith(lang))
+                   || voices.find(v => v.lang.startsWith('en'));
+        if (match) u.voice = match;
+        u.lang = match ? match.lang : lang;
+        u.rate = 0.92;
+        synth.speak(u);
+      }, 60);
     }
 
     function speakReading(lang) {
