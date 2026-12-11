@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>會考英文複習</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --primary: #182848;
+      --accent: #d94e34;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e9f2;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --error: #dc2626;
+      --error-bg: #fee2e2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 48px;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(244, 247, 251, 0.92);
+      backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 16px; border-bottom: 1px solid var(--border);
+    }
+    .topbar h1 { font-size: 17px; font-weight: 700; color: var(--primary); }
+    .day-select {
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: #fff; font-size: 14px; font-weight: 600; color: var(--primary);
+    }
+    .container { max-width: 680px; margin: 0 auto; padding: 16px; }
+    .date-line { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+    .hero-title { display: flex; align-items: baseline; gap: 10px; margin-bottom: 14px; }
+    .hero-title .day-num { font-size: 32px; font-weight: 800; color: var(--primary); font-family: Georgia, serif; }
+    .hero-title .slogan { font-size: 16px; font-weight: 700; color: var(--accent); }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .badge {
+      background: #fff; border: 1px solid var(--border); border-radius: 999px;
+      padding: 6px 12px; font-size: 13px; font-weight: 600; color: var(--primary);
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 16px; margin-bottom: 14px;
+      box-shadow: 0 2px 8px rgba(24, 40, 72, 0.04);
+    }
+    .card-title { font-size: 16px; font-weight: 700; color: var(--primary); margin-bottom: 10px; display: flex; align-items: center; gap: 6px; }
+    .task-item {
+      display: flex; align-items: center; gap: 12px; padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .task-item:first-of-type { border-top: none; }
+    .task-dot {
+      width: 22px; height: 22px; border-radius: 50%; border: 2px solid #cbd5e1;
+      display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0;
+    }
+    .task-dot.done { background: var(--success); border-color: var(--success); color: #fff; }
+    .task-sub { font-size: 12px; color: var(--muted); }
+    .tabs {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
+      background: #fff; padding: 6px; border-radius: 999px;
+      border: 1px solid var(--border); margin: 16px 0;
+      box-shadow: 0 2px 8px rgba(24, 40, 72, 0.04);
+    }
+    .tab-btn {
+      border: none; background: transparent; padding: 10px 4px; border-radius: 999px;
+      font-size: 14px; font-weight: 700; color: var(--muted); cursor: pointer;
+    }
+    .tab-btn.active { background: var(--primary); color: #fff; }
+    .section-header { font-size: 18px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+    .section-desc { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .vocab-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .vocab-word { font-size: 24px; font-weight: 800; color: var(--primary); font-family: Georgia, serif; }
+    .vocab-meta { display: flex; align-items: center; gap: 8px; margin: 6px 0 12px; }
+    .pos-tag { background: #eef2ff; color: var(--primary); font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; }
+    .kk { font-size: 14px; color: var(--muted); }
+    .audio-btns { display: flex; gap: 6px; }
+    .btn-outline {
+      border: 1px solid var(--border); background: #fff; color: var(--primary);
+      padding: 6px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .btn-outline:active { background: #eef2ff; }
+    .btn-reveal {
+      border: none; background: #f1f5f9; color: var(--primary);
+      padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .vocab-answer { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border); }
+    .vocab-zh { font-size: 16px; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+    .vocab-ex { font-size: 14px; color: var(--text); }
+    .vocab-ex-zh { font-size: 13px; color: var(--muted); }
+    .quiz-q { font-size: 15px; font-weight: 700; margin-bottom: 10px; color: var(--primary); }
+    .opt-btn {
+      display: block; width: 100%; text-align: left; padding: 11px 14px;
+      margin-bottom: 8px; border-radius: 12px; border: 1px solid var(--border);
+      background: #fff; font-size: 14px; cursor: pointer; color: var(--text);
+    }
+    .opt-btn.selected { border-color: var(--primary); background: #eef2ff; font-weight: 700; }
+    .opt-btn.correct { border-color: var(--success); background: var(--success-bg); color: #14532d; font-weight: 700; }
+    .opt-btn.wrong { border-color: var(--error); background: var(--error-bg); color: #7f1d1d; }
+    .btn-primary {
+      width: 100%; padding: 12px; border: none; border-radius: 12px;
+      background: var(--primary); color: #fff; font-size: 15px; font-weight: 700; cursor: pointer;
+      margin-top: 6px;
+    }
+    .explain-box {
+      margin-top: 8px; padding: 10px 12px; border-radius: 10px;
+      background: #f8fafc; border-left: 4px solid var(--primary); font-size: 13px;
+    }
+    .similar-box {
+      margin-top: 12px; padding: 12px; border-radius: 12px;
+      background: #fffbeb; border: 1px solid #fde68a;
+    }
+    .reading-text { font-size: 16px; line-height: 1.85; font-family: Georgia, serif; white-space: pre-line; }
+    .summary-box {
+      background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46;
+      padding: 12px 14px; border-radius: 12px; font-weight: 700; margin-top: 12px;
+    }
+    .input-blank {
+      width: 100%; padding: 10px 12px; border: 1px solid var(--border);
+      border-radius: 10px; font-size: 15px; margin: 6px 0;
+    }
+    .hidden { display: none; }
+    .empty-state { text-align: center; padding: 36px 16px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <h1>會考英文複習</h1>
+    <select id="daySelect" class="day-select"></select>
+  </div>
+
+  <div class="container">
+    <div id="loading" class="card empty-state">載入今日會考內容中...</div>
+    <div id="app" class="hidden">
+      <div class="date-line" id="dateLine"></div>
+      <div class="hero-title">
+        <span class="day-num" id="dayNum"></span>
+        <span class="slogan">一起把英文練起來</span>
+      </div>
+
+      <div class="badges">
+        <span class="badge" id="badgeDays">🔥 已開放 1 天</span>
+        <span class="badge" id="badgeWords">🔤 已學 0 個單字</span>
+        <span class="badge" id="badgeMistakes">📝 錯題本 0 個</span>
+      </div>
+
+      <div class="card">
+        <div class="card-title">📅 今日任務</div>
+        <div class="task-item">
+          <div class="task-dot" id="dotVocab"></div>
+          <div>
+            <div><strong>學今天的 10 個新單字</strong></div>
+            <div class="task-sub">KK 音標、例句、英式美式發音都有</div>
+          </div>
+        </div>
+        <div class="task-item">
+          <div class="task-dot" id="dotGrammar"></div>
+          <div>
+            <div><strong id="taskGrammarTitle">文法練習</strong></div>
+            <div class="task-sub">規則講解 + 3 個例句 + 5 題練習</div>
+          </div>
+        </div>
+        <div class="task-item">
+          <div class="task-dot" id="dotReading"></div>
+          <div>
+            <div><strong id="taskReadingTitle">短文閱讀</strong></div>
+            <div class="task-sub">約 120 字短文 + 生字表 + 3 題測驗</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('vocab', this)">單字</button>
+        <button class="tab-btn" onclick="switchTab('grammar', this)">文法</button>
+        <button class="tab-btn" onclick="switchTab('reading', this)">閱讀</button>
+        <button class="tab-btn" onclick="switchTab('mistakes', this)">錯題本</button>
+      </div>
+
+      <!-- 單字分頁 -->
+      <div id="tab-vocab">
+        <div id="yesterdayReview"></div>
+        <div class="section-header">🔤 今日新單字（10 個）</div>
+        <div class="section-desc">國中會考 2000 單字範圍。先遮住意思自己想，想好再對照，記得點發音聽一聽。</div>
+        <div id="vocabList"></div>
+      </div>
+
+      <!-- 文法分頁 -->
+      <div id="tab-grammar" class="hidden">
+        <div class="section-header" id="grammarTitle"></div>
+        <div class="section-desc">先看懂規則和例句，再寫 5 題練習，寫完馬上批改。</div>
+        <div class="card">
+          <div id="grammarExplain" style="margin-bottom:14px;"></div>
+          <div style="font-weight:700; color:var(--primary); margin-bottom:8px;">例句</div>
+          <div id="grammarExamples"></div>
+        </div>
+        <div class="section-header" style="margin-top:18px;">✏️ 練習題（5 題）</div>
+        <div class="section-desc">選好答案再交卷，答錯會幫你解析並再出一題類似題喔！</div>
+        <div id="grammarQuiz"></div>
+        <button class="btn-primary" id="btnSubmitGrammar" onclick="submitGrammar()">交卷批改</button>
+      </div>
+
+      <!-- 閱讀分頁 -->
+      <div id="tab-reading" class="hidden">
+        <div class="section-header" id="readingTitle"></div>
+        <div class="section-desc" id="readingTopicDesc"></div>
+        <div class="card">
+          <div class="reading-text" id="readingContent"></div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:14px;">
+            <button class="btn-outline" onclick="speakReading('en-US')">🔊 美式朗讀全文</button>
+            <button class="btn-outline" onclick="speakReading('en-GB')">🔊 英式朗讀全文</button>
+            <button class="btn-outline" onclick="toggleEl('readingVocabBox')">📖 看生字表</button>
+            <button class="btn-outline" onclick="toggleEl('readingTransBox')">🇹🇼 看中文翻譯</button>
+          </div>
+          <div id="readingVocabBox" class="vocab-answer hidden"></div>
+          <div id="readingTransBox" class="vocab-answer hidden" style="font-size:14px;"></div>
+        </div>
+        <div class="section-header" style="margin-top:18px;">❓ 閱讀理解（3 題）</div>
+        <div id="readingQuiz"></div>
+        <button class="btn-primary" id="btnSubmitReading" onclick="submitReading()">送出閱讀答案</button>
+        <div id="readingSummary" class="summary-box hidden"></div>
+      </div>
+
+      <!-- 錯題本分頁 -->
+      <div id="tab-mistakes" class="hidden">
+        <div class="section-header">📝 我的錯題本</div>
+        <div class="section-desc">答錯的文法、閱讀或單字會自動收錄在這裡，考前記得回來複習！</div>
+        <div id="mistakesList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let allDays = [];
+    let currentIndex = 0;
+    let grammarAnswers = {};
+    let readingAnswers = {};
+    let state = JSON.parse(localStorage.getItem('cap_english_state') || '{"learnedWords":[],"doneDays":{},"mistakes":[]}');
+
+    function saveState() {
+      localStorage.setItem('cap_english_state', JSON.stringify(state));
+      updateBadges();
+    }
+
+    function speak(text, lang) {
+      if (!('speechSynthesis' in window)) return alert('此瀏覽器不支援語音朗讀');
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = lang;
+      u.rate = 0.92;
+      window.speechSynthesis.speak(u);
+    }
+
+    function speakReading(lang) {
+      speak(allDays[currentIndex].reading.content, lang);
+    }
+
+    function toggleEl(id) {
+      document.getElementById(id).classList.toggle('hidden');
+    }
+
+    function switchTab(tab, btn) {
+      ['vocab', 'grammar', 'reading', 'mistakes'].forEach(t => {
+        document.getElementById('tab-' + t).classList.add('hidden');
+      });
+      document.getElementById('tab-' + tab).classList.remove('hidden');
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      if (tab === 'mistakes') renderMistakes();
+    }
+
+    function updateBadges() {
+      document.getElementById('badgeDays').textContent = `🔥 已開放 ${allDays.length} 天`;
+      document.getElementById('badgeWords').textContent = `🔤 已學 ${state.learnedWords.length} 個單字`;
+      document.getElementById('badgeMistakes').textContent = `📝 錯題本 ${state.mistakes.length} 個`;
+      const dayKey = 'd' + allDays[currentIndex].day;
+      const done = state.doneDays[dayKey] || {};
+      ['Vocab', 'Grammar', 'Reading'].forEach(k => {
+        const dot = document.getElementById('dot' + k);
+        if (done[k.toLowerCase()]) { dot.classList.add('done'); dot.textContent = '✓'; }
+        else { dot.classList.remove('done'); dot.textContent = ''; }
+      });
+    }
+
+    function addMistake(type, q, answerText, explain) {
+      if (!state.mistakes.some(m => m.q === q)) {
+        state.mistakes.unshift({ id: Date.now() + Math.random(), type, q, answerText, explain });
+        saveState();
+      }
+    }
+
+    function removeMistake(id) {
+      state.mistakes = state.mistakes.filter(m => m.id !== id);
+      saveState();
+      renderMistakes();
+    }
+
+    function renderMistakes() {
+      const box = document.getElementById('mistakesList');
+      if (!state.mistakes.length) {
+        box.innerHTML = '<div class="card empty-state">目前沒有錯題，表現超棒！繼續保持 💪</div>';
+        return;
+      }
+      box.innerHTML = state.mistakes.map(m => `
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <span class="pos-tag">${m.type}</span>
+            <button class="btn-outline" onclick="removeMistake(${m.id})">✓ 我會了，移除</button>
+          </div>
+          <div class="quiz-q">${m.q}</div>
+          <div style="color:var(--success); font-weight:700; font-size:14px;">正確答案：${m.answerText}</div>
+          <div class="explain-box">${m.explain}</div>
+        </div>
+      `).join('');
+    }
+
+    function revealWord(word, idx) {
+      document.getElementById('v-ans-' + idx).classList.remove('hidden');
+      if (!state.learnedWords.includes(word)) {
+        state.learnedWords.push(word);
+      }
+      const dayKey = 'd' + allDays[currentIndex].day;
+      state.doneDays[dayKey] = state.doneDays[dayKey] || {};
+      state.doneDays[dayKey].vocab = true;
+      saveState();
+    }
+
+    function checkYesterday(prevIdx) {
+      const prevVocab = allDays[prevIdx].vocab;
+      prevVocab.forEach((v, i) => {
+        const input = document.getElementById('y-in-' + i);
+        const fb = document.getElementById('y-fb-' + i);
+        const val = input.value.trim().toLowerCase();
+        if (val === v.word.toLowerCase()) {
+          fb.innerHTML = `<span style="color:var(--success); font-weight:700;">✅ 答對了！</span>`;
+        } else {
+          fb.innerHTML = `<span style="color:var(--error); font-weight:700;">❌ 正確答案是 ${v.word}</span>（${v.zh}）`;
+          addMistake('昨日單字', `${v.example.replace(new RegExp(v.word, 'i'), '______')} (${v.zh})`, v.word, `例句翻譯：${v.exampleZh}`);
+        }
+      });
+    }
+
+    function renderDay(idx) {
+      currentIndex = idx;
+      grammarAnswers = {};
+      readingAnswers = {};
+      const d = allDays[idx];
+
+      document.getElementById('dateLine').textContent = d.date || '';
+      document.getElementById('dayNum').textContent = `第 ${d.day} 天`;
+      document.getElementById('taskGrammarTitle').textContent = `文法：${d.grammar.title}`;
+      document.getElementById('taskReadingTitle').textContent = `短文閱讀：${d.reading.topic}`;
+      updateBadges();
+
+      // 昨日單字複習
+      const yBox = document.getElementById('yesterdayReview');
+      if (idx > 0) {
+        const prev = allDays[idx - 1];
+        yBox.innerHTML = `
+          <div class="card" style="background:#fffbeb; border-color:#fde68a;">
+            <div class="card-title">🔄 複習昨天（第 ${prev.day} 天）單字填空</div>
+            <button class="btn-outline" onclick="toggleEl('yQuizBody')">展開 / 收合填空測驗</button>
+            <div id="yQuizBody" class="hidden" style="margin-top:12px;">
+              ${prev.vocab.map((v, i) => `
+                <div style="margin-bottom:10px;">
+                  <div style="font-size:14px;">${i + 1}.${v.example.replace(new RegExp(v.word, 'i'), '______')} <span style="color:var(--muted);">(${v.zh})</span></div>
+                  <input id="y-in-${i}" class="input-blank" placeholder="請拼出英文單字..." />
+                  <div id="y-fb-${i}" style="font-size:13px;"></div>
+                </div>
+              `).join('')}
+              <button class="btn-primary" onclick="checkYesterday(${idx - 1})">批改昨日單字</button>
+            </div>
+          </div>`;
+      } else {
+        yBox.innerHTML = '';
+      }
+
+      // 今日單字
+      document.getElementById('vocabList').innerHTML = d.vocab.map((v, i) => `
+        <div class="card">
+          <div class="vocab-top">
+            <div>
+              <span style="color:var(--muted); font-size:13px; margin-right:6px;">${i + 1}</span>
+              <span class="vocab-word">${v.word}</span>
+            </div>
+            <div class="audio-btns">
+              <button class="btn-outline" onclick="speak('${v.word.replace(/'/g, "\\'")}', 'en-GB')">🔊 英式</button>
+              <button class="btn-outline" onclick="speak('${v.word.replace(/'/g, "\\'")}', 'en-US')">🔊 美式</button>
+            </div>
+          </div>
+          <div class="vocab-meta">
+            <span class="pos-tag">${v.pos}</span>
+            <span class="kk">${v.kk}</span>
+          </div>
+          <button class="btn-reveal" onclick="revealWord('${v.word.replace(/'/g, "\\'")}', ${i})">👁️ 先想一想，再看意思</button>
+          <div id="v-ans-${i}" class="vocab-answer hidden">
+            <div class="vocab-zh">${v.zh}</div>
+            <div class="vocab-ex">${v.example}</div>
+            <div class="vocab-ex-zh">${v.exampleZh}</div>
+          </div>
+        </div>
+      `).join('');
+
+      // 今日文法
+      document.getElementById('grammarTitle').textContent = `📖 今日文法：${d.grammar.title}`;
+      document.getElementById('grammarExplain').textContent = d.grammar.explanation;
+      document.getElementById('grammarExamples').innerHTML = d.grammar.examples.map(ex => `
+        <div style="margin-bottom:10px;">
+          <div style="font-weight:700; font-family:Georgia, serif;">${ex.en}</div>
+          <div style="font-size:13px; color:var(--muted);">${ex.zh}</div>
+        </div>
+      `).join('');
+      document.getElementById('grammarQuiz').innerHTML = d.grammar.quiz.map((q, qi) => `
+        <div class="card" id="gq-card-${qi}">
+          <div class="quiz-q">${qi + 1}. ${q.q}</div>
+          ${q.options.map((opt, oi) => `
+            <button class="opt-btn" id="gq-${qi}-${oi}" onclick="selectOpt('grammar', ${qi},${oi})">${String.fromCharCode(65 + oi)}.${opt}</button>
+          `).join('')}
+          <div id="gq-fb-${qi}"></div>
+        </div>
+      `).join('');
+      document.getElementById('btnSubmitGrammar').disabled = false;
+
+      // 今日閱讀
+      document.getElementById('readingTitle').textContent = `📰 ${d.reading.title}`;
+      document.getElementById('readingTopicDesc').textContent = `今日主題：${d.reading.topic}。先自己讀完，再看生字表和翻譯。`;
+      document.getElementById('readingContent').textContent = d.reading.content;
+      document.getElementById('readingVocabBox').innerHTML = d.reading.vocab.map(v =>
+        `<div style="margin-bottom:4px;"><strong>${v.word}</strong> (${v.pos}) ${v.kk} — ${v.zh}</div>`
+      ).join('');
+      document.getElementById('readingVocabBox').classList.add('hidden');
+      document.getElementById('readingTransBox').textContent = d.reading.translation;
+      document.getElementById('readingTransBox').classList.add('hidden');
+      document.getElementById('readingQuiz').innerHTML = d.reading.quiz.map((q, qi) => `
+        <div class="card">
+          <div class="quiz-q">${qi + 1}. ${q.q}</div>
+          ${q.options.map((opt, oi) => `
+            <button class="opt-btn" id="rq-${qi}-${oi}" onclick="selectOpt('reading', ${qi},${oi})">${String.fromCharCode(65 + oi)}.${opt}</button>
+          `).join('')}
+          <div id="rq-fb-${qi}"></div>
+        </div>
+      `).join('');
+      document.getElementById('readingSummary').classList.add('hidden');
+    }
+
+    function selectOpt(type, qi, oi) {
+      const prefix = type === 'grammar' ? 'gq' : 'rq';
+      const store = type === 'grammar' ? grammarAnswers : readingAnswers;
+      store[qi] = oi;
+      for (let i = 0; i < 4; i++) {
+        const el = document.getElementById(`${prefix}-${qi}-${i}`);
+        if (el) el.classList.toggle('selected', i === oi);
+      }
+    }
+
+    function checkSimilar(qi, chosen) {
+      const sim = allDays[currentIndex].grammar.quiz[qi].similar;
+      const fb = document.getElementById(`sim-fb-${qi}`);
+      if (chosen === sim.answer) {
+        fb.innerHTML = `<div style="color:var(--success); font-weight:700; margin-top:6px;">🎉 太棒了，類似題答對了！${sim.explain}</div>`;
+      } else {
+        fb.innerHTML = `<div style="color:var(--error); font-weight:700; margin-top:6px;">再想想喔！正確答案是 ${sim.options[sim.answer]}。${sim.explain}</div>`;
+      }
+    }
+
+    function submitGrammar() {
+      const quiz = allDays[currentIndex].grammar.quiz;
+      quiz.forEach((q, qi) => {
+        const chosen = grammarAnswers[qi];
+        const fb = document.getElementById(`gq-fb-${qi}`);
+        q.options.forEach((_, oi) => {
+          const btn = document.getElementById(`gq-${qi}-${oi}`);
+          btn.classList.remove('selected');
+          if (oi === q.answer) btn.classList.add('correct');
+          else if (oi === chosen) btn.classList.add('wrong');
+        });
+        if (chosen === q.answer) {
+          fb.innerHTML = `<div class="explain-box">✅ 答對了！${q.explain}</div>`;
+        } else {
+          addMistake('文法', q.q, q.options[q.answer], q.explain);
+          const simHtml = q.similar ? `
+            <div class="similar-box">
+              <div style="font-weight:700; color:#92400e; margin-bottom:6px;">✨ 類似題再練一題：</div>
+              <div class="quiz-q">${q.similar.q}</div>
+              ${q.similar.options.map((o, i) => `<button class="opt-btn" onclick="checkSimilar(${qi},${i})">${String.fromCharCode(65 + i)}.${o}</button>`).join('')}
+              <div id="sim-fb-${qi}"></div>
+            </div>` : '';
+          fb.innerHTML = `<div class="explain-box">❌ 答錯囉！正確答案是 <strong>${q.options[q.answer]}</strong>。<br>${q.explain}</div>${simHtml}`;
+        }
+      });
+      const dayKey = 'd' + allDays[currentIndex].day;
+      state.doneDays[dayKey] = state.doneDays[dayKey] || {};
+      state.doneDays[dayKey].grammar = true;
+      saveState();
+    }
+
+    function submitReading() {
+      const r = allDays[currentIndex].reading;
+      r.quiz.forEach((q, qi) => {
+        const chosen = readingAnswers[qi];
+        const fb = document.getElementById(`rq-fb-${qi}`);
+        q.options.forEach((_, oi) => {
+          const btn = document.getElementById(`rq-${qi}-${oi}`);
+          btn.classList.remove('selected');
+          if (oi === q.answer) btn.classList.add('correct');
+          else if (oi === chosen) btn.classList.add('wrong');
+        });
+        if (chosen === q.answer) {
+          fb.innerHTML = `<div class="explain-box">✅ 答對了！${q.explain}</div>`;
+        } else {
+          addMistake('閱讀', q.q, q.options[q.answer], q.explain);
+          fb.innerHTML = `<div class="explain-box">❌ 答錯囉！正確答案是 <strong>${q.options[q.answer]}</strong>。<br>${q.explain}</div>`;
+        }
+      });
+      const sumBox = document.getElement
