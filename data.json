@@ -598,5 +598,314 @@
       ],
       "summary": "科學不僅充斥在我們的日常生活中，更是透過實驗與探索幫助人類解決難題並創造美好未來的思考方式。"
     }
+  },
+  {
+    "day": 3,
+    "date": "2026/12/13",
+    "vocab": [
+      {
+        "word": "active",
+        "pos": "adj.",
+        "kk": "[ˋæktɪv]",
+        "zh": "活躍的",
+        "example": "My dog is very active and loves to run in the park.",
+        "exampleZh": "我的狗非常活躍，喜歡在公園裡跑步。",
+        "example2": "Old people should stay active by walking every day.",
+        "example2Zh": "老人應該每天散步來保持活躍。"
+      },
+      {
+        "word": "balance",
+        "pos": "n. / v.",
+        "kk": "[ˋbæləns]",
+        "zh": "平衡",
+        "example": "It is important to have a balance between work and play.",
+        "exampleZh": "在工作和玩樂之間取得平衡是很重要的。",
+        "example2": "She tried to balance the books on her head.",
+        "example2Zh": "她試圖把書本平衡頂在頭上。"
+      },
+      {
+        "word": "chase",
+        "pos": "v.",
+        "kk": "[tʃes]",
+        "zh": "追逐",
+        "example": "The cat likes to chase mice in the yard.",
+        "exampleZh": "這隻貓喜歡在院子裡追老鼠。",
+        "example2": "The police officer ran to chase the thief.",
+        "example2Zh": "警察跑去追小偷。"
+      },
+      {
+        "word": "danger",
+        "pos": "n.",
+        "kk": "[ˋdendʒɚ]",
+        "zh": "危險",
+        "example": "The hikers were in great danger during the heavy snow.",
+        "exampleZh": "登山客在大雪中處於極大的危險之中。",
+        "example2": "Children should learn how to stay away from danger.",
+        "example2Zh": "孩子們應該學會如何遠離危險。"
+      },
+      {
+        "word": "educate",
+        "pos": "v.",
+        "kk": "[ˋɛdʒə͵ket]",
+        "zh": "教育",
+        "example": "Good books can educate young people.",
+        "exampleZh": "好書可以教育年輕人。",
+        "example2": "Parents want to educate their children to be honest.",
+        "example2Zh": "父母想教育孩子要誠實。"
+      },
+      {
+        "word": "fashion",
+        "pos": "n.",
+        "kk": "[ˋfæʃən]",
+        "zh": "時尚、流行",
+        "example": "She always wears clothes that are the latest fashion.",
+        "example2": "她總是穿著走在時尚尖端的衣服。",
+        "exampleZh": "她總是穿著走在時尚尖端的衣服。"
+      },
+      {
+        "word": "gradually",
+        "pos": "adv.",
+        "kk": "[ˋɡrædʒʊəlɪ]",
+        "zh": "逐漸地",
+        "example": "The weather is gradually getting warmer.",
+        "exampleZh": "天氣正逐漸變暖。",
+        "example2": "He gradually learned how to speak Chinese.",
+        "example2Zh": "他漸漸學會了怎麼說中文。"
+      },
+      {
+        "word": "honest",
+        "pos": "adj.",
+        "kk": "[ˋɑnɪst]",
+        "zh": "誠實的",
+        "example": "It is important to be an honest person.",
+        "exampleZh": "做一個誠實的人很重要。",
+        "example2": "To be honest, I don't like this movie.",
+        "example2Zh": "老實說，我不太喜歡這部電影。"
+      },
+      {
+        "word": "invite",
+        "pos": "v.",
+        "kk": "[ɪnˋvaɪt]",
+        "zh": "邀請",
+        "example": "Did you invite John to your birthday party?",
+        "exampleZh": "你邀請約翰去你的生日派對了嗎？",
+        "example2": "Thank you for inviting me to dinner.",
+        "example2Zh": "謝謝你邀請我吃晚餐。"
+      },
+      {
+        "word": "junior",
+        "pos": "adj. / n.",
+        "kk": "[ˋdʒunjɚ]",
+        "zh": "資淺的、國中部學生",
+        "example": "He is a junior high school student now.",
+        "exampleZh": "他現在是一名國中生。",
+        "example2": "She is junior to me by two years.",
+        "example2Zh": "她比我資淺兩年（或小我兩歲）。"
+      }
+    ],
+    "grammar": {
+      "title": "使役動詞 (make, have, let) 與感官動詞 (see, hear, watch) 的用法",
+      "explanation": "同學好！這在會考超常考喔！使役動詞（make, have, let）意思是「叫、讓某人去做某事」，後面接原形動詞（V.）。而感官動詞（see, hear, watch）意思是「看到、聽到」，後面可以接原形動詞（強調動作的全部過程）或是現在分詞（V-ing，強調動作正在進行）。記得，它們後面接的動詞都不是 to 哦！",
+      "examples": [
+        {
+          "en": "Mom made me clean my room yesterday.",
+          "zh": "媽媽昨天叫我打掃房間。"
+        },
+        {
+          "en": "The teacher lets us play games after class.",
+          "zh": "老師讓我們下課後玩遊戲。"
+        },
+        {
+          "en": "I saw a bird singing in the tree.",
+          "zh": "我看到一隻鳥正在樹上唱歌。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Dad made me ____ my homework before I could watch TV.",
+          "options": [
+            "finish",
+            "finishing",
+            "to finish",
+            "finished"
+          ],
+          "answer": 0,
+          "explain": "make 是使役動詞，後面接受詞後，要用原形動詞（V.），所以選 finish。",
+          "similar": {
+            "q": "The boss had his secretary ____ the letters.",
+            "options": [
+              "typing",
+              "typed",
+              "type",
+              "to type"
+            ],
+            "answer": 2,
+            "explain": "have 在這裡當使役動詞（叫、使），後面接原形動詞 type。"
+          }
+        },
+        {
+          "q": "Don't let him ____ your computer without asking.",
+          "options": [
+            "use",
+            "using",
+            "to use",
+            "used"
+          ],
+          "answer": 0,
+          "explain": "let 是使役動詞，後面接原形動詞 use。",
+          "similar": {
+            "q": "My parents let me ____ up late on weekends.",
+            "options": [
+              "staying",
+              "stay",
+              "to stay",
+              "stayed"
+            ],
+            "answer": 1,
+            "explain": "let 是使役動詞，後面直接加原形動詞 stay。"
+          }
+        },
+        {
+          "q": "We saw the little boy ____ across the street safely.",
+          "options": [
+            "walk",
+            "walks",
+            "walked",
+            "to walk"
+          ],
+          "answer": 0,
+          "explain": "see 是感官動詞，後面可接原形動詞表示看到整個動作，故選 walk。",
+          "similar": {
+            "q": "I heard someone ____ my name outside the door.",
+            "options": [
+              "call",
+              "calling",
+              "calls",
+              "called"
+            ],
+            "answer": 0,
+            "explain": "hear 是感官動詞，後面接原形動詞 call。"
+          }
+        },
+        {
+          "q": "The funny story made all of us ____.",
+          "options": [
+            "laugh",
+            "laughing",
+            "to laugh",
+            "laughed"
+          ],
+          "answer": 0,
+          "explain": "make 是使役動詞，後面接原形動詞 laugh。",
+          "similar": {
+            "q": "Her sad story made me ____.",
+            "options": [
+              "crying",
+              "cry",
+              "cried",
+              "to cry"
+            ],
+            "answer": 1,
+            "explain": "make 為使役動詞，後面接原形動詞 cry。"
+          }
+        },
+        {
+          "q": "Listen! Can you hear the birds ____ in the morning?",
+          "options": [
+            "sing",
+            "sang",
+            "sung",
+            "to sing"
+          ],
+          "answer": 0,
+          "explain": "hear 是感官動詞，後面接原形動詞 sing。",
+          "similar": {
+            "q": "Did you see Jack ____ into the swimming pool?",
+            "options": [
+              "jump",
+              "jumping",
+              "jumped",
+              "to jump"
+            ],
+            "answer": 0,
+            "explain": "see 是感官動詞，後面接原形動詞 jump。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "動物",
+      "title": "Amazing Animals in the Wild",
+      "content": "Animals in the wild have amazing ways to survive. Take the chameleon for example. It can change its skin color to hide from danger. When it sits on green leaves, it turns green. This keeps it safe from big animals that want to eat it. Another smart animal is the honeybee. Bees work together in a group to build their home and look for food. They use a special dance to tell other bees where to find flowers. Mother bears are very active when protecting their babies. They will bravely chase away any animal that comes too close. Nature is truly full of wonders and clever creatures.",
+      "vocab": [
+        {
+          "word": "wild",
+          "pos": "n. / adj.",
+          "kk": "[waɪld]",
+          "zh": "野外、野生的"
+        },
+        {
+          "word": "survive",
+          "pos": "v.",
+          "kk": "[sɚˋvaɪv]",
+          "zh": "存活、生存"
+        },
+        {
+          "word": "chameleon",
+          "pos": "n.",
+          "kk": "[kəˋmiljən]",
+          "zh": "變色龍"
+        },
+        {
+          "word": "protect",
+          "pos": "v.",
+          "kk": "[prəˋtɛkt]",
+          "zh": "保護"
+        },
+        {
+          "word": "creature",
+          "pos": "n.",
+          "kk": "[ˋkritʃɚ]",
+          "zh": "生物"
+        }
+      ],
+      "translation": "野外動物有著驚人的生存方式。以變色龍為例，牠可以改變皮膚顏色來躲避危險。當牠坐在綠葉上時，牠就會變成綠色。這能保護牠免受想吃牠的大型動物傷害。另一種聰明的動物是蜜蜂。蜜蜂成群結隊地建造家園和尋找食物。牠們用一種特殊的舞蹈告訴其他蜜蜂去哪裡找花朵。母熊在保護幼崽時非常活躍。牠們會勇敢地趕走任何靠得太近的動物。大自然真是充滿了奇蹟和聰明的生物。",
+      "quiz": [
+        {
+          "q": "Why does a chameleon change its skin color?",
+          "options": [
+            "To look for food more easily.",
+            "To hide from danger and stay safe.",
+            "To talk to other animals.",
+            "To make its home warmer."
+          ],
+          "answer": 1,
+          "explain": "根據文章內容，變色龍改變皮膚顏色是為了躲避危險（hide from danger）並保持安全。"
+        },
+        {
+          "q": "How do honeybees tell other bees where food is?",
+          "options": [
+            "By making loud noises.",
+            "By using a special dance.",
+            "By leaving sweet honey on trees.",
+            "By flying very high in the sky."
+          ],
+          "answer": 1,
+          "explain": "文章提到：They use a special dance to tell other bees where to find flowers.（牠們用特殊的舞蹈來告訴其他蜜蜂花在哪裡。）"
+        },
+        {
+          "q": "What will mother bears do when another animal comes too close to their babies?",
+          "options": [
+            "They will run away quickly.",
+            "They will share their food.",
+            "They will bravely chase it away.",
+            "They will climb up a high tree."
+          ],
+          "answer": 2,
+          "explain": "文章指出：They will bravely chase away any animal that comes too close.（牠們會勇敢地趕走任何靠得太近的動物。）"
+        }
+      ],
+      "summary": "野生動物擁有各自獨特且聰明的生存與防衛方式。"
+    }
   }
 ]
