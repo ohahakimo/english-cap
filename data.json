@@ -907,5 +907,315 @@
       ],
       "summary": "野生動物擁有各自獨特且聰明的生存與防衛方式。"
     }
+  },
+  {
+    "day": 4,
+    "date": "2026/12/14",
+    "vocab": [
+      {
+        "word": "knock",
+        "pos": "v.",
+        "kk": "[nɑk]",
+        "zh": "敲、擊",
+        "example": "Please knock on the door before you enter.",
+        "exampleZh": "進入之前請先敲門。",
+        "example2": "Someone is knocking at the front door.",
+        "example2Zh": "有人正在敲大門。"
+      },
+      {
+        "word": "major",
+        "pos": "adj.",
+        "kk": "[ˋmedʒɚ]",
+        "zh": "主要的、重大 的",
+        "example": "English is a major subject in junior high school.",
+        "exampleZh": "英文是國中的主要科目。",
+        "example2": "Traffic is a major problem in this big city.",
+        "example2Zh": "交通是大城市中的一個主要問題。"
+      },
+      {
+        "word": "narrow",
+        "pos": "adj.",
+        "kk": "[ˋnæro]",
+        "zh": "狹窄的",
+        "example": "The street is too narrow for big cars to pass.",
+        "exampleZh": "這條街太窄了，大車無法通行。",
+        "example2": "He walked down a narrow path in the park.",
+        "example2Zh": "他走在公園裡的一條小徑上。"
+      },
+      {
+        "word": "package",
+        "pos": "n.",
+        "kk": "[ˋpækɪdʒ]",
+        "zh": "包裹",
+        "example": "I received a package from my friend yesterday.",
+        "exampleZh": "我昨天收到一個來自朋友的包裹。",
+        "example2": "Don't forget to pick up the package at the post office.",
+        "example2Zh": "別忘了去郵局領包裹。"
+      },
+      {
+        "word": "quiet",
+        "pos": "adj.",
+        "kk": "[ˋkwaɪət]",
+        "zh": "安靜的",
+        "example": "Please keep quiet while the teacher is speaking.",
+        "exampleZh": "老師說話時請保持安靜。",
+        "example2": "I like to read books in a quiet room.",
+        "example2Zh": "我喜歡在安靜的房間裡看書。"
+      },
+      {
+        "word": "raise",
+        "pos": "v.",
+        "kk": "[rez]",
+        "zh": "舉起、提高、養育",
+        "example": "If you have any questions, please raise your hand.",
+        "exampleZh": "如果你有任何問題，請舉手。",
+        "example2": "Her parents worked hard to raise four children.",
+        "example2Zh": "她的父母努力扶養四個孩子長大。"
+      },
+      {
+        "word": "search",
+        "pos": "v. / n.",
+        "kk": "[sɝtʃ]",
+        "zh": "搜尋、尋找",
+        "example": "The police are searching for the lost boy.",
+        "exampleZh": "警察正在尋找那個失蹤的男孩。",
+        "example2": "After a long search, she found her keys.",
+        "example2Zh": "經過長時間的尋找，她找到了鑰匙。"
+      },
+      {
+        "word": "taste",
+        "pos": "v. / n.",
+        "kk": "[test]",
+        "zh": "品嚐、味道",
+        "example": "This soup tastes delicious. Can I have more?",
+        "exampleZh": "這湯喝起來真美味。我可以再喝一點嗎？",
+        "example2": "Everyone has different tastes in music.",
+        "example2Zh": "每個人對音樂的品味都不同。"
+      },
+      {
+        "word": "useful",
+        "pos": "adj.",
+        "kk": "[ˋjusfəl]",
+        "zh": "有用的",
+        "example": "A smartphone is a very useful tool for daily life.",
+        "exampleZh": "智慧型手機是日常生活中非常實用的工具。",
+        "example2": "Thank you for the useful advice.",
+        "example2Zh": "謝謝你提供的實用建議。"
+      },
+      {
+        "word": "valuable",
+        "pos": "adj.",
+        "kk": "[ˋvæljʊəb!]",
+        "zh": "有價值的、寶貴的",
+        "example": "Time is more valuable than money.",
+        "exampleZh": "時間比金錢更有價值。",
+        "example2": "Thank you for sharing your valuable experience with us.",
+        "example2Zh": "謝謝你與我們分享你的寶貴經驗。"
+      }
+    ],
+    "grammar": {
+      "title": "感官動詞 (see, hear, watch, listen to, feel) 的用法",
+      "explanation": "哈囉！當我們要表達「看到、聽到、感覺到」某人正在做某事，或做了某事時，後面常接「原形動詞（強調全過程或事實）」或「現在分詞 V-ing（強調動作正在進行）」。記得後面千萬不要加 to 喔！",
+      "examples": [
+        {
+          "en": "I saw him cross the street.",
+          "zh": "我看到他過馬路（看到整個過程）。"
+        },
+        {
+          "en": "She heard someone singing in the next room.",
+          "zh": "她聽到有人正在隔壁房間唱歌（聽到時正在進行）。"
+        },
+        {
+          "en": "We watched the sun go down.",
+          "zh": "我們觀看太陽落下。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Look! I saw a little bird ____ in our garden just now.",
+          "options": [
+            "sing",
+            "sang",
+            "to sing",
+            "sings"
+          ],
+          "answer": 0,
+          "explain": "saw 是感官動詞，後面接原形動詞 (sing) 或 V-ing。選項中只有 sing 是正確的原形動詞型態。",
+          "similar": {
+            "q": "Did you hear Mom ____ in the kitchen?",
+            "options": [
+              "cook",
+              "cooked",
+              "to cook",
+              "cooks"
+            ],
+            "answer": 0,
+            "explain": "hear 也是感官動詞，後面直接接原形動詞 cook。"
+          }
+        },
+        {
+          "q": "When I passed the park, I watched children ____ basketball happily.",
+          "options": [
+            "play",
+            "played",
+            "playing",
+            "to play"
+          ],
+          "answer": 2,
+          "explain": "當我經過時，孩子們「正在」打籃球，強調動作的進行中，因此使用 V-ing (playing) 最合適。",
+          "similar": {
+            "q": "I listened to the girl ____ a sweet song on the stage.",
+            "options": [
+              "sing",
+              "sang",
+              "sung",
+              "to sing"
+            ],
+            "answer": 0,
+            "explain": "listen to 為感官動詞，後方接原形動詞 sing。"
+          }
+        },
+        {
+          "q": "The teacher didn't notice Kevin ____ comic books under his desk.",
+          "options": [
+            "read",
+            "reads",
+            "reading",
+            "to read"
+          ],
+          "answer": 2,
+          "explain": "notice（注意到）為感官動詞，強調當時正在偷看漫畫，因此用 reading 表進行。",
+          "similar": {
+            "q": "Can you feel the earth ____ during the big earthquake?",
+            "options": [
+              "shake",
+              "shook",
+              "shaking",
+              "to shake"
+            ],
+            "answer": 2,
+            "explain": "feel 是感官動詞，大地震時感覺到大地「正在」搖晃，用 shaking。"
+          }
+        },
+        {
+          "q": "Helen felt a bug ____ on her arm and screamed.",
+          "options": [
+            "crawl",
+            "crawled",
+            "crawling",
+            "crawls"
+          ],
+          "answer": 2,
+          "explain": "feel 當感官動詞用時，蟲子爬行是一個過程或當下的狀態，用 crawling 或 crawl 皆可，但會考常考進行中的 V-ing 或原形，此處選項 crawl 與 crawling，選 crawling 強調瞬間感覺到的爬行動態。",
+          "similar": {
+            "q": "I watched the train ____ away slowly.",
+            "options": [
+              "move",
+              "moving",
+              "moved",
+              "to move"
+            ],
+            "answer": 1,
+            "explain": "觀看火車緩緩開走，moving 強調火車正在移動的過程。"
+          }
+        },
+        {
+          "q": "We all heard the heavy door ____ open in the middle of the night.",
+          "options": [
+            "bang",
+            "banging",
+            "banged",
+            "to bang"
+          ],
+          "answer": 0,
+          "explain": "聽到砰的一聲巨響，強調聲音發生的完整事實或瞬間動作，用原形動詞 bang。",
+          "similar": {
+            "q": "She felt something ____ her shoulder.",
+            "options": [
+              "touch",
+              "touched",
+              "touching",
+              "to touch"
+            ],
+            "answer": 2,
+            "explain": "感覺到某物碰觸肩膀，用 touching 表正在接觸。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "文化",
+      "title": "Celebrating the Moon Festival",
+      "content": "Culture makes our world colorful and unique. In Taiwan, one of the most important cultural events is the Moon Festival. Families always gather together on this special night. They look up at the bright full moon, eat sweet mooncakes, and share delicious pomelos. In recent years, having a barbecue outdoors has also become a popular tradition for many people. This festival is not only a time for great food, but it is also a wonderful chance to show love and thanks to family members. Understanding different cultural traditions helps us connect with one another and brings our hearts closer.",
+      "vocab": [
+        {
+          "word": "event",
+          "pos": "n.",
+          "kk": "[ɪˋvɛnt]",
+          "zh": "活動、事件"
+        },
+        {
+          "word": "pomelo",
+          "pos": "n.",
+          "kk": "[ˋpɑmɪlo]",
+          "zh": "柚子"
+        },
+        {
+          "word": "outdoors",
+          "pos": "adv.",
+          "kk": "[ˋaʊtˋdɔrz]",
+          "zh": "在戶外"
+        },
+        {
+          "word": "tradition",
+          "pos": "n.",
+          "kk": "[trəˋdɪʃən]",
+          "zh": "傳統"
+        },
+        {
+          "word": "connect",
+          "pos": "v.",
+          "kk": "[kəˋnɛkt]",
+          "zh": "連結、聯繫"
+        }
+      ],
+      "translation": "文化讓我們的世界多采多姿且獨一無二。在台灣，最重要的文化活動之一就是中秋節。每到這個特別的夜晚，家人總是聚在一起。他們仰望明亮的滿月，吃著甜美的月餅，並分享美味的柚子。最近幾年，在戶外烤肉也成為許多人受歡迎的傳統。這個節日不僅是享用美食的時刻，也是向家人表達愛與感謝的好機會。理解不同的文化傳統有助於我們彼此聯繫，讓彼此的心更靠近。",
+      "quiz": [
+        {
+          "q": "What is one of the most important cultural events in Taiwan mentioned in the article?",
+          "options": [
+            "The Dragon Boat Festival",
+            "The Moon Festival",
+            "The Lantern Festival",
+            "New Year's Eve"
+          ],
+          "answer": 1,
+          "explain": "文章開頭提到：「In Taiwan, one of the most important cultural events is the Moon Festival.」故選 Moon Festival。"
+        },
+        {
+          "q": "Which new activity has become a popular tradition for many people during this festival?",
+          "options": [
+            "Having a barbecue outdoors",
+            "Flying kites in the park",
+            "Swimming in the river",
+            "Watching movies at home"
+          ],
+          "answer": 0,
+          "explain": "文章第三句提到：「...having a barbecue outdoors has also become a popular tradition for many people.」"
+        },
+        {
+          "q": "According to the article, why are cultural traditions important?",
+          "options": [
+            "They help us make more money.",
+            "They help us connect with one another.",
+            "They make the weather better.",
+            "They help us win games."
+          ],
+          "answer": 1,
+          "explain": "文章結尾說明：「Understanding different cultural traditions helps us connect with one another...」"
+        }
+      ],
+      "summary": "中秋節是台灣重要的文化傳統，透過聚會與美食拉近家人與人之間的距離。"
+    }
   }
 ]
