@@ -1746,5 +1746,325 @@
       ],
       "summary": "科技讓生活便利，但我們應適度平衡螢幕使用時間。"
     }
+  },
+  {
+    "day": 7,
+    "date": "2026/12/14",
+    "vocab": [
+      {
+        "word": "think of",
+        "source": "L5",
+        "pos": "v. phr.",
+        "kk": "[θɪŋk ʌv]",
+        "zh": "想到；腦袋浮現；想出點子；補充：區別：think about（仔細考慮）",
+        "example": "Can you think of a better way to solve this problem?",
+        "exampleZh": "你能想出一個更好的方法來解決這個問題嗎？",
+        "example2": "When I saw the beach, I couldn't help but think of my last summer vacation.",
+        "example2Zh": "當我看到海灘時，我不禁想起了上個暑假。"
+      },
+      {
+        "word": "get along",
+        "source": "L5",
+        "pos": "v. phr.",
+        "kk": "[ɡɛt əˋlɔŋ]",
+        "zh": "友好相處",
+        "example": "It is important for brothers and sisters to get along with each other.",
+        "exampleZh": "兄弟姊妹之間互相友好相處是很重要的。",
+        "example2": "Does your new dog get along well with your cat?",
+        "example2Zh": "你的新狗狗和貓咪相處得好嗎？"
+      },
+      {
+        "word": "Mother's Day",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋmʌðɚz de]",
+        "zh": "母親節；補充：節日",
+        "example": "We always buy a big cake for our mom on Mother's Day.",
+        "exampleZh": "我們總是在母親節為媽媽買一個大蛋糕。",
+        "example2": "Mother's Day is coming soon; what gift should we prepare?",
+        "example2Zh": "母親節快到了，我們應該準備什麼禮物呢？"
+      },
+      {
+        "word": "a game-changer",
+        "source": "E4_MUST",
+        "pos": "n. phr.",
+        "kk": "[ə ɡem ˋtʃendʒɚ]",
+        "zh": "改變局勢的關鍵；補充：115-E4 必備 #54（英文要會拼：game-changer）",
+        "example": "The new smartphone app is a game-changer for online shopping.",
+        "exampleZh": "這個新的智慧型手機應用程式是網路購物的一大關鍵改變。",
+        "example2": "This modern invention proved to be a game-changer in the medical field.",
+        "example2Zh": "事實證明，這項現代發明是醫療領域中改變局勢的關鍵。"
+      },
+      {
+        "word": "a critical shortage of organs",
+        "source": "E4_MUST",
+        "pos": "n. phr.",
+        "kk": "[ə ˋkrɪtɪkəl ˋʃɔrtɪdʒ ʌv ˋɔrɡənz]",
+        "zh": "器官嚴重短缺；補充：115-E4 必備 #85（英文要會拼：shortage）",
+        "example": "Doctors are facing a critical shortage of organs for patients who need them.",
+        "exampleZh": "醫生們正面臨需要器官的病患之器官嚴重短缺問題。",
+        "example2": "The hospital reported a critical shortage of organs this year.",
+        "example2Zh": "該醫院今年通報了器官嚴重短缺的情況。"
+      },
+      {
+        "word": "pacifism",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ˋpæsə͵fɪzəm]",
+        "zh": "和平主義；補充：115-E4 認得 #80",
+        "example": "He believes in pacifism and is against all kinds of wars.",
+        "exampleZh": "他信仰和平主義，反對所有形式的戰爭。",
+        "example2": "The writer's latest book strongly promotes the ideas of pacifism.",
+        "example2Zh": "這位作家的最新著作強力宣揚和平主義的理念。"
+      },
+      {
+        "word": "inflation",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ɪnˋfleʃən]",
+        "zh": "通貨膨脹；補充：115-E4 認得 #15",
+        "example": "High inflation makes everyday goods much more expensive than before.",
+        "example2": "The government is trying to find ways to control the rising inflation.",
+        "exampleZh": "政府正試圖尋找控制日益上升的通貨膨脹的方法。",
+        "example2Zh": "高通膨讓日常用品比以前貴得多。"
+      },
+      {
+        "word": "library",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋlaɪ͵brɛri]",
+        "zh": "圖書館",
+        "example": "I like to read books quietly in the school library.",
+        "exampleZh": "我喜歡安靜地在學校圖書館看書。",
+        "example2": "She borrowed three storybooks from the library yesterday.",
+        "example2Zh": "她昨天從圖書館借了三本故事書。"
+      },
+      {
+        "word": "umbrella",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ʌmˋbrɛlə]",
+        "zh": "雨傘",
+        "example": "Don't forget to take an umbrella with you because it's going to rain.",
+        "exampleZh": "別忘了帶雨傘，因為快要下雨了。",
+        "example2": "He left his umbrella on the bus this morning.",
+        "example2Zh": "他今天早上把雨傘忘在公車上了。"
+      },
+      {
+        "word": "pleasant",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋplɛzənt]",
+        "zh": "令人愉快的、舒適的",
+        "example": "We had a pleasant talk during lunch.",
+        "exampleZh": "我們在午餐時進行了一場愉快的談話。",
+        "example2": "The weather today is very pleasant for a walk in the park.",
+        "example2Zh": "今天的天氣非常適合在公園散步。"
+      }
+    ],
+    "grammar": {
+      "title": "before 的詞性與句型",
+      "explanation": "哈囉！今天我們要來搞懂 before 的兩種用法：\n1. 當「介系詞 (prep.)」時：後面直接接動名詞 (V-ing) 或名詞，表示「在……之前」。例如：before going to bed（上床睡覺前）。\n2. 當「連接詞 (conj.)」時：後面接一個完整的句子（主詞＋動詞），表示「在……之前」。例如：before I go to bed（在我去上床睡覺之前）。只要看它後面接的是 V-ing 還是完整句子，就不會搞錯囉！",
+      "examples": [
+        {
+          "en": "Wash your hands before eating dinner.",
+          "zh": "吃晚餐前先洗手。（before 當介系詞，後接 V-ing）"
+        },
+        {
+          "en": "Wash your hands before you eat dinner.",
+          "zh": "在你吃晚餐前先洗手。（before 當連接詞，後接完整句子）"
+        },
+        {
+          "en": "She finished her homework before going out.",
+          "zh": "她在外出前寫完了功課。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Please check all your answers carefully ______ you hand in the test paper.",
+          "options": [
+            "after",
+            "before",
+            "during",
+            "because"
+          ],
+          "answer": 1,
+          "explain": "空格後接了完整句子「you hand in the test paper（你交試卷）」且語意邏輯上應為「在……之前」，因此要用連接詞 before。",
+          "similar": {
+            "q": "Remember to turn off the lights ______ leaving the classroom.",
+            "options": [
+              "before",
+              "because",
+              "if",
+              "although"
+            ],
+            "answer": 0,
+            "explain": "空格後接了動名詞短語「leaving the classroom（離開教室）」，表示在離開教室「之前」，所以選介系詞 before。"
+          }
+        },
+        {
+          "q": "Ben brushed his teeth ______ going to bed last night.",
+          "options": [
+            "before",
+            "because",
+            "if",
+            "when"
+          ],
+          "answer": 0,
+          "explain": "空格後方接的是動名詞「going to bed」，符合介系詞後面接 V-ing 的規則，表示「在……之前」。",
+          "similar": {
+            "q": "Jason washed his face ______ he went to bed last night.",
+            "options": [
+              "before",
+              "during",
+              "after",
+              "until"
+            ],
+            "answer": 0,
+            "explain": "空格後面是完整子句「he went to bed」，此處的 before 當連接詞使用，表示上床睡覺之前。"
+          }
+        },
+        {
+          "q": "We should think of a good plan ______ we start the project.",
+          "options": [
+            "before",
+            "until",
+            "although",
+            "because"
+          ],
+          "answer": 0,
+          "explain": "句意為「在我們開始專案之前，應該想出一個好計畫。」後面接完整子句，故選連接詞 before。",
+          "similar": {
+            "q": "Always think carefully ______ making a big decision.",
+            "options": [
+              "before",
+              "while",
+              "because",
+              "if"
+            ],
+            "answer": 0,
+            "explain": "空格後接動名詞「making a big decision」，表示做重大決定「之前」，選 before。"
+          }
+        },
+        {
+          "q": "______ eating breakfast, Mia likes to read the newspaper.",
+          "options": [
+            "Before",
+            "Because",
+            "If",
+            "Although"
+          ],
+          "answer": 0,
+          "explain": "句首空格後接動名詞「eating breakfast」，表示在吃早餐前，用介系詞 Before（注意句首字首大寫）。",
+          "similar": {
+            "q": "______ you leave, please clean up your desk.",
+            "options": [
+              "Before",
+              "Because",
+              "During",
+              "After"
+            ],
+            "answer": 0,
+            "explain": "句首空格後接完整句子「you leave」，表示在你離開之前，選 Before。"
+          }
+        },
+        {
+          "q": "I always check the weather report ______ I go out with an umbrella.",
+          "options": [
+            "before",
+            "because",
+            "although",
+            "if"
+          ],
+          "answer": 0,
+          "explain": "此處需要連接詞來連接兩個句子，表示在出門帶著雨傘「之前」會先看氣象預報。",
+          "similar": {
+            "q": "Make sure to take an umbrella ______ going out on a rainy day.",
+            "options": [
+              "before",
+              "because",
+              "until",
+              "so"
+            ],
+            "answer": 0,
+            "explain": "後方為 V-ing「going out」，表示雨天出門「之前」，需用介系詞 before。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "日常生活",
+      "title": "A Busy and Pleasant Day",
+      "content": "Today is Mother's Day, and it is a very special day for Mia. Before getting up, she wants to think of a nice gift for her mom. She opens her book from the library and drinks a glass of warm water. Later, Mia and her brother decide to get along well today and cook lunch together. However, they face a small problem: there is a critical shortage of fresh vegetables in the kitchen because of high inflation. Luckily, they find some nice ingredients in the fridge. After eating a pleasant meal, Mia feels that this simple daily life is truly a game-changer for her mood.",
+      "vocab": [
+        {
+          "word": "special",
+          "pos": "adj.",
+          "kk": "[ˋspɛʃəl]",
+          "zh": "特別的"
+        },
+        {
+          "word": "fresh",
+          "pos": "adj.",
+          "kk": "[frɛʃ]",
+          "zh": "新鮮的"
+        },
+        {
+          "word": "vegetable",
+          "pos": "n.",
+          "kk": "[ˋvɛdʒətəbəl]",
+          "zh": "蔬菜"
+        },
+        {
+          "word": "fridge",
+          "pos": "n.",
+          "kk": "[frɪdʒ]",
+          "zh": "冰箱"
+        },
+        {
+          "word": "mood",
+          "pos": "n.",
+          "kk": "[mud]",
+          "zh": "心情"
+        }
+      ],
+      "translation": "今天是母親節，對米亞（Mia）來說這是個非常特別的日子。在起床之前，她想為媽媽想一份好禮物。她打開從圖書館借來的書，喝了一杯溫水。後來，米亞和哥哥決定今天要好好相處，並一起煮午餐。然而，他們面臨了一個小問題：由於高通貨膨脹，廚房裡新鮮蔬菜嚴重短缺。幸運的是，他們在冰箱裡找到了一些不錯的食材。吃完一頓愉快的餐點後，米亞覺得這種簡單的日常生活真的是她心情轉變的關鍵。",
+      "quiz": [
+        {
+          "q": "What special day is it in the story?",
+          "options": [
+            "Father's Day",
+            "Mother's Day",
+            "Mia's birthday",
+            "New Year's Day"
+          ],
+          "answer": 1,
+          "explain": "根據文章開頭「Today is Mother's Day...」可知今天是母親節。"
+        },
+        {
+          "q": "Why was there a shortage of fresh vegetables in the kitchen?",
+          "options": [
+            "Because of high inflation",
+            "Because the library was closed",
+            "Because Mia forgot to buy them",
+            "Because her brother ate them all"
+          ],
+          "answer": 0,
+          "explain": "根據文章內容「...there is a critical shortage of fresh vegetables in the kitchen because of high inflation.」可知是因為高通膨導致蔬菜短缺。"
+        },
+        {
+          "q": "What did Mia and her brother do together?",
+          "options": [
+            "They went to the library.",
+            "They cleaned the living room.",
+            "They cooked lunch together.",
+            "They went shopping for new clothes."
+          ],
+          "answer": 2,
+          "explain": "根據文章「...Mia and her brother decide to get along well today and cook lunch together.」可知他們一起煮了午餐。"
+        }
+      ],
+      "summary": "米亞在母親節這天與哥哥和睦相處並親手準備午餐，在簡單的日常生活中度過了一個美好又特別的日子。"
+    }
   }
 ]

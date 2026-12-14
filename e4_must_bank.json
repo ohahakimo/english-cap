@@ -158,205 +158,375 @@
       "word": "moral judgment",
       "pos": "n.",
       "zh": "道德判斷",
-      "note": "115-E4 必備 #15（英文要會拼：judgment）"
+      "note": "115-E4 必備 #15（英文要會拼：judgment）",
+      "kk": "[ˋmɔrəl ˋdʒʌdʒmənt]",
+      "example": "Machines still cannot make moral judgment like humans do.",
+      "exampleZh": "機器仍然無法像人類一樣做出道德判斷。",
+      "example2": "Developing good moral judgment is important for teenagers.",
+      "example2Zh": "培養良好的道德判斷對青少年來說很重要。"
     },
     {
       "word": "qualities machines cannot fully replicate",
       "pos": "phr.",
       "zh": "機器無法完全複製的特質",
-      "note": "115-E4 必備 #16（英文要會拼：replicate）"
+      "note": "115-E4 必備 #16（英文要會拼：replicate）",
+      "kk": "[ˋkwɑlətiz məˋʃinz ˋkænot ˋfʊli ˋrɛplɪ͵ket]",
+      "example": "Empathy is one of the qualities machines cannot fully replicate.",
+      "exampleZh": "同理心是機器無法完全複製的特質之一。",
+      "example2": "Creativity and love are qualities machines cannot fully replicate.",
+      "example2Zh": "創造力與愛是機器無法完全複製的特質。"
     },
     {
       "word": "excel at diagnosing diseases",
       "pos": "phr.",
       "zh": "擅長診斷疾病",
-      "note": "115-E4 必備 #17（英文要會拼：diagnosing）"
+      "note": "115-E4 必備 #17（英文要會拼：diagnosing）",
+      "kk": "[ɪkˋsɛl ət daɪəgˋnozɪŋ dɪˋzizɪz]",
+      "example": "Modern medical AI can excel at diagnosing diseases quickly.",
+      "exampleZh": "這個智慧電腦系統非常擅長診斷疾病。",
+      "example2": "The smart computer system can excel at diagnosing diseases.",
+      "example2Zh": ""
     },
     {
       "word": "provide emotional support",
       "pos": "phr.",
       "zh": "提供情感支持",
-      "note": "115-E4 必備 #18（英文要會拼：emotional）"
+      "note": "115-E4 必備 #18（英文要會拼：emotional）",
+      "kk": "[prəˋvaɪd ɪˋmoʃənəl səˋpɔrt]",
+      "example": "Friends can provide emotional support when you are sad.",
+      "exampleZh": "當你難過時，朋友可以提供情感支持。",
+      "example2": "Pets often provide emotional support for lonely people.",
+      "example2Zh": "寵物經常為孤單的人提供情感支持。"
     },
     {
       "word": "remain unmatched",
       "pos": "phr.",
       "zh": "依然無可匹敵",
-      "note": "115-E4 必備 #19（英文要會拼：unmatched）"
+      "note": "115-E4 必備 #19（英文要會拼：unmatched）",
+      "kk": "[rɪˋmen ʌnˋmætʃt]",
+      "example": "Human creativity will always remain unmatched by computers.",
+      "exampleZh": "人類的創造力將永遠無可比擬。",
+      "example2": "Her talent in music seemed to remain unmatched.",
+      "example2Zh": "她在音樂上的才華似乎依然無可匹敵。"
     },
     {
       "word": "in the blink of an eye",
       "pos": "phr.",
       "zh": "一眨眼之間",
-      "note": "115-E4 必備 #20（英文要會拼：blink）"
+      "note": "115-E4 必備 #20（英文要會拼：blink）",
+      "kk": "[ɪn ðə blɪŋk ʌv ən aɪ]",
+      "example": "The magician made the rabbit disappear in the blink of an eye.",
+      "exampleZh": "魔術師一眨眼就讓兔子消失了。",
+      "example2": "Time passed in the blink of an eye during the summer vacation.",
+      "example2Zh": "暑假期間時間一眨眼就過去了。"
     },
     {
       "word": "generate content",
       "pos": "phr.",
       "zh": "產生內容",
-      "note": "115-E4 必備 #21（英文要會拼：generate）"
+      "note": "115-E4 必備 #21（英文要會拼：generate）",
+      "kk": "[ˋdʒɛnə͵ret ˋkɑntɛnt]",
+      "example": "AI tools can help students generate content for their reports.",
+      "exampleZh": "AI 工具可以幫助學生為報告產生內容。",
+      "example2": "It is easy for the new software to generate content automatically.",
+      "example2Zh": "這套新軟體要自動產生內容非常容易。"
     },
     {
       "word": "lack originality",
       "pos": "phr.",
       "zh": "缺乏原創性",
-      "note": "115-E4 必備 #22（英文要會拼：originality）"
+      "note": "115-E4 必備 #22（英文要會拼：originality）",
+      "kk": "[læk ə͵rɪdʒəˋnælətɪ]",
+      "example": "Some people think computer-made art can lack originality.",
+      "exampleZh": "有些人認為電腦創作的藝術可能缺乏原創性。",
+      "example2": "His story was boring because it seemed to lack originality.",
+      "example2Zh": "他的故事很無聊，因為它似乎缺乏原創性。"
     },
     {
       "word": "a double-edged sword",
       "pos": "n.",
       "zh": "一把雙面刃",
-      "note": "115-E4 必備 #23（英文要會拼：sword）"
+      "note": "115-E4 必備 #23（英文要會拼：sword）",
+      "kk": "[ə ˋdʌbəl͵ɛdʒd sord]",
+      "example": "Artificial intelligence is like a double-edged sword.",
+      "exampleZh": "人工智慧就像是一把雙面刃。",
+      "example2": "Social media can be a double-edged sword for teenagers.",
+      "example2Zh": "社群媒體對青少年來說可能是一把雙面刃。"
     },
     {
       "word": "lead to job cuts",
       "pos": "phr.",
       "zh": "導致裁員",
-      "note": "115-E4 必備 #24（英文要會拼：cuts）"
+      "note": "115-E4 必備 #24（英文要會拼：cuts）",
+      "kk": "[lid tu dʒɑb kʌts]",
+      "example": "New technology might lead to job cuts in some factories.",
+      "exampleZh": "新科技可能會導致某些工廠裁員。",
+      "example2": "The company's financial problems will lead to job cuts.",
+      "example2Zh": "公司的財務問題將會導致裁員。"
     },
     {
       "word": "walk on thin ice",
       "pos": "phr.",
       "zh": "如履薄冰",
-      "note": "115-E4 必備 #25（英文要會拼：ice）"
+      "note": "115-E4 必備 #25（英文要會拼：ice）",
+      "kk": "[wɔk ɑn θɪn aɪs]",
+      "example": "If you lie to the teacher again, you are walking on thin ice.",
+      "exampleZh": "如果你對老師說謊，你就是在如履薄冰。",
+      "example2": "He was walking on thin ice by breaking the school rules so often.",
+      "example2Zh": "他經常違反校規，簡直是如履薄冰。"
     },
     {
       "word": "embrace lifelong learning",
       "pos": "phr.",
       "zh": "擁抱終身學習",
-      "note": "115-E4 必備 #26（英文要會拼：embrace）"
+      "note": "115-E4 必備 #26（英文要會拼：embrace）",
+      "kk": "[ɪmˋbres ˋlaɪf͵lɔŋ ˋlɝnɪŋ]",
+      "example": "We should embrace lifelong learning in this fast-changing world.",
+      "exampleZh": "在這個瞬息萬變的世界中，我們應該擁抱終身學習。",
+      "example2": "My grandparents embrace lifelong learning by taking computer classes.",
+      "example2Zh": "我的爺爺奶奶透過上電腦課來擁抱終身學習。"
     },
     {
       "word": "complement AI",
       "pos": "phr.",
       "zh": "與 AI 互補",
-      "note": "115-E4 必備 #27（英文要會拼：complement）"
+      "note": "115-E4 必備 #27（英文要會拼：complement）",
+      "kk": "[ˋkɑmpləmənt e͵aɪ]",
+      "example": "Humans can use their unique skills to complement AI.",
+      "exampleZh": "人類可以運用獨特的技能來與 AI 互補。",
+      "example2": "Teachers can complement AI to create better lessons.",
+      "example2Zh": "老師可以與 AI 互補，設計出更好的課程。"
     },
     {
       "word": "uniquely human traits",
       "pos": "n.",
       "zh": "人類獨有的特質",
-      "note": "115-E4 必備 #28（英文要會拼：traits）"
+      "note": "115-E4 必備 #28（英文要會拼：traits）",
+      "kk": "[juˋnikli ˋhjumən trets]",
+      "example": "Love and empathy are uniquely human traits.",
+      "exampleZh": "愛與同理心是人類獨有的特質。",
+      "example2": "Can computers ever learn uniquely human traits?",
+      "example2Zh": "電腦有可能學會人類獨有的特質嗎？"
     },
     {
       "word": "a wild goose chase",
       "pos": "n.",
       "zh": "徒勞無功的追尋",
-      "note": "115-E4 必備 #29（英文要會拼：chase）"
+      "note": "115-E4 必備 #29（英文要會拼：chase）",
+      "kk": "[ə waɪld gus tʃes]",
+      "example": "Looking for my lost key in the dark park was a wild goose chase.",
+      "exampleZh": "摸黑在公園找我弄丟的鑰匙簡直是徒勞無功。",
+      "example2": "Don't send him on a wild goose chase for the wrong address.",
+      "example2Zh": "別叫他為了錯誤的地址白跑一趟。"
     },
     {
       "word": "hit the jackpot",
       "pos": "phr.",
       "zh": "中大獎；大獲成功",
-      "note": "115-E4 必備 #30（英文要會拼：jackpot）"
+      "note": "115-E4 必備 #30（英文要會拼：jackpot）",
+      "kk": "[hɪt ðə ˋdʒæk͵pɑt]",
+      "example": "Finding this great restaurant feels like I hit the jackpot.",
+      "exampleZh": "找到這間超棒的餐廳感覺像中了大獎一樣。",
+      "example2": "He hit the jackpot when he won the science fair.",
+      "example2Zh": "他在科展中獲獎，真是大獲成功。"
     },
     {
       "word": "a consistent shape",
       "pos": "n.",
       "zh": "形狀一致",
-      "note": "115-E4 必備 #31（英文要會拼：consistent）"
+      "note": "115-E4 必備 #31（英文要會拼：consistent）",
+      "kk": "[ə kənˋsɪstənt ʃep]",
+      "example": "Machine-made fruit often has a consistent shape.",
+      "exampleZh": "機器製造的水果通常形狀一致。",
+      "example2": "All the cookies should be cut into a consistent shape.",
+      "example2Zh": "所有的餅乾都應該切成形狀一致的大小。"
     },
     {
       "word": "indicate poor growth",
       "pos": "phr.",
       "zh": "表示生長不良",
-      "note": "115-E4 必備 #32（英文要會拼：indicate）"
+      "note": "115-E4 必備 #32（英文要會拼：indicate）",
+      "kk": "[ˋɪndə͵ket pur groθ]",
+      "example": "Yellow leaves on the plant indicate poor growth.",
+      "exampleZh": "植物上黃色的葉子表示生長不良。",
+      "example2": "Small roots can indicate poor growth in trees.",
+      "example2Zh": "根部太小可能表示樹木生長不良。"
     },
     {
       "word": "examine the appearance",
       "pos": "phr.",
       "zh": "檢查外觀",
-      "note": "115-E4 必備 #33（英文要會拼：examine）"
+      "note": "115-E4 必備 #33（英文要會拼：examine）",
+      "kk": "[ɪgˋzæmɪn ði əˋpɪrəns]",
+      "example": "Please examine the appearance of the fruit before buying it.",
+      "exampleZh": "購買前請先檢查水果的外觀。",
+      "example2": "The mechanic will examine the appearance of the car first.",
+      "example2Zh": "技師會先檢查汽車的外觀。"
     },
     {
       "word": "color and texture",
       "pos": "n.",
       "zh": "顏色與質地",
-      "note": "115-E4 必備 #34（英文要會拼：texture）"
+      "note": "115-E4 必備 #34（英文要會拼：texture）",
+      "kk": "[ˋkʌlɚ ænd ˋtɛkstʃɚ]",
+      "example": "You can tell if a fruit is ripe by its color and texture.",
+      "exampleZh": "你可以透過顏色和質地來判斷水果是否成熟。",
+      "example2": "The painter focused on the color and texture of the canvas.",
+      "example2Zh": "畫家專注於畫布的顏色與質地。"
     },
     {
       "word": "ripen naturally",
       "pos": "phr.",
       "zh": "自然成熟",
-      "note": "115-E4 必備 #35（英文要會拼：ripen）"
+      "note": "115-E4 必備 #35（英文要會拼：ripen）",
+      "kk": "[ˋraɪpən ˋnætʃrəlɪ]",
+      "example": "It is best to let fruits ripen naturally on the tree.",
+      "exampleZh": "最好讓水果在樹上自然成熟。",
+      "example2": "These bananas were picked green and will ripen naturally in a box.",
+      "example2Zh": "這些香蕉採收時還是綠的，會在箱子裡自然成熟。"
     },
     {
       "word": "free from bruises",
       "pos": "phr.",
       "zh": "沒有瘀傷",
-      "note": "115-E4 必備 #36（英文要會拼：bruises）"
+      "note": "115-E4 必備 #36（英文要會拼：bruises）",
+      "kk": "[fri frʌm ˋbruzɪz]",
+      "example": "Choose apples that are free from bruises.",
+      "exampleZh": "挑選沒有瘀傷（碰撞傷）的蘋果。",
+      "example2": "Make sure the skin of the peach is free from bruises.",
+      "example2Zh": "確保桃子的外皮沒有任何碰撞受傷。"
     },
     {
       "word": "a piece of cake",
       "pos": "n.",
       "zh": "易如反掌",
-      "note": "115-E4 必備 #37（英文要會拼：cake）"
+      "note": "115-E4 必備 #37（英文要會拼：cake）",
+      "kk": "[ə pis ʌv kek]",
+      "example": "Don't worry about the English test; it will be a piece of cake.",
+      "exampleZh": "不用擔心英文考試，那會是易如反掌的事。",
+      "example2": "For him, fixing computers is a piece of cake.",
+      "example2Zh": "對他來說，修理電腦簡直易如反掌。"
     },
     {
       "word": "inhabit the waters of the Southern Hemisphere",
       "pos": "phr.",
       "zh": "棲息於南半球水域",
-      "note": "115-E4 必備 #38（英文要會拼：inhabit）"
+      "note": "115-E4 必備 #38（英文要會拼：inhabit）",
+      "kk": "[ɪnˋhæbɪt ðə ˋwɔtɚz ʌv ðə ˋsʌðɚn ˋhɛmɪ͵sfɪr]",
+      "example": "Many types of whales inhabit the waters of the Southern Hemisphere.",
+      "exampleZh": "許多類型的鯨魚棲息於南半球水域。",
+      "example2": "Blue whales inhabit the waters of the Southern Hemisphere during summer.",
+      "example2Zh": "藍鯨在夏天時棲息於南半球水域。"
     },
     {
       "word": "primarily consume krill",
       "pos": "phr.",
       "zh": "主要以磷蝦為食",
-      "note": "115-E4 必備 #39（英文要會拼：consume）"
+      "note": "115-E4 必備 #39（英文要會拼：consume）",
+      "kk": "[ˋpraɪmɛrəlɪ kənˋsum krɪl]",
+      "example": "These giant whales primarily consume krill in the ocean.",
+      "exampleZh": "這些巨大的鯨魚主要以海洋中的磷蝦為食。",
+      "example2": "Baleen whales are known to primarily consume krill.",
+      "example2Zh": "已知鬚鯨主要以磷蝦為食。"
     },
     {
       "word": "undertake long-distance migrations",
       "pos": "phr.",
       "zh": "進行長途遷徙",
-      "note": "115-E4 必備 #40（英文要會拼：undertake）"
+      "note": "115-E4 必備 #40（英文要會拼：undertake）",
+      "kk": "[ˋʌndɚ͵tek lɔŋˋdɪstəns maɪˋgreʃənz]",
+      "example": "Birds undertake long-distance migrations every winter.",
+      "exampleZh": "鳥類每年冬天都會進行長途遷徙。",
+      "example2": "Whales can undertake long-distance migrations across the ocean.",
+      "example2Zh": "鯨魚可以在海洋中進行長途遷徙。"
     },
     {
       "word": "seasonal migrations",
       "pos": "n.",
       "zh": "季節性遷徙",
-      "note": "115-E4 必備 #41（英文要會拼：migrations）"
+      "note": "115-E4 必備 #41（英文要會拼：migrations）",
+      "kk": "[ˋsizənəl maɪˋgreʃənz]",
+      "example": "We can see seasonal migrations of butterflies in Taiwan.",
+      "exampleZh": "我們可以在台灣看到蝴蝶的季節性遷徙。",
+      "example2": "Seasonal migrations help animals find warmer places to stay.",
+      "example2Zh": "季節性遷徙幫助動物找到較溫暖的地方待著。"
     },
     {
       "word": "be heavily hunted",
       "pos": "phr.",
       "zh": "被大量獵捕",
-      "note": "115-E4 必備 #42（英文要會拼：hunted）"
+      "note": "115-E4 必備 #42（英文要會拼：hunted）",
+      "kk": "[bi ˋhɛvəlɪ ˋhʌntɪd]",
+      "example": "In the past, whales used to be heavily hunted for oil.",
+      "exampleZh": "過去，鯨魚曾為了提煉油而被大量獵捕。",
+      "example2": "Many wild animals were heavily hunted last century.",
+      "example2Zh": "許多野生動物在上個世紀被大量獵捕。"
     },
     {
       "word": "be severely reduced",
       "pos": "phr.",
       "zh": "數量大幅減少",
-      "note": "115-E4 必備 #43（英文要會拼：severely）"
+      "note": "115-E4 必備 #43（英文要會拼：severely）",
+      "kk": "[bi sɪˋvɪrlɪ rɪˋdust]",
+      "example": "The number of blue whales has been severely reduced.",
+      "exampleZh": "藍鯨的數量已經大幅減少。",
+      "example2": "Forest areas have been severely reduced because of human activity.",
+      "example2Zh": "由於人類活動，森林面積已經大幅減少。"
     },
     {
       "word": "be listed as endangered",
       "pos": "phr.",
       "zh": "被列為瀕危物種",
-      "note": "115-E4 必備 #44（英文要會拼：endangered）"
+      "note": "115-E4 必備 #44（英文要會拼：endangered）",
+      "kk": "[bi ˋlɪstɪd æz ɪnˋdendʒɚd]",
+      "example": "The giant panda used to be listed as endangered.",
+      "exampleZh": "大貓熊過去曾被列為瀕危物種。",
+      "example2": "Many sea turtles are now listed as endangered.",
+      "example2Zh": "許多海龜現在都被列為瀕危物種。"
     },
     {
       "word": "conservation efforts",
       "pos": "n.",
       "zh": "保育行動",
-      "note": "115-E4 必備 #45（英文要會拼：conservation）"
+      "note": "115-E4 必備 #45（英文要會拼：conservation）",
+      "kk": "[͵kɑnsɚˋveʃən ˋɛfɚts]",
+      "example": "Thanks to conservation efforts, whale numbers are going up.",
+      "exampleZh": "多虧了保育行動，鯨魚的數量正在增加。",
+      "example2": "We need more conservation efforts to protect nature.",
+      "example2Zh": "我們需要更多保育行動來保護大自然。"
     },
     {
       "word": "aim to support the recovery",
       "pos": "phr.",
       "zh": "旨在支持復育",
-      "note": "115-E4 必備 #46（英文要會拼：aim）"
+      "note": "115-E4 必備 #46（英文要會拼：aim）",
+      "kk": "[em tu səˋpɔrt ðə rɪˋkʌvəri]",
+      "example": "New laws aim to support the recovery of wild animal populations.",
+      "exampleZh": "新的法律旨在支持野生動物數量的復育。",
+      "example2": "These projects aim to support the recovery of the forest.",
+      "example2Zh": "這些專案旨在支持森林的復育。"
     },
     {
       "word": "be referred to as \"songs\"",
       "pos": "phr.",
       "zh": "被稱為「歌聲」",
-      "note": "115-E4 必備 #47（英文要會拼：referred）"
+      "note": "115-E4 必備 #47（英文要會拼：referred）",
+      "kk": "[bi rɪˋfɝd tu æz sɔŋz]",
+      "example": "The loud sounds made by whales can be referred to as \"songs\".",
+      "exampleZh": "鯨魚發出的響亮聲音可以被稱為「歌聲」。",
+      "example2": "Humpback whale calls can be referred to as \"songs\".",
+      "example2Zh": "座頭鯨的叫聲可以被稱為「歌聲」。"
     },
     {
       "word": "locate prey",
       "pos": "phr.",
       "zh": "尋找獵物",
-      "note": "115-E4 必備 #48（英文要會拼：prey）"
+      "note": "115-E4 必備 #48（英文要會拼：prey）",
+      "kk": "[ˋloket pre]",
+      "example": "Some animals use sound to locate prey in the dark.",
+      "exampleZh": "有些動物在黑暗中使用聲音來尋找獵物。",
+      "example2": "The owl uses its sharp eyes and ears to locate prey.",
+      "example2Zh": "貓頭鷹用它敏銳的眼睛和耳朵來尋找獵物。"
     },
     {
       "word": "social interactions",
