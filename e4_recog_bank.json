@@ -379,7 +379,7 @@
       "pos": "phr.",
       "zh": "不費吹灰之力",
       "note": "115-E4 認得 #35",
-      "kk": "",
+      "kk": "[wɪˋaʊt ˋbrekɪŋ e swɛt]",
       "example": "He solved the difficult math problem without breaking a sweat.",
       "exampleZh": "他輕輕鬆鬆就解開了這道困難的數學題。",
       "example2": "Mary finished her homework without breaking a sweat and went out to play.",
@@ -390,7 +390,7 @@
       "pos": "phr.",
       "zh": "感染病毒",
       "note": "115-E4 認得 #36",
-      "kk": "",
+      "kk": "[bi ɪnˋfɛktɪd wɪð e ˋvaɪrəs]",
       "example": "Many computers can be infected with a virus if you click on unknown links.",
       "exampleZh": "如果你點擊不明連結，許多電腦可能會感染病毒。",
       "example2": "Patients who are infected with a virus should stay home to rest.",
@@ -730,181 +730,331 @@
       "word": "breeding grounds",
       "pos": "n.",
       "zh": "繁殖地",
-      "note": "115-E4 認得 #67"
+      "note": "115-E4 認得 #67",
+      "kk": "[ˋbridɪŋ ˋgraʊndz]",
+      "example": "Wetlands are important breeding grounds for many birds.",
+      "exampleZh": "濕地是許多鳥類重要的繁殖地。",
+      "example2": "The warm river is a perfect breeding ground for fish.",
+      "example2Zh": "這條溫暖的河流是魚類完美的繁殖場。"
     },
     {
       "word": "calving",
       "pos": "n./v.",
       "zh": "生產幼鯨",
-      "note": "115-E4 認得 #68"
+      "note": "115-E4 認得 #68",
+      "kk": "[ˋkælvɪŋ]",
+      "example": "Scientists study the calving season of humpback whales.",
+      "exampleZh": "科學家研究座頭鯨的生產幼鯨季節。",
+      "example2": "Calving usually takes place in warm, shallow waters.",
+      "example2Zh": "生產通常發生在溫暖且淺的水域。"
     },
     {
       "word": "lower-latitude waters",
       "pos": "n.",
       "zh": "低緯度水域",
-      "note": "115-E4 認得 #69"
+      "note": "115-E4 認得 #69",
+      "kk": "[ˋloɚ ˋlætə͵tud ˋwɔtɚz]",
+      "example": "Whales travel long distances to reach lower-latitude waters.",
+      "exampleZh": "鯨魚長途跋涉以到達低緯度水域。",
+      "example2": "The water temperature is higher in lower-latitude waters.",
+      "example2Zh": "低緯度水域的水溫比較高。"
     },
     {
       "word": "commercial whaling",
       "pos": "n.",
       "zh": "商業捕鯨",
-      "note": "115-E4 認得 #70"
+      "note": "115-E4 認得 #70",
+      "kk": "[kəˋmɝʃəl ˋhwelɪŋ]",
+      "example": "Many countries have banned commercial whaling to protect whales.",
+      "exampleZh": "許多國家已經禁止商業捕鯨來保護鯨魚。",
+      "example2": "Commercial whaling caused the population of blue whales to drop.",
+      "example2Zh": "商業捕鯨導致藍鯨的數量下降。"
     },
     {
       "word": "low-frequency vocalizations",
       "pos": "n.",
       "zh": "低頻的叫聲",
-      "note": "115-E4 認得 #71"
+      "note": "115-E4 認得 #71",
+      "kk": "[lo ˋfrikwənsi ˋvokləˋzeʃənz]",
+      "example": "Whales use low-frequency vocalizations to communicate underwater.",
+      "exampleZh": "鯨魚利用低頻的叫聲在水下溝通。",
+      "example2": "These low-frequency vocalizations can travel for miles.",
+      "example2Zh": "這些低頻的叫聲可以傳播好幾英里。"
     },
     {
       "word": "navigation",
       "pos": "n.",
       "zh": "導航",
-      "note": "115-E4 認得 #72"
+      "note": "115-E4 認得 #72",
+      "kk": "[͵nævəˋgeʃən]",
+      "example": "Birds use the stars for navigation during migration.",
+      "exampleZh": "鳥類在遷徙時利用星星來導航。",
+      "example2": "My dad turned on the GPS navigation to find the restaurant.",
+      "example2Zh": "我爸爸打開GPS導航來找那家餐廳。"
     },
     {
       "word": "the Earth's crust",
       "pos": "n.",
       "zh": "地殼",
-      "note": "115-E4 認得 #73"
+      "note": "115-E4 認得 #73",
+      "kk": "[ði ɝθs krʌst]",
+      "example": "Earthquakes happen when parts of the Earth's crust move.",
+      "exampleZh": "當地殼的一部分移動時就會發生地震。",
+      "example2": "The Earth's crust is made up of several large plates.",
+      "example2Zh": "地殼由幾個巨大的板块組成。"
     },
     {
       "word": "a seismologist",
       "pos": "n.",
       "zh": "地震學家",
-      "note": "115-E4 認得 #74"
+      "note": "115-E4 認得 #74",
+      "kk": "[ə saɪˋmɑlədʒɪst]",
+      "example": "A seismologist studies earthquakes and seismic waves.",
+      "exampleZh": "地震學家研究地震與地震波。",
+      "example2": "The seismologist explained why the ground shook so hard.",
+      "example2Zh": "地震學家解釋了為什麼地面搖晃得這麼厲害。"
     },
     {
       "word": "a logarithmic scale",
       "pos": "n.",
       "zh": "對數的刻度",
-      "note": "115-E4 認得 #75"
+      "note": "115-E4 認得 #75",
+      "kk": "[e ˋlɔgə͵rɪðmɪk skel]",
+      "example": "Richter scale is a logarithmic scale used to measure earthquakes.",
+      "exampleZh": "芮氏地震規模是用來衡量地震的對數刻度。",
+      "example2": "On a logarithmic scale, each level is ten times greater than the last.",
+      "example2Zh": "在對數刻度上，每一級比前一級大十倍。"
     },
     {
       "word": "the magnitude of earthquakes",
       "pos": "n.",
       "zh": "地震規模",
-      "note": "115-E4 認得 #76"
+      "note": "115-E4 認得 #76",
+      "kk": "[ðə ˋmægnə͵tud ʌv ˋɝθkweks]",
+      "example": "We measure the magnitude of earthquakes with instruments.",
+      "exampleZh": "我們用儀器來測量地震規模。",
+      "example2": "The magnitude of earthquakes cannot be easily predicted.",
+      "example2Zh": "地震規模無法輕易被預測。"
     },
     {
       "word": "amplitude",
       "pos": "n.",
       "zh": "振幅",
-      "note": "115-E4 認得 #77"
+      "note": "115-E4 認得 #77",
+      "kk": "[ˋæmplə͵tud]",
+      "example": "The amplitude of the wave gets larger during a big earthquake.",
+      "exampleZh": "大地震發生時，波的振幅會變大。",
+      "example2": "Scientists measure the wave amplitude on a seismograph.",
+      "example2Zh": "科學家在地震儀上測量波的振幅。"
     },
     {
       "word": "seismic waves",
       "pos": "n.",
       "zh": "地震波",
-      "note": "115-E4 認得 #78"
+      "note": "115-E4 認得 #78",
+      "kk": "[ˋsaɪzmɪk wevz]",
+      "example": "Seismic waves travel through the Earth after an earthquake.",
+      "exampleZh": "地震發生後，地震波會在地表傳播。",
+      "example2": "We can feel seismic waves when they reach the surface.",
+      "example2Zh": "當地震波到達地表時我們可以感覺到。"
     },
     {
       "word": "fault rupture",
       "pos": "n.",
       "zh": "斷層破裂",
-      "note": "115-E4 認得 #79"
+      "note": "115-E4 認得 #79",
+      "kk": "[fɔlt ˋrʌptʃɚ]",
+      "example": "A fault rupture is the main cause of severe earthquakes.",
+      "exampleZh": "斷層破裂是劇烈地震的主要原因。",
+      "example2": "The fault rupture caused a huge crack in the road.",
+      "example2Zh": "斷層破裂導致馬路上出現了一道大裂縫。"
     },
     {
       "word": "pacifism",
       "pos": "n.",
       "zh": "和平主義",
-      "note": "115-E4 認得 #80"
+      "note": "115-E4 認得 #80",
+      "kk": "[ˋpæsə͵fɪzəm]",
+      "example": "He believes in pacifism and refuses to fight in wars.",
+      "exampleZh": "他信仰和平主義，拒絕參加戰爭。",
+      "example2": "Her ideas of pacifism influenced many people around her.",
+      "example2Zh": "她和平主義的理念影響了身邊許多人。"
     },
     {
       "word": "humility",
       "pos": "n.",
       "zh": "謙卑",
-      "note": "115-E4 認得 #81"
+      "note": "115-E4 認得 #81",
+      "kk": "[hjuˋmɪlətɪ]",
+      "example": "Despite his success, he always treats others with humility.",
+      "exampleZh": "儘管他很成功，他總是帶著謙卑態度對待他人。",
+      "example2": "Humility is an important virtue to learn when growing up.",
+      "example2Zh": "謙卑是成長過程中需要學習的重要美德。"
     },
     {
       "word": "the secular world",
       "pos": "n.",
       "zh": "世俗的世界",
-      "note": "115-E4 認得 #82"
+      "note": "115-E4 認得 #82",
+      "kk": "[ðə ˋsɛkjəlɚ wɝld]",
+      "example": "Monks live apart from the secular world.",
+      "exampleZh": "僧侶過著與世俗世界隔絕的生活。",
+      "example2": "It can be hard to keep your values in the secular world.",
+      "example2Zh": "在世俗世界中要保持自己的價值觀可能很難。"
     },
     {
       "word": "the Protestant Reformation",
       "pos": "n.",
       "zh": "宗教改革",
-      "note": "115-E4 認得 #83"
+      "note": "115-E4 認得 #83",
+      "kk": "[ðə ˋprɑtəstənt ͵rɛfɚˋmeʃən]",
+      "example": "The Protestant Reformation changed the history of Europe.",
+      "exampleZh": "宗教改革改變了歐洲的歷史。",
+      "example2": "Martin Luther was a key figure in the Protestant Reformation.",
+      "example2Zh": "馬丁路德是宗教改革中的關鍵人物。"
     },
     {
       "word": "adult baptism",
       "pos": "n.",
       "zh": "成人洗禮",
-      "note": "115-E4 認得 #84"
+      "note": "115-E4 認得 #84",
+      "kk": "[əˋdʌlt ˋbæptɪzəm]",
+      "example": "Some churches only practice adult baptism.",
+      "exampleZh": "有些教會只施行成人洗禮。",
+      "example2": "He decided to get an adult baptism last Sunday.",
+      "example2Zh": "他決定在上週日接受成人洗禮。"
     },
     {
       "word": "bishops",
       "pos": "n.",
       "zh": "主教",
-      "note": "115-E4 認得 #85"
+      "note": "115-E4 認得 #85",
+      "kk": "[ˋbɪʃəps]",
+      "example": "The bishops gathered in the church for a meeting.",
+      "exampleZh": "主教們齊聚在教堂開會。",
+      "example2": "Bishops have important leadership roles in the church.",
+      "example2Zh": "主教在教會中扮演重要的領導角色。"
     },
     {
       "word": "one-room schoolhouses",
       "pos": "n.",
       "zh": "單一教室的校舍",
-      "note": "115-E4 認得 #86"
+      "note": "115-E4 認得 #86",
+      "kk": "[wʌn rum ˋskul͵haʊzɪz]",
+      "example": "Long ago, children in small towns studied in one-room schoolhouses.",
+      "exampleZh": "很久以前，小鎮的孩子們在單一教室的校舍裡讀書。",
+      "example2": "Only a few one-room schoolhouses remain open today.",
+      "example2Zh": "如今只剩下少數單一教室的校舍仍在運作。"
     },
     {
       "word": "cardinals",
       "pos": "n.",
       "zh": "樞機主教",
-      "note": "115-E4 認得 #87"
+      "note": "115-E4 認得 #87",
+      "kk": "[ˋkɑrdnəl-z]",
+      "example": "Cardinals wear red robes to show their high position.",
+      "exampleZh": "樞機主教穿著紅袍以顯示其崇高地位。",
+      "example2": "The cardinals met to discuss church matters.",
+      "example2Zh": "樞機主教們開會討論教會事務。"
     },
     {
       "word": "a papal conclave",
       "pos": "n.",
       "zh": "教宗選舉祕密會議",
-      "note": "115-E4 認得 #88"
+      "note": "115-E4 認得 #88",
+      "kk": "[e ˋpepəl ˋkɑŋklɪv]",
+      "example": "A papal conclave is held to elect a new pope.",
+      "exampleZh": "教宗選舉祕密會議是為了選出新教宗而舉行的。",
+      "example2": "The whole world waits for the result of the papal conclave.",
+      "example2Zh": "全世界都在等待教宗選舉祕密會議的結果。"
     },
     {
       "word": "ballots",
       "pos": "n.",
       "zh": "選票",
-      "note": "115-E4 認得 #89"
+      "note": "115-E4 認得 #89",
+      "kk": "[ˋbæləts]",
+      "example": "People cast their ballots to vote in the election.",
+      "exampleZh": "人們投下選票來參與選舉投票。",
+      "example2": "All the ballots were counted after the election ended.",
+      "example2Zh": "選舉結束後，所有的選票都被統計了出來。"
     },
     {
       "word": "papal vestments",
       "pos": "n.",
       "zh": "教宗祭袍",
-      "note": "115-E4 認得 #90"
+      "note": "115-E4 認得 #90",
+      "kk": "[ˋpepəl ˋvɛstmənts]",
+      "example": "The pope wore traditional papal vestments for the ceremony.",
+      "exampleZh": "教宗為這場典禮穿上了傳統的教宗祭袍。",
+      "example2": "These special papal vestments are kept in the museum.",
+      "example2Zh": "這些特別的教宗祭袍被保存在博物館裡。"
     },
     {
       "word": "receive the homage",
       "pos": "phr.",
       "zh": "接受致敬",
-      "note": "115-E4 認得 #91"
+      "note": "115-E4 認得 #91",
+      "kk": "[rɪˋsiv ðə ˋhɑmɪdʒ]",
+      "example": "The king sat on his throne to receive the homage of his people.",
+      "exampleZh": "國王坐在王座上接受人民的致敬。",
+      "example2": "He was happy to receive the homage of his fans.",
+      "example2Zh": "他很高興能接受粉絲們的致敬。"
     },
     {
       "word": "the central balcony",
       "pos": "n.",
       "zh": "中央陽台",
-      "note": "115-E4 認得 #92"
+      "note": "115-E4 認得 #92",
+      "kk": "[ðə ˋsɛntrəl ˋbælkənɪ]",
+      "example": "The new leader waved to the crowd from the central balcony.",
+      "exampleZh": "新領導人從中央陽台向群眾揮手。",
+      "example2": "They stood on the central balcony to enjoy the view.",
+      "example2Zh": "他們站在中央陽台上欣賞風景。"
     },
     {
       "word": "xenotransplantation",
       "pos": "n.",
       "zh": "異種器官移植",
-      "note": "115-E4 認得 #93"
+      "note": "115-E4 認得 #93",
+      "kk": "[͵zino͵trænsplænˋteʃən]",
+      "example": "Xenotransplantation involves using animal organs for humans.",
+      "exampleZh": "異種器官移植涉及將動物器官用於人類。",
+      "example2": "Scientists are still doing research on xenotransplantation.",
+      "example2Zh": "科學家們仍在進行異種器官移植的研究。"
     },
     {
       "word": "anatomical similarities",
       "pos": "n.",
       "zh": "解剖構造上的相似",
-      "note": "115-E4 認得 #94"
+      "note": "115-E4 認得 #94",
+      "kk": "[͵ænəˋtɑmɪkəl ͵sɪməˋlærətɪz]",
+      "example": "There are many anatomical similarities between humans and apes.",
+      "exampleZh": "人類與猿類之間有許多解剖構造上的相似之處。",
+      "example2": "Scientists studied the anatomical similarities of the two animals.",
+      "example2Zh": "科學家研究了這兩種動物在解剖構造上的相似點。"
     },
     {
       "word": "physiological",
       "pos": "adj.",
       "zh": "生理上的",
-      "note": "115-E4 認得 #95"
+      "note": "115-E4 認得 #95",
+      "kk": "[͵fɪzɪəˋlɑdʒɪkəl]",
+      "example": "Stress can cause many physiological changes in our bodies.",
+      "exampleZh": "壓力會在我們的身體中引起許多生理上的變化。",
+      "example2": "Fear is a normal physiological reaction to danger.",
+      "example2Zh": "恐懼是對危險的正常生理反應。"
     },
     {
       "word": "harvest the heart",
       "pos": "phr.",
       "zh": "摘取心臟",
-      "note": "115-E4 認得 #96"
+      "note": "115-E4 認得 #96",
+      "kk": "[ˋhɑrvɪst ðə hɑrt]",
+      "example": "Doctors need to carefully harvest the heart for the transplant.",
+      "exampleZh": "醫生需要小心翼翼地摘取心臟來進行移植。",
+      "example2": "The surgeon prepared to harvest the heart from the donor.",
+      "example2Zh": "外科醫生準備從捐贈者身上摘取心臟。"
     },
     {
       "word": "a highly intricate procedure",

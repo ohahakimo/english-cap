@@ -3445,5 +3445,325 @@
       ],
       "summary": "科技改變了我們的生活，我們應明智地使用它來學習與達成目標。"
     }
+  },
+  {
+    "day": 13,
+    "date": "2026/12/15",
+    "vocab": [
+      {
+        "word": "unlucky",
+        "source": "L5",
+        "pos": "adj.",
+        "kk": "[ʌnˋlʌkɪ]",
+        "zh": "不幸運",
+        "example": "He felt unlucky when he missed the last bus home.",
+        "exampleZh": "當他錯過最後一班回家的公車時，他覺得自己很不幸運。",
+        "example2": "It was unlucky that it rained on our sports day.",
+        "example2Zh": "真不幸，我們的運動會竟然下雨了。"
+      },
+      {
+        "word": "foreign language",
+        "source": "L5",
+        "pos": "n. phr.",
+        "kk": "[ˋfɔrɪn ˋlæŋɡwɪdʒ]",
+        "zh": "外語",
+        "example": "Learning a foreign language opens up a new world for you.",
+        "exampleZh": "學習外語會為你打開一個新世界。",
+        "example2": "English is a very important foreign language in many countries.",
+        "example2Zh": "英語在許多國家是非常重要的外語。"
+      },
+      {
+        "word": "throw a birthday party",
+        "source": "L5",
+        "pos": "v. phr.",
+        "kk": "[θro ə ˋbɝθde ˋpɑrtɪ]",
+        "zh": "舉辦生日派對；補充：throw / have / hold 皆可",
+        "example": "We are going to throw a birthday party for our friend.",
+        "exampleZh": "我們要為我們的朋友舉辦一場生日派對。",
+        "example2": "She wants to throw a birthday party this weekend.",
+        "example2Zh": "她想要這個週末舉辦生日派對。"
+      },
+      {
+        "word": "make small concessions",
+        "source": "E4_MUST",
+        "pos": "v. phr.",
+        "kk": "[mek smɔl kənˋsɛʃənz]",
+        "zh": "做出小小的讓步；補充：115-E4 必備 #7（英文要會拼：concessions）",
+        "example": "Both sides need to make small concessions to reach an agreement.",
+        "exampleZh": "雙方都需要做出小小的讓步才能達成協議。",
+        "example2": "If we make small concessions, teamwork will become much easier.",
+        "example2Zh": "如果我們做出小小的讓步，團隊合作就會變得容易多了。"
+      },
+      {
+        "word": "tolerate the heat",
+        "source": "E4_MUST",
+        "pos": "v. phr.",
+        "kk": "[ˋtɑləret ðə hit]",
+        "zh": "忍受酷熱；補充：115-E4 必備 #1（英文要會拼：tolerate）",
+        "example": "It is hard to tolerate the heat during midsummer afternoons.",
+        "exampleZh": "盛夏的午後很難忍受酷熱。",
+        "example2": "He drank lots of water to tolerate the heat outside.",
+        "example2Zh": "他喝了很多水來忍受外面的酷熱。"
+      },
+      {
+        "word": "burn the midnight oil",
+        "source": "E4_RECOG",
+        "pos": "idiom",
+        "kk": "[bɝn ðə ˋmɪdnaɪt ɔɪl]",
+        "zh": "熬夜；補充：115-E4 認得 #34",
+        "example": "She had to burn the midnight oil to prepare for the big exam.",
+        "exampleZh": "她必須熬夜來準備這場大考。",
+        "example2": "Don't burn the midnight oil too often; health comes first.",
+        "example2Zh": "不要太常熬夜，健康第一。"
+      },
+      {
+        "word": "make a distinction between A and B",
+        "source": "E4_RECOG",
+        "pos": "v. phr.",
+        "kk": "[mek ə dɪˋstɪŋkʃən bɪˋtwɪn e ənd bi]",
+        "zh": "區分A與B；補充：115-E4 認得 #52",
+        "example": "It is important to make a distinction between right and wrong.",
+        "exampleZh": "區分是非對錯是很重要的。",
+        "example2": "Can you make a distinction between the two similar words?",
+        "example2Zh": "你能區分這兩個相似的單字嗎？"
+      },
+      {
+        "word": "prepare",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[prɪˋpɛr]",
+        "zh": "準備",
+        "example": "Mom is busy preparing dinner in the kitchen.",
+        "exampleZh": "媽媽正忙著在廚房準備晚餐。",
+        "example2": "Students should prepare for tomorrow's quiz carefully.",
+        "example2Zh": "學生們應該仔細準備明天的隨堂考。"
+      },
+      {
+        "word": "smart",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[smɑrt]",
+        "zh": "聰明的、時髦的",
+        "example": "He came up with a smart idea to solve the problem.",
+        "exampleZh": "他想出了一個聰明的主意來解決這個問題。",
+        "example2": "She looks very smart in her new uniform.",
+        "example2Zh": "她穿著新制服看起來非常俐落好看。"
+      },
+      {
+        "word": "plan",
+        "source": "2000",
+        "pos": "n. / v.",
+        "kk": "[plæn]",
+        "zh": "計畫、打算",
+        "example": "What is your plan for the upcoming summer vacation?",
+        "exampleZh": "你接下來的暑假有什麼計畫？",
+        "example2": "We plan to visit our grandparents this weekend.",
+        "example2Zh": "我們計畫這週末去探望祖父母。"
+      }
+    ],
+    "grammar": {
+      "title": "before 的詞性與句型",
+      "explanation": "各位同學好！「before」在國中會考中超級常考，主要有兩種身分：1. 當「介系詞 (prep.)」時，後面直接接受詞，如果接動詞要改成 V-ing（例如：before going to bed / before meals）。2. 當「連接詞 (conj.)」時，後面要接完整的子句（主詞 + 動詞，例如：before I go to bed）。記住這個原則就萬無一失囉！",
+      "examples": [
+        {
+          "en": "Wash your hands before eating dinner.",
+          "zh": "吃晚餐前先洗手。(before為介系詞，後接V-ing)"
+        },
+        {
+          "en": "Wash your hands before you eat dinner.",
+          "zh": "在你吃晚餐前先洗手。(before為連接詞，後接完整句子)"
+        },
+        {
+          "en": "He finished his homework before going out to play.",
+          "zh": "他在出去玩之前寫完了作業。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "You should check everything carefully ____ you submit your test paper.",
+          "options": [
+            "before",
+            "after",
+            "when",
+            "while"
+          ],
+          "answer": 0,
+          "explain": "空格後面接的是完整句子「you submit your test paper」，且語意上是在繳交試卷「之前」要仔細檢查，因此應選連接詞 before。",
+          "similar": {
+            "q": "Please turn off the lights ____ you leave the classroom.",
+            "options": [
+              "before",
+              "during",
+              "because",
+              "if"
+            ],
+            "answer": 0,
+            "explain": "空格後接完整句子「you leave the classroom」，表示離開教室「之前」，故選 before。"
+          }
+        },
+        {
+          "q": "Lily drinks a glass of warm milk ____ going to sleep every night.",
+          "options": [
+            "before",
+            "because",
+            "if",
+            "though"
+          ],
+          "answer": 0,
+          "explain": "空格後方為動名詞片語「going to sleep」，作介系詞 before 的受詞，表示睡覺「之前」。",
+          "similar": {
+            "q": "Always brush your teeth ____ going to bed.",
+            "options": [
+              "before",
+              "until",
+              "unless",
+              "since"
+            ],
+            "answer": 0,
+            "explain": "going to bed 是動名詞片語，前面需要介系詞 before 來連接，表睡前刷牙。"
+          }
+        },
+        {
+          "q": "____ she took the exam, she studied hard for a whole week.",
+          "options": [
+            "Before",
+            "After",
+            "While",
+            "Because"
+          ],
+          "answer": 0,
+          "explain": "由後文「準備了一整週」的語意推斷，這是在考試「之前」發生的事，且後方接完整句子，故選 Before。",
+          "similar": {
+            "q": "____ he went to work, he had a big breakfast.",
+            "options": [
+              "Before",
+              "Although",
+              "If",
+              "Because"
+            ],
+            "answer": 0,
+            "explain": "根據語意，吃大早餐是在去上班「之前」，且後接完整句子，故選 Before。"
+          }
+        },
+        {
+          "q": "My father reads the newspaper ____ he drinks his morning coffee.",
+          "options": [
+            "before",
+            "because",
+            "so",
+            "but"
+          ],
+          "answer": 0,
+          "explain": "空格後接完整句子，且「看報紙」與「喝咖啡」在日常作息中有時間先後順序（通常喝咖啡前或同時），此處適合用 before 引導時間副詞子句。",
+          "similar": {
+            "q": "Tom checked his email ____ he started his computer.",
+            "options": [
+              "before",
+              "though",
+              "or",
+              "and"
+            ],
+            "answer": 0,
+            "explain": "開電腦前先檢查電子郵件，後方接完整句子，故選 before。"
+          }
+        },
+        {
+          "q": "Remember to lock the door ____ leaving the house.",
+          "options": [
+            "before",
+            "to",
+            "at",
+            "on"
+          ],
+          "answer": 0,
+          "explain": "leaving the house 是 V-ing 動名詞片語，表示離開房子「之前」，需用介系詞 before。",
+          "similar": {
+            "q": "Don't forget to wash your face ____ brushing your teeth.",
+            "options": [
+              "before",
+              "in",
+              "by",
+              "with"
+            ],
+            "answer": 0,
+            "explain": "brushing your teeth 是 V-ing，表刷牙前，故選 before。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "日常生活",
+      "title": "A Busy and Smart Morning",
+      "content": "Every morning, my alarm rings loudly at six o'clock. Instead of staying in bed, I get up right away to avoid being unlucky with my schedule. After washing my face, I usually prepare a simple breakfast. It is sometimes hard to tolerate the heat when I walk to school in midsummer, so I always plan my time well. Before leaving home, I check my bag to make sure I bring everything I need. Life can be busy, but keeping good habits helps me manage my day easily.",
+      "vocab": [
+        {
+          "word": "alarm",
+          "pos": "n.",
+          "kk": "[əˋlɑrm]",
+          "zh": "鬧鐘"
+        },
+        {
+          "word": "schedule",
+          "pos": "n.",
+          "kk": "[ˋskɛdʒʊl]",
+          "zh": "行程表"
+        },
+        {
+          "word": "midsummer",
+          "pos": "n.",
+          "kk": "[ˋmɪd͵sʌmɚ]",
+          "zh": "盛夏"
+        },
+        {
+          "word": "manage",
+          "pos": "v.",
+          "kk": "[ˋmænɪdʒ]",
+          "zh": "管理、應付"
+        },
+        {
+          "word": "habit",
+          "pos": "n.",
+          "kk": "[ˋhæbɪt]",
+          "zh": "習慣"
+        }
+      ],
+      "translation": "每天早上，我的鬧鐘在六點大聲響起。我沒有賴在床上，而是馬上起床，以免行程受到不幸的影響。洗完臉後，我通常會準備簡單的早餐。盛夏走路去上學時，有時很難忍受酷熱，所以我總是把時間規劃好。在離家之前，我檢查書包以確保帶了所有需要的東西。生活雖然忙碌，但保持良好的習慣能幫助我輕鬆管理每一天。",
+      "quiz": [
+        {
+          "q": "What time does the author's alarm ring?",
+          "options": [
+            "At 5:00",
+            "At 6:00",
+            "At 7:00",
+            "At 8:00"
+          ],
+          "answer": 1,
+          "explain": "根據文章第一句「my alarm rings loudly at six o'clock」，鬧鐘是在六點響起。"
+        },
+        {
+          "q": "What does the author do right after getting up?",
+          "options": [
+            "Washes his face",
+            "Goes back to sleep",
+            "Watches TV",
+            "Cleans the room"
+          ],
+          "answer": 0,
+          "explain": "根據文章「After washing my face, I usually prepare a simple breakfast」，起床後是去洗臉。"
+        },
+        {
+          "q": "Why does the author check his bag before leaving home?",
+          "options": [
+            "To make sure he brings everything needed",
+            "To find some money",
+            "To look for his phone",
+            "To clean it up"
+          ],
+          "answer": 0,
+          "explain": "根據文章「Before leaving home, I check my bag to make sure I bring everything I need」，檢查書包是為了確保帶了所有需要的東西。"
+        }
+      ],
+      "summary": "良好的晨間習慣與時間規劃能讓忙碌的日常生活變得輕鬆順暢。"
+    }
   }
 ]
