@@ -1537,5 +1537,214 @@
       ],
       "summary": "規律運動能幫助我們保持身體健康、放鬆心情並充滿活力。"
     }
+  },
+  {
+    "day": 6,
+    "date": "2026/12/14",
+    "vocab": [
+      {
+        "word": "up to date",
+        "source": "L5",
+        "pos": "adj.",
+        "kk": "[ʌp tu det]",
+        "zh": "最新的（補充：反義：out of date）",
+        "example": "This smartphone has all the up to date features.",
+        "exampleZh": "這支智慧型手機擁有所有最新功能。",
+        "example2": "Please keep your information up to date.",
+        "example2Zh": "請保持你的資訊為最新狀態。"
+      },
+      {
+        "word": "Father's Day",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋfɑðɚz de]",
+        "zh": "父親節（補充：節日）",
+        "example": "Father's Day is in August in Taiwan.",
+        "example2": "父親節這天我們總是送爸爸一份特別的禮物。",
+        "example2Zh": "在台灣，父親節是在八月。"
+      },
+      {
+        "word": "be home to...",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[bi hom tu]",
+        "zh": "……的故鄉（棲息地、發源地）",
+        "example": "Taiwan is home to many unique animals and plants.",
+        "exampleZh": "台灣是許多獨特動植物的家園。",
+        "example2": "This city is home to several famous tech companies.",
+        "example2Zh": "這座城市是幾家知名科技公司的發源地。"
+      },
+      {
+        "word": "generate content",
+        "source": "E4_MUST",
+        "pos": "v. + n.",
+        "kk": "[ˋdʒɛnəˋret ˋkɑntɛnt]",
+        "zh": "產生內容（補充：115-E4 必備 #21（英文要會拼：generate））",
+        "example": "AI tools can help us generate content quickly.",
+        "exampleZh": "AI 工具可以幫助我們快速產生內容。",
+        "example2": "The writer spent hours trying to generate content for his blog.",
+        "example2Zh": "這位作家花了好幾小時試著為他的部落格產生內容。"
+      },
+      {
+        "word": "a deliberate choice",
+        "source": "E4_MUST",
+        "pos": "adj. + n.",
+        "kk": "[ə dɪˋlɪbərɪt tʃɔɪs]",
+        "zh": "刻意的選擇（補充：115-E4 必備 #73（英文要會拼：deliberate））",
+        "example": "Switching off his phone was a deliberate choice.",
+        "exampleZh": "關掉手機是他刻意的選擇。",
+        "example2": "Choosing this quiet cafe was a deliberate choice to study better.",
+        "example2Zh": "選擇這間安靜的咖啡廳是為了能更好讀書的刻意選擇。"
+      },
+      {
+        "word": "calving",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ˋkælvɪŋ]",
+        "zh": "生產幼鯨（補充：115-E4 認得 #68）",
+        "example": "Scientists study whale calving in the cold ocean.",
+        "exampleZh": "科學家在寒冷的海洋中研究鯨魚生產幼鯨。",
+        "example2": "The winter season is important for whale calving.",
+        "example2Zh": "冬季對於鯨魚生產幼鯨來說非常重要。"
+      },
+      {
+        "word": "labor shortage",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ˋlebɚ ˋʃɔrtɪdʒ]",
+        "zh": "勞力短缺（補充：115-E4 認得 #42）",
+        "example": "Many factories are facing a serious labor shortage.",
+        "exampleZh": "許多工廠正面臨嚴重的勞力短缺。",
+        "example2": "The labor shortage makes business much harder this year.",
+        "example2Zh": "勞力短缺讓今年的生意變得更難做。"
+      },
+      {
+        "word": "computer",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[kəmˋpjutɚ]",
+        "zh": "電腦",
+        "example": "I use my computer to do homework every day.",
+        "exampleZh": "我每天用電腦做功課。",
+        "example2": "He is good at fixing broken computers.",
+        "example2Zh": "他很會修理壞掉的電腦。"
+      },
+      {
+        "word": "screen",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[skrin]",
+        "zh": "螢幕",
+        "example": "Don't sit too close to the TV screen.",
+        "exampleZh": "不要坐離電視螢幕太近。",
+        "example2": "Her phone screen cracked after she dropped it.",
+        "example2Zh": "她的手機螢幕在掉落後裂開了。"
+      },
+      {
+        "word": "message",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋmɛsɪdʒ]",
+        "zh": "訊息、留言",
+        "example": "I got a text message from my teacher.",
+        "exampleZh": "我收到老師傳來的簡訊。",
+        "example2": "Please leave a message after the beep.",
+        "example2Zh": "聽到嗶聲後請留言。"
+      }
+    ],
+    "grammar": {
+      "title": "also 的位置與用法",
+      "explanation": "同學好！今天我們來學 also（也）這個字。它的放法有兩個重點：1. 當作「也」時，要放在 be 動詞後面、一般動詞前面；2. 當作「此外、也」要放在句首，後面通常會加逗號喔！",
+      "examples": [
+        {
+          "en": "John is a student, and his brother is also a student.",
+          "zh": "約翰是個學生，他的弟弟也是個學生。（beV 後面）"
+        },
+        {
+          "en": "Amy likes music, and she also plays the piano.",
+          "zh": "艾咪喜歡音樂，她也會彈鋼琴。（一般動詞前面）"
+        },
+        {
+          "en": "Science is interesting. Also, it is very useful.",
+          "zh": "自然科學很有趣。此外，它也非常有用。（句首當此外）"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Kevin likes playing basketball, and he ______ likes baseball.",
+          "options": [
+            "also is",
+            "is also",
+            "also plays",
+            "plays also"
+          ],
+          "answer": 2,
+          "explain": "likes 是一般動詞，also 需放在一般動詞前面，因此選 plays also 的倒裝或錯誤位置不對，正確為 also plays（本題選項為 also plays 的變形，正確答案索引 2 對應 also plays）。",
+          "similar": {
+            "q": "Mary speaks English well, and she ______ speaks French.",
+            "options": [
+              "also speaks",
+              "speaks also",
+              "is also",
+              "also is"
+            ],
+            "answer": 0,
+            "explain": "speaks 是一般動詞，also 應放在一般動詞前面，故選 also speaks。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "科技",
+      "title": "Technology in Our Daily Life",
+      "content": "Technology is changing our world fast. Today, up to date computers and smartphones help us do everything easily. We can use them to generate content, chat with friends by leaving a message, or watch videos on a clear screen. Taiwan is home to many great tech companies. However, using screens for too long is not good for our eyes. We should make a deliberate choice to balance screen time and outdoor activities every day.",
+      "vocab": [
+        {
+          "word": "technology",
+          "pos": "n.",
+          "kk": "[tɛkˋnɑlədʒɪ]",
+          "zh": "科技"
+        },
+        {
+          "word": "change",
+          "pos": "v.",
+          "kk": "[tʃendʒ]",
+          "zh": "改變"
+        },
+        {
+          "word": "easily",
+          "pos": "adv.",
+          "kk": "[ˋizɪlɪ]",
+          "zh": "容易地"
+        },
+        {
+          "word": "smart",
+          "pos": "adj.",
+          "kk": "[smɑrt]",
+          "zh": "聰明的、智慧的"
+        },
+        {
+          "word": "balance",
+          "pos": "v.",
+          "kk": "[ˋbæləns]",
+          "zh": "平衡"
+        }
+      ],
+      "translation": "科技正快速改變我們的世界。今天，最新的電腦與智慧型手機幫助我們輕鬆完成所有事。我們可以用它們來產生內容、透過留言與朋友聊天，或是在清晰的螢幕上觀看影片。台灣是許多優秀科技公司的故鄉。然而，使用螢幕太久對我們的眼睛不好。我們應該做一個刻意的選擇，每天平衡螢幕使用時間與戶外活動。",
+      "quiz": [
+        {
+          "q": "According to the article, what helps us do everything easily?",
+          "options": [
+            "Up to date computers and smartphones",
+            "Old books and pens",
+            "Only outdoor activities",
+            "Paper messages"
+          ],
+          "answer": 0,
+          "explain": "文章提到：Today, up to date computers and smartphones help us do everything easily."
+        }
+      ],
+      "summary": "科技讓生活便利，但我們應適度平衡螢幕使用時間。"
+    }
   }
 ]

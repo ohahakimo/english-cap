@@ -389,121 +389,221 @@
       "word": "hundred / thousand",
       "pos": "n.",
       "zh": "百 / 千",
-      "note": "數字單位"
+      "note": "數字單位",
+      "kk": "[ˋhʌndrəd /ˋthaʊznd]",
+      "example": "There are about three hundred students in the school hall.",
+      "exampleZh": "學校大禮堂大約有三百名學生。",
+      "example2": "It costs a thousand dollars to buy this new jacket.",
+      "example2Zh": "買這件新外套需要一千元。"
     },
     {
       "word": "million / billion / trillion",
       "pos": "n.",
       "zh": "百萬 / 十億 / 兆",
-      "note": "數字單位"
+      "note": "數字單位",
+      "kk": "[ˋmɪljən /ˋbɪljən /ˋtrɪljən]",
+      "example": "The city has a population of over two million people.",
+      "exampleZh": "這座城市的人口超過兩百萬。",
+      "example2": "Bill Gates is one of the richest men in the world and owns billions of dollars.",
+      "example2Zh": "比爾·蓋茲是世界上最富有的人之一，擁有數十億美元。"
     },
     {
       "word": "Chinese New Year",
       "pos": "n.",
       "zh": "春節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[tʃaɪˋniz nju jɪr]",
+      "example": "Families always get together to have a big dinner on Chinese New Year's Eve.",
+      "exampleZh": "家人們總是在除夕夜聚在一起吃年夜飯。",
+      "example2": "Children love Chinese New Year because they can get red envelopes.",
+      "example2Zh": "孩子們喜歡過年，因為他們可以拿紅包。"
     },
     {
       "word": "New Year's Eve",
       "pos": "n.",
       "zh": "跨年夜",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[njʊr z iv]",
+      "example": "Many people go to Taipei 101 to see the fireworks on New Year's Eve.",
+      "exampleZh": "許多人在跨年夜去台北 101 看煙火。",
+      "example2": "We stayed up late until midnight on New Year's Eve.",
+      "example2Zh": "我們在跨年夜熬夜到半夜。"
     },
     {
       "word": "Lantern Festival",
       "pos": "n.",
       "zh": "元宵節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋlæntɚn ˋfɛstəvəl]",
+      "example": "People eat sweet rice dumplings and watch beautiful lanterns at the Lantern Festival.",
+      "exampleZh": "人們在元宵節吃湯圓並觀賞美麗的花燈。",
+      "example2": "The Lantern Festival marks the end of the Chinese New Year celebrations.",
+      "example2Zh": "元宵節標誌著農曆新年慶祝活動的結束。"
     },
     {
       "word": "Ghost Festival",
       "pos": "n.",
       "zh": "中元節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[gost ˋfɛstəvəl]",
+      "example": "In Taiwan, people prepare a lot of food to worship during the Ghost Festival.",
+      "exampleZh": "在台灣，人們在中元節準備許多食物來普渡拜拜。",
+      "example2": "The Ghost Festival usually falls in August.",
+      "example2Zh": "中元節通常在八月。"
     },
     {
       "word": "Valentine's Day",
       "pos": "n.",
       "zh": "情人節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋvæləntɑɪnz de]",
+      "example": "Mark gave his girlfriend a big bunch of red roses on Valentine's Day.",
+      "exampleZh": "馬克在情人節送了他女友一大束紅玫瑰。",
+      "example2": "Couples like to go out for a romantic dinner on Valentine's Day.",
+      "example2Zh": "情侶們喜歡在情人節外出吃浪漫晚餐。"
     },
     {
       "word": "Easter (Day / Sunday)",
       "pos": "n.",
       "zh": "復活節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋistɚ (de / ˋsʌnde)]",
+      "example": "Children love to paint colorful eggs for Easter.",
+      "exampleZh": "孩子們很喜歡為了復活節彩繪彩色蛋。",
+      "example2": "Easter usually comes in spring.",
+      "example2Zh": "復活節通常在春天到來。"
     },
     {
       "word": "April Fool's Day",
       "pos": "n.",
       "zh": "愚人節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋeprəl ˋfulz de]",
+      "example": "Don't believe everything people say today; it's April Fool's Day!",
+      "exampleZh": "別相信今天大家說的每一句話，今天是愚人節！",
+      "example2": "John played a funny trick on his friend on April Fool's Day.",
+      "example2Zh": "約翰在愚人節對他的朋友開了一個有趣的玩笑。"
     },
     {
       "word": "Moon Festival",
       "pos": "n.",
       "zh": "中秋節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[mun ˋfɛstəvəl]",
+      "example": "We usually eat mooncakes and pomelos at the Moon Festival.",
+      "exampleZh": "我們通常在中元節吃月餅和柚子。",
+      "example2": "Many families have barbecue parties in the yard during the Moon Festival.",
+      "example2Zh": "許多家庭在中秋節時會在院子裡舉辦烤肉派對。"
     },
     {
       "word": "Independence Day",
       "pos": "n.",
       "zh": "獨立紀念日",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ʹɪndɪˋpɛndəns de]",
+      "example": "July 4th is Independence Day in the United States.",
+      "exampleZh": "美國的獨立紀念日是七月四日。",
+      "example2": "People watch wonderful fireworks in the sky on Independence Day.",
+      "example2Zh": "人們在獨立紀念日觀賞天空中精彩的煙火。"
     },
     {
       "word": "Teachers' Day",
       "pos": "n.",
       "zh": "教師節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋtitʃɚz de]",
+      "example": "We want to say thank you to our teachers on Teachers' Day.",
+      "exampleZh": "我們想在教師節向老師們說聲謝謝。",
+      "example2": "Teachers' Day in Taiwan is on September 28th.",
+      "example2Zh": "台灣的教師節是在九月二十八日。"
     },
     {
       "word": "Dragon Boat Festival",
       "pos": "n.",
       "zh": "端午節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋdrægən bot ˋfɛstəvəl]",
+      "example": "People eat rice dumplings and watch dragon boat races on the Dragon Boat Festival.",
+      "exampleZh": "人們在端午節吃粽子並觀賞賽龍舟。",
+      "example2": "The Dragon Boat Festival is one of the most important traditional holidays in Taiwan.",
+      "example2Zh": "端午節是台灣最重要的傳統節日之一。"
     },
     {
       "word": "Thanksgiving",
       "pos": "n.",
       "zh": "感恩節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋθæŋks͵vɪvɪŋ]",
+      "example": "Americans usually eat roast turkey with their family on Thanksgiving.",
+      "exampleZh": "美國人通常在感恩節與家人一起吃烤火雞。",
+      "example2": "Thanksgiving is a time to thank for all the good things in our lives.",
+      "example2Zh": "感恩節是一個感謝生活中所有美好事物的時候。"
     },
     {
       "word": "Christmas Eve",
       "pos": "n.",
       "zh": "聖誕夜",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋkrɪsməs iv]",
+      "example": "Children hang up their stockings on Christmas Eve hoping for gifts.",
+      "exampleZh": "孩子們在聖誕夜掛上襪子希望能收到禮物。",
+      "example2": "We went to church to sing carols on Christmas Eve.",
+      "example2Zh": "我們在聖誕夜去教堂唱聖歌。"
     },
     {
       "word": "Christmas",
       "pos": "n.",
       "zh": "聖誕節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋkrɪsməs]",
+      "example": "Santa Claus gives gifts to good children on Christmas.",
+      "exampleZh": "聖誕老人會在聖誕節送禮物給乖小孩。",
+      "example2": "We decorated a big pine tree for Christmas.",
+      "example2Zh": "我們為了聖誕節裝飾了一棵大松樹。"
     },
     {
       "word": "Labor Day",
       "pos": "n.",
       "zh": "勞工節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋlebɚ de]",
+      "example": "Workers don't have to go to work on Labor Day.",
+      "exampleZh": "勞工們在勞工節不用去上班。",
+      "example2": "Labor Day is a national holiday to thank workers for their hard work.",
+      "example2Zh": "勞工節是一個感謝勞工辛勞的國定假日。"
     },
     {
       "word": "Tomb Sweeping Day",
       "pos": "n.",
       "zh": "清明節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[tum ˋswipɪŋ de]",
+      "example": "Families visit their ancestors' graves and clean them on Tomb Sweeping Day.",
+      "exampleZh": "家人們會在清明節掃墓並清理祖先的墳墓。",
+      "example2": "Tomb Sweeping Day is also known as Qingming Festival.",
+      "example2Zh": "清明節也被稱為清明節。"
     },
     {
       "word": "Father's Day",
       "pos": "n.",
       "zh": "父親節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋfɑðɚz de]",
+      "example": "I made a handmade card for my dad on Father's Day.",
+      "exampleZh": "我在父親節為我爸爸做了一張手作卡片。",
+      "example2": "In Taiwan, Father's Day is on August 8th.",
+      "example2Zh": "在台灣，父親節是八月八日。"
     },
     {
       "word": "Mother's Day",
       "pos": "n.",
       "zh": "母親節",
-      "note": "節日"
+      "note": "節日",
+      "kk": "[ˋmʌðɚz de]",
+      "example": "We bought a nice cake to celebrate Mother's Day.",
+      "exampleZh": "我們買了一個好吃的蛋糕來慶祝母親節。",
+      "example2": "Carnations are the traditional flowers given on Mother's Day.",
+      "example2Zh": "康乃馨是母親節送的傳統花朵。"
     }
   ],
   "grammar": [

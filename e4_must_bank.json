@@ -1,104 +1,674 @@
 {
   "vocab": [
-    { "word": "tolerate the heat", "pos": "phr.", "zh": "忍受酷熱", "note": "115-E4 必備 #1（英文要會拼：tolerate）" },
-    { "word": "trip over wet rocks", "pos": "phr.", "zh": "在濕滑的岩石上絆倒", "note": "115-E4 必備 #2（英文要會拼：trip）" },
-    { "word": "be superior to the old one", "pos": "phr.", "zh": "比舊款更好", "note": "115-E4 必備 #3（英文要會拼：superior）" },
-    { "word": "repeated mistakes", "pos": "n.", "zh": "一再犯的錯誤", "note": "115-E4 必備 #4（英文要會拼：repeated）" },
-    { "word": "have no parallel in the world", "pos": "phr.", "zh": "舉世無雙", "note": "115-E4 必備 #5（英文要會拼：parallel）" },
-    { "word": "vulnerable to cyberattacks", "pos": "phr.", "zh": "容易遭受網路攻擊", "note": "115-E4 必備 #6（英文要會拼：vulnerable）" },
-    { "word": "make small concessions", "pos": "phr.", "zh": "做出小小的讓步", "note": "115-E4 必備 #7（英文要會拼：concessions）" },
-    { "word": "transfer funds to a new account", "pos": "phr.", "zh": "把資金轉到新帳戶", "note": "115-E4 必備 #8（英文要會拼：transfer）" },
-    { "word": "clumsy movements", "pos": "n.", "zh": "笨手笨腳的動作", "note": "115-E4 必備 #9（英文要會拼：clumsy）" },
-    { "word": "a major breakthrough", "pos": "n.", "zh": "重大突破", "note": "115-E4 必備 #10（英文要會拼：breakthrough）" },
-    { "word": "years of tireless research", "pos": "n.", "zh": "多年不懈的研究", "note": "115-E4 必備 #11（英文要會拼：tireless）" },
-    { "word": "a rare but deadly disease", "pos": "n.", "zh": "罕見但致命的疾病", "note": "115-E4 必備 #12（英文要會拼：deadly）" },
-    { "word": "spark heated debates", "pos": "phr.", "zh": "引發激烈辯論", "note": "115-E4 必備 #13（英文要會拼：spark）" },
-    { "word": "work around the clock", "pos": "phr.", "zh": "全天候工作", "note": "115-E4 必備 #14（英文要會拼：clock）" },
-    { "word": "moral judgment", "pos": "n.", "zh": "道德判斷", "note": "115-E4 必備 #15（英文要會拼：judgment）" },
-    { "word": "qualities machines cannot fully replicate", "pos": "phr.", "zh": "機器無法完全複製的特質", "note": "115-E4 必備 #16（英文要會拼：replicate）" },
-    { "word": "excel at diagnosing diseases", "pos": "phr.", "zh": "擅長診斷疾病", "note": "115-E4 必備 #17（英文要會拼：diagnosing）" },
-    { "word": "provide emotional support", "pos": "phr.", "zh": "提供情感支持", "note": "115-E4 必備 #18（英文要會拼：emotional）" },
-    { "word": "remain unmatched", "pos": "phr.", "zh": "依然無可匹敵", "note": "115-E4 必備 #19（英文要會拼：unmatched）" },
-    { "word": "in the blink of an eye", "pos": "phr.", "zh": "一眨眼之間", "note": "115-E4 必備 #20（英文要會拼：blink）" },
-    { "word": "generate content", "pos": "phr.", "zh": "產生內容", "note": "115-E4 必備 #21（英文要會拼：generate）" },
-    { "word": "lack originality", "pos": "phr.", "zh": "缺乏原創性", "note": "115-E4 必備 #22（英文要會拼：originality）" },
-    { "word": "a double-edged sword", "pos": "n.", "zh": "一把雙面刃", "note": "115-E4 必備 #23（英文要會拼：sword）" },
-    { "word": "lead to job cuts", "pos": "phr.", "zh": "導致裁員", "note": "115-E4 必備 #24（英文要會拼：cuts）" },
-    { "word": "walk on thin ice", "pos": "phr.", "zh": "如履薄冰", "note": "115-E4 必備 #25（英文要會拼：ice）" },
-    { "word": "embrace lifelong learning", "pos": "phr.", "zh": "擁抱終身學習", "note": "115-E4 必備 #26（英文要會拼：embrace）" },
-    { "word": "complement AI", "pos": "phr.", "zh": "與 AI 互補", "note": "115-E4 必備 #27（英文要會拼：complement）" },
-    { "word": "uniquely human traits", "pos": "n.", "zh": "人類獨有的特質", "note": "115-E4 必備 #28（英文要會拼：traits）" },
-    { "word": "a wild goose chase", "pos": "n.", "zh": "徒勞無功的追尋", "note": "115-E4 必備 #29（英文要會拼：chase）" },
-    { "word": "hit the jackpot", "pos": "phr.", "zh": "中大獎；大獲成功", "note": "115-E4 必備 #30（英文要會拼：jackpot）" },
-    { "word": "a consistent shape", "pos": "n.", "zh": "形狀一致", "note": "115-E4 必備 #31（英文要會拼：consistent）" },
-    { "word": "indicate poor growth", "pos": "phr.", "zh": "表示生長不良", "note": "115-E4 必備 #32（英文要會拼：indicate）" },
-    { "word": "examine the appearance", "pos": "phr.", "zh": "檢查外觀", "note": "115-E4 必備 #33（英文要會拼：examine）" },
-    { "word": "color and texture", "pos": "n.", "zh": "顏色與質地", "note": "115-E4 必備 #34（英文要會拼：texture）" },
-    { "word": "ripen naturally", "pos": "phr.", "zh": "自然成熟", "note": "115-E4 必備 #35（英文要會拼：ripen）" },
-    { "word": "free from bruises", "pos": "phr.", "zh": "沒有瘀傷", "note": "115-E4 必備 #36（英文要會拼：bruises）" },
-    { "word": "a piece of cake", "pos": "n.", "zh": "易如反掌", "note": "115-E4 必備 #37（英文要會拼：cake）" },
-    { "word": "inhabit the waters of the Southern Hemisphere", "pos": "phr.", "zh": "棲息於南半球水域", "note": "115-E4 必備 #38（英文要會拼：inhabit）" },
-    { "word": "primarily consume krill", "pos": "phr.", "zh": "主要以磷蝦為食", "note": "115-E4 必備 #39（英文要會拼：consume）" },
-    { "word": "undertake long-distance migrations", "pos": "phr.", "zh": "進行長途遷徙", "note": "115-E4 必備 #40（英文要會拼：undertake）" },
-    { "word": "seasonal migrations", "pos": "n.", "zh": "季節性遷徙", "note": "115-E4 必備 #41（英文要會拼：migrations）" },
-    { "word": "be heavily hunted", "pos": "phr.", "zh": "被大量獵捕", "note": "115-E4 必備 #42（英文要會拼：hunted）" },
-    { "word": "be severely reduced", "pos": "phr.", "zh": "數量大幅減少", "note": "115-E4 必備 #43（英文要會拼：severely）" },
-    { "word": "be listed as endangered", "pos": "phr.", "zh": "被列為瀕危物種", "note": "115-E4 必備 #44（英文要會拼：endangered）" },
-    { "word": "conservation efforts", "pos": "n.", "zh": "保育行動", "note": "115-E4 必備 #45（英文要會拼：conservation）" },
-    { "word": "aim to support the recovery", "pos": "phr.", "zh": "旨在支持復育", "note": "115-E4 必備 #46（英文要會拼：aim）" },
-    { "word": "be referred to as \"songs\"", "pos": "phr.", "zh": "被稱為「歌聲」", "note": "115-E4 必備 #47（英文要會拼：referred）" },
-    { "word": "locate prey", "pos": "phr.", "zh": "尋找獵物", "note": "115-E4 必備 #48（英文要會拼：prey）" },
-    { "word": "social interactions", "pos": "n.", "zh": "社交互動", "note": "115-E4 必備 #49（英文要會拼：interactions）" },
-    { "word": "potential mates", "pos": "n.", "zh": "潛在的伴侶", "note": "115-E4 必備 #50（英文要會拼：potential）" },
-    { "word": "throw a tantrum", "pos": "phr.", "zh": "大發脾氣", "note": "115-E4 必備 #51（英文要會拼：tantrum）" },
-    { "word": "let off steam", "pos": "phr.", "zh": "發洩情緒", "note": "115-E4 必備 #52（英文要會拼：steam）" },
-    { "word": "measure the intensity", "pos": "phr.", "zh": "測量強度", "note": "115-E4 必備 #53（英文要會拼：intensity）" },
-    { "word": "a game-changer", "pos": "n.", "zh": "改變局勢的關鍵", "note": "115-E4 必備 #54（英文要會拼：game-changer）" },
-    { "word": "quantify the strength", "pos": "phr.", "zh": "量化強度", "note": "115-E4 必備 #55（英文要會拼：quantify）" },
-    { "word": "potential for destruction", "pos": "n.", "zh": "破壞的潛力", "note": "115-E4 必備 #56（英文要會拼：destruction）" },
-    { "word": "a tenfold increase", "pos": "n.", "zh": "增加十倍", "note": "115-E4 必備 #57（英文要會拼：tenfold）" },
-    { "word": "the difference is night and day", "pos": "phr.", "zh": "天壤之別", "note": "115-E4 必備 #58（英文要會拼：day）" },
-    { "word": "bring cities to their knees", "pos": "phr.", "zh": "使城市癱瘓", "note": "115-E4 必備 #59（英文要會拼：knees）" },
-    { "word": "like a house of cards", "pos": "phr.", "zh": "不堪一擊（像紙牌屋）", "note": "115-E4 必備 #60（英文要會拼：cards）" },
-    { "word": "a household name", "pos": "n.", "zh": "家喻戶曉的名字", "note": "115-E4 必備 #61（英文要會拼：household）" },
-    { "word": "take ... into account", "pos": "phr.", "zh": "將…列入考量", "note": "115-E4 必備 #62（英文要會拼：account）" },
-    { "word": "a cornerstone", "pos": "n.", "zh": "基石", "note": "115-E4 必備 #63（英文要會拼：cornerstone）" },
-    { "word": "stay one step ahead of", "pos": "phr.", "zh": "領先一步", "note": "115-E4 必備 #64（英文要會拼：ahead）" },
-    { "word": "trace its roots back to", "pos": "phr.", "zh": "追溯根源至", "note": "115-E4 必備 #65（英文要會拼：trace）" },
-    { "word": "commitment to simple living", "pos": "n.", "zh": "致力於簡樸生活", "note": "115-E4 必備 #66（英文要會拼：commitment）" },
-    { "word": "a strong sense of community", "pos": "n.", "zh": "強烈的社群意識", "note": "115-E4 必備 #67（英文要會拼：sense）" },
-    { "word": "seek religious freedom", "pos": "phr.", "zh": "尋求宗教自由", "note": "115-E4 必備 #68（英文要會拼：seek）" },
-    { "word": "be persecuted for their beliefs", "pos": "phr.", "zh": "因信仰遭受迫害", "note": "115-E4 必備 #69（英文要會拼：persecuted）" },
-    { "word": "adhere strictly to", "pos": "phr.", "zh": "嚴格遵守", "note": "115-E4 必備 #70（英文要會拼：adhere）" },
-    { "word": "be integral to", "pos": "phr.", "zh": "是…不可或缺的一部分", "note": "115-E4 必備 #71（英文要會拼：integral）" },
-    { "word": "reject modern conveniences", "pos": "phr.", "zh": "拒絕現代便利設施", "note": "115-E4 必備 #72（英文要會拼：reject）" },
-    { "word": "a deliberate choice", "pos": "n.", "zh": "刻意的選擇", "note": "115-E4 必備 #73（英文要會拼：deliberate）" },
-    { "word": "mutual support", "pos": "n.", "zh": "互相扶持", "note": "115-E4 必備 #74（英文要會拼：mutual）" },
-    { "word": "foster a sense of belonging", "pos": "phr.", "zh": "培養歸屬感", "note": "115-E4 必備 #75（英文要會拼：foster）" },
-    { "word": "a self-sufficient lifestyle", "pos": "n.", "zh": "自給自足的生活方式", "note": "115-E4 必備 #76（英文要會拼：self-sufficient）" },
-    { "word": "a testament to", "pos": "n.", "zh": "證明了…", "note": "115-E4 必備 #77（英文要會拼：testament）" },
-    { "word": "uphold their traditions", "pos": "phr.", "zh": "維護傳統", "note": "115-E4 必備 #78（英文要會拼：uphold）" },
-    { "word": "die or resign", "pos": "phr.", "zh": "去世或辭職", "note": "115-E4 必備 #79（英文要會拼：resign）" },
-    { "word": "a period of mourning", "pos": "n.", "zh": "哀悼期", "note": "115-E4 必備 #80（英文要會拼：mourning）" },
-    { "word": "be isolated", "pos": "phr.", "zh": "被隔離", "note": "115-E4 必備 #81（英文要會拼：isolated）" },
-    { "word": "a two-thirds majority", "pos": "n.", "zh": "三分之二多數", "note": "115-E4 必備 #82（英文要會拼：majority）" },
-    { "word": "be not obligated to", "pos": "phr.", "zh": "沒有義務做…", "note": "115-E4 必備 #83（英文要會拼：obligated）" },
-    { "word": "free from external pressures", "pos": "phr.", "zh": "不受外界壓力", "note": "115-E4 必備 #84（英文要會拼：external）" },
-    { "word": "a critical shortage of organs", "pos": "n.", "zh": "器官嚴重短缺", "note": "115-E4 必備 #85（英文要會拼：shortage）" },
-    { "word": "alleviate the burden", "pos": "phr.", "zh": "減輕負擔", "note": "115-E4 必備 #86（英文要會拼：alleviate）" },
-    { "word": "compatible with the human immune system", "pos": "phr.", "zh": "與人體免疫系統相容", "note": "115-E4 必備 #87（英文要會拼：compatible）" },
-    { "word": "reduce the risk of rejection", "pos": "phr.", "zh": "降低排斥的風險", "note": "115-E4 必備 #88（英文要會拼：rejection）" },
-    { "word": "rigorous screening", "pos": "n.", "zh": "嚴格的篩檢", "note": "115-E4 必備 #89（英文要會拼：rigorous）" },
-    { "word": "minimize the risk of complications", "pos": "phr.", "zh": "降低併發症的風險", "note": "115-E4 必備 #90（英文要會拼：complications）" },
-    { "word": "maintain mental well-being", "pos": "phr.", "zh": "維持心理健康", "note": "115-E4 必備 #91（英文要會拼：well-being）" },
-    { "word": "be exposed to a steady stream of sounds", "pos": "phr.", "zh": "接觸到源源不絕的聲音", "note": "115-E4 必備 #92（英文要會拼：exposed）" },
-    { "word": "drain the mental energy", "pos": "phr.", "zh": "耗盡心力", "note": "115-E4 必備 #93（英文要會拼：drain）" },
-    { "word": "filter out competing signals", "pos": "phr.", "zh": "過濾掉干擾訊號", "note": "115-E4 必備 #94（英文要會拼：filter）" },
-    { "word": "interfere with sustained attention", "pos": "phr.", "zh": "干擾持續的專注", "note": "115-E4 必備 #95（英文要會拼：interfere）" },
-    { "word": "reflect on their experiences", "pos": "phr.", "zh": "反思經驗", "note": "115-E4 必備 #96（英文要會拼：reflect）" },
-    { "word": "from different perspectives", "pos": "phr.", "zh": "從不同的角度", "note": "115-E4 必備 #97（英文要會拼：perspectives）" },
-    { "word": "come into play", "pos": "phr.", "zh": "開始發揮作用", "note": "115-E4 必備 #98（英文要會拼：play）" },
-    { "word": "Online scams often use fake websites, attractive advertisements, and urgent messages to trick people into revealing their personal information.", "pos": "sent.", "zh": "網路詐騙經常利用假網站、吸引人的廣告和緊急訊息，誘騙民眾洩露個人資料。", "note": "115-E4 必備 #99 翻譯句（重點拼寫：scams, attractive, urgent, trick, revealing）" },
-    { "word": "Learning to verify information and pay attention to warning signs can greatly reduce the risk of falling victim to online scams.", "pos": "sent.", "zh": "學會查證資訊並注意警訊，可以大幅降低成為網路詐騙受害者的風險。", "note": "115-E4 必備 #100 翻譯句（重點拼寫：verify, warning, victim）" }
+    {
+      "word": "tolerate the heat",
+      "pos": "phr.",
+      "zh": "忍受酷熱",
+      "note": "115-E4 必備 #1（英文要會拼：tolerate）",
+      "kk": "[ˋtɑləret ðə hit]",
+      "example": "It is hard to tolerate the heat in Taiwan during July.",
+      "exampleZh": "台灣七月的酷熱很難忍受。",
+      "example2": "Can you tolerate the heat without turning on the AC?",
+      "example2Zh": "沒有開冷氣，你能忍受這種熱嗎？"
+    },
+    {
+      "word": "trip over wet rocks",
+      "pos": "phr.",
+      "zh": "在濕滑的岩石上絆倒",
+      "note": "115-E4 必備 #2（英文要會拼：trip）",
+      "kk": "[trɪp ˋovɚ wɛt rɑks]",
+      "example": "Be careful not to trip over wet rocks near the river.",
+      "exampleZh": "小心不要在河邊濕滑的岩石上絆倒。",
+      "example2": "He fell down and got hurt because he tripped over wet rocks.",
+      "example2Zh": "他因為在濕滑的岩石上絆倒而跌倒受傷了。"
+    },
+    {
+      "word": "be superior to the old one",
+      "pos": "phr.",
+      "zh": "比舊款更好",
+      "note": "115-E4 必備 #3（英文要會拼：superior）",
+      "kk": "[bi səˋpɪrɪɚ tu ðə old wʌn]",
+      "example": "This new smartphone is superior to the old one.",
+      "exampleZh": "這支新智慧型手機比舊款的還要好。",
+      "example2": "Our team's design proved to be superior to the old one.",
+      "example2Zh": "我們團隊的設計證明比舊款的更優秀。"
+    },
+    {
+      "word": "repeated mistakes",
+      "pos": "n.",
+      "zh": "一再犯的錯誤",
+      "note": "115-E4 必備 #4（英文要會拼：repeated）",
+      "kk": "[rɪˋpitɪd mɪˋsteks]",
+      "example": "Try to learn from your repeated mistakes in English grammar.",
+      "exampleZh": "試著從你一再犯的英文文法錯誤中學習。",
+      "example2": "The teacher got angry because of Tom's repeated mistakes.",
+      "example2Zh": "老師因為湯姆一再犯錯而生氣了。"
+    },
+    {
+      "word": "have no parallel in the world",
+      "pos": "phr.",
+      "zh": "舉世無雙",
+      "note": "115-E4 必備 #5（英文要會拼：parallel）",
+      "kk": "[hæv no ˋpærəlɛl ɪn ðə wɝld]",
+      "example": "The beauty of Taroko Gorge has no parallel in the world.",
+      "exampleZh": "太魯閣峽谷的美景在世界上是舉世無雙的。",
+      "example2": "This traditional craft has no parallel in the world.",
+      "example2Zh": "這項傳統工藝在世界上無人能比。"
+    },
+    {
+      "word": "vulnerable to cyberattacks",
+      "pos": "phr.",
+      "zh": "容易遭受網路攻擊",
+      "note": "115-E4 必備 #6（英文要會拼：vulnerable）",
+      "kk": "[ˋvʌlnərəbəl tu ˋsaɪbɚə͵tæks]",
+      "example": "Small companies are often vulnerable to cyberattacks.",
+      "exampleZh": "小公司通常很容易遭受網路攻擊。",
+      "example2": "Old computer systems are very vulnerable to cyberattacks.",
+      "example2Zh": "舊的電腦系統非常容易遭受網路攻擊。"
+    },
+    {
+      "word": "make small concessions",
+      "pos": "phr.",
+      "zh": "做出小小的讓步",
+      "note": "115-E4 必備 #7（英文要會拼：concessions）",
+      "kk": "[mek smɔl kənˋsɛʃənz]",
+      "example": "Both sides decided to make small concessions to reach an agreement.",
+      "exampleZh": "雙方決定做出小小的讓步來達成協議。",
+      "example2": "If we make small concessions, we can work together smoothly.",
+      "example2Zh": "如果我們做出一點小讓步，就能合作得很順利。"
+    },
+    {
+      "word": "transfer funds to a new account",
+      "pos": "phr.",
+      "zh": "把資金轉到新帳戶",
+      "note": "115-E4 必備 #8（英文要會拼：transfer）",
+      "kk": "[trænsˋfɝ fʌndz tu e nu əˋkaʊnt]",
+      "example": "I need to transfer funds to a new account today.",
+      "exampleZh": "我今天需要把資金轉到新帳戶。",
+      "example2": "Remember to check the numbers before you transfer funds to a new account.",
+      "example2Zh": "把資金轉到新帳戶之前，記得核對數字。"
+    },
+    {
+      "word": "clumsy movements",
+      "pos": "n.",
+      "zh": "笨手笨腳的動作",
+      "note": "115-E4 必備 #9（英文要會拼：clumsy）",
+      "kk": "[ˋklʌmzi ˋmuvmənts]",
+      "example": "The little puppy made clumsy movements trying to catch the ball.",
+      "exampleZh": "小狗試著去接球時，做出了笨手笨腳的動作。",
+      "example2": "Despite his clumsy movements, he finally passed the test.",
+      "example2Zh": "儘管他的動作有些笨拙，他最後還是通過了測試。"
+    },
+    {
+      "word": "a major breakthrough",
+      "pos": "n.",
+      "zh": "重大突破",
+      "note": "115-E4 必備 #10（英文要會拼：breakthrough）",
+      "kk": "[ə ˋmedʒɚ ˋbrek͵θru]",
+      "example": "Scientists have made a major breakthrough in cancer research.",
+      "exampleZh": "科學家們在癌症研究上有了重大突破。",
+      "example2": "This new invention is a major breakthrough for green energy.",
+      "example2Zh": "這項新發明是綠能領域的一大重大突破。"
+    },
+    {
+      "word": "years of tireless research",
+      "pos": "n.",
+      "zh": "多年不懈的研究",
+      "note": "115-E4 必備 #11（英文要會拼：tireless）",
+      "kk": "[jɪrz ʌv ˋtaɪrlɪs ˋrisɝtʃ]",
+      "example": "Years of tireless research finally led to great success.",
+      "exampleZh": "多年不懈的研究最終帶來了巨大的成功。",
+      "example2": "She wrote the book after years of tireless research.",
+      "example2Zh": "她在經過多年不懈的研究後寫下了這本書。"
+    },
+    {
+      "word": "a rare but deadly disease",
+      "pos": "n.",
+      "zh": "罕見但致命的疾病",
+      "note": "115-E4 必備 #12（英文要會拼：deadly）",
+      "kk": "[ə rɛr bʌt ˋdɛdli dɪˋziz]",
+      "example": "The doctor is studying a rare but deadly disease.",
+      "exampleZh": "這位醫生正在研究一種罕見但致命的疾病。",
+      "example2": "Many animals were wiped out by a rare but deadly disease.",
+      "example2Zh": "許多動物曾被一種罕見但致命的疾病所消滅。"
+    },
+    {
+      "word": "spark heated debates",
+      "pos": "phr.",
+      "zh": "引發激烈辯論",
+      "note": "115-E4 必備 #13（英文要會拼：spark）",
+      "kk": "[spɑrk ˋhitɪd dɪˋbets]",
+      "example": "The new school rule sparked heated debates among students.",
+      "exampleZh": "這條新的學校規定在學生之間引發了激烈的辯論。",
+      "example2": "The movie topic sparked heated debates on social media.",
+      "example2Zh": "這個電影話題在社群媒體上引發了激烈的辯論。"
+    },
+    {
+      "word": "work around the clock",
+      "pos": "phr.",
+      "zh": "全天候工作",
+      "note": "115-E4 必備 #14（英文要會拼：clock）",
+      "kk": "[wɝk əˋraʊnd ðə klɑk]",
+      "example": "Nurses work around the clock to take care of patients.",
+      "exampleZh": "護理師們全天候工作以照顧病人。",
+      "example2": "Rescue teams had to work around the clock after the earthquake.",
+      "example2Zh": "地震過後，救援隊必須日夜不停地工作。"
+    },
+    {
+      "word": "moral judgment",
+      "pos": "n.",
+      "zh": "道德判斷",
+      "note": "115-E4 必備 #15（英文要會拼：judgment）"
+    },
+    {
+      "word": "qualities machines cannot fully replicate",
+      "pos": "phr.",
+      "zh": "機器無法完全複製的特質",
+      "note": "115-E4 必備 #16（英文要會拼：replicate）"
+    },
+    {
+      "word": "excel at diagnosing diseases",
+      "pos": "phr.",
+      "zh": "擅長診斷疾病",
+      "note": "115-E4 必備 #17（英文要會拼：diagnosing）"
+    },
+    {
+      "word": "provide emotional support",
+      "pos": "phr.",
+      "zh": "提供情感支持",
+      "note": "115-E4 必備 #18（英文要會拼：emotional）"
+    },
+    {
+      "word": "remain unmatched",
+      "pos": "phr.",
+      "zh": "依然無可匹敵",
+      "note": "115-E4 必備 #19（英文要會拼：unmatched）"
+    },
+    {
+      "word": "in the blink of an eye",
+      "pos": "phr.",
+      "zh": "一眨眼之間",
+      "note": "115-E4 必備 #20（英文要會拼：blink）"
+    },
+    {
+      "word": "generate content",
+      "pos": "phr.",
+      "zh": "產生內容",
+      "note": "115-E4 必備 #21（英文要會拼：generate）"
+    },
+    {
+      "word": "lack originality",
+      "pos": "phr.",
+      "zh": "缺乏原創性",
+      "note": "115-E4 必備 #22（英文要會拼：originality）"
+    },
+    {
+      "word": "a double-edged sword",
+      "pos": "n.",
+      "zh": "一把雙面刃",
+      "note": "115-E4 必備 #23（英文要會拼：sword）"
+    },
+    {
+      "word": "lead to job cuts",
+      "pos": "phr.",
+      "zh": "導致裁員",
+      "note": "115-E4 必備 #24（英文要會拼：cuts）"
+    },
+    {
+      "word": "walk on thin ice",
+      "pos": "phr.",
+      "zh": "如履薄冰",
+      "note": "115-E4 必備 #25（英文要會拼：ice）"
+    },
+    {
+      "word": "embrace lifelong learning",
+      "pos": "phr.",
+      "zh": "擁抱終身學習",
+      "note": "115-E4 必備 #26（英文要會拼：embrace）"
+    },
+    {
+      "word": "complement AI",
+      "pos": "phr.",
+      "zh": "與 AI 互補",
+      "note": "115-E4 必備 #27（英文要會拼：complement）"
+    },
+    {
+      "word": "uniquely human traits",
+      "pos": "n.",
+      "zh": "人類獨有的特質",
+      "note": "115-E4 必備 #28（英文要會拼：traits）"
+    },
+    {
+      "word": "a wild goose chase",
+      "pos": "n.",
+      "zh": "徒勞無功的追尋",
+      "note": "115-E4 必備 #29（英文要會拼：chase）"
+    },
+    {
+      "word": "hit the jackpot",
+      "pos": "phr.",
+      "zh": "中大獎；大獲成功",
+      "note": "115-E4 必備 #30（英文要會拼：jackpot）"
+    },
+    {
+      "word": "a consistent shape",
+      "pos": "n.",
+      "zh": "形狀一致",
+      "note": "115-E4 必備 #31（英文要會拼：consistent）"
+    },
+    {
+      "word": "indicate poor growth",
+      "pos": "phr.",
+      "zh": "表示生長不良",
+      "note": "115-E4 必備 #32（英文要會拼：indicate）"
+    },
+    {
+      "word": "examine the appearance",
+      "pos": "phr.",
+      "zh": "檢查外觀",
+      "note": "115-E4 必備 #33（英文要會拼：examine）"
+    },
+    {
+      "word": "color and texture",
+      "pos": "n.",
+      "zh": "顏色與質地",
+      "note": "115-E4 必備 #34（英文要會拼：texture）"
+    },
+    {
+      "word": "ripen naturally",
+      "pos": "phr.",
+      "zh": "自然成熟",
+      "note": "115-E4 必備 #35（英文要會拼：ripen）"
+    },
+    {
+      "word": "free from bruises",
+      "pos": "phr.",
+      "zh": "沒有瘀傷",
+      "note": "115-E4 必備 #36（英文要會拼：bruises）"
+    },
+    {
+      "word": "a piece of cake",
+      "pos": "n.",
+      "zh": "易如反掌",
+      "note": "115-E4 必備 #37（英文要會拼：cake）"
+    },
+    {
+      "word": "inhabit the waters of the Southern Hemisphere",
+      "pos": "phr.",
+      "zh": "棲息於南半球水域",
+      "note": "115-E4 必備 #38（英文要會拼：inhabit）"
+    },
+    {
+      "word": "primarily consume krill",
+      "pos": "phr.",
+      "zh": "主要以磷蝦為食",
+      "note": "115-E4 必備 #39（英文要會拼：consume）"
+    },
+    {
+      "word": "undertake long-distance migrations",
+      "pos": "phr.",
+      "zh": "進行長途遷徙",
+      "note": "115-E4 必備 #40（英文要會拼：undertake）"
+    },
+    {
+      "word": "seasonal migrations",
+      "pos": "n.",
+      "zh": "季節性遷徙",
+      "note": "115-E4 必備 #41（英文要會拼：migrations）"
+    },
+    {
+      "word": "be heavily hunted",
+      "pos": "phr.",
+      "zh": "被大量獵捕",
+      "note": "115-E4 必備 #42（英文要會拼：hunted）"
+    },
+    {
+      "word": "be severely reduced",
+      "pos": "phr.",
+      "zh": "數量大幅減少",
+      "note": "115-E4 必備 #43（英文要會拼：severely）"
+    },
+    {
+      "word": "be listed as endangered",
+      "pos": "phr.",
+      "zh": "被列為瀕危物種",
+      "note": "115-E4 必備 #44（英文要會拼：endangered）"
+    },
+    {
+      "word": "conservation efforts",
+      "pos": "n.",
+      "zh": "保育行動",
+      "note": "115-E4 必備 #45（英文要會拼：conservation）"
+    },
+    {
+      "word": "aim to support the recovery",
+      "pos": "phr.",
+      "zh": "旨在支持復育",
+      "note": "115-E4 必備 #46（英文要會拼：aim）"
+    },
+    {
+      "word": "be referred to as \"songs\"",
+      "pos": "phr.",
+      "zh": "被稱為「歌聲」",
+      "note": "115-E4 必備 #47（英文要會拼：referred）"
+    },
+    {
+      "word": "locate prey",
+      "pos": "phr.",
+      "zh": "尋找獵物",
+      "note": "115-E4 必備 #48（英文要會拼：prey）"
+    },
+    {
+      "word": "social interactions",
+      "pos": "n.",
+      "zh": "社交互動",
+      "note": "115-E4 必備 #49（英文要會拼：interactions）"
+    },
+    {
+      "word": "potential mates",
+      "pos": "n.",
+      "zh": "潛在的伴侶",
+      "note": "115-E4 必備 #50（英文要會拼：potential）"
+    },
+    {
+      "word": "throw a tantrum",
+      "pos": "phr.",
+      "zh": "大發脾氣",
+      "note": "115-E4 必備 #51（英文要會拼：tantrum）"
+    },
+    {
+      "word": "let off steam",
+      "pos": "phr.",
+      "zh": "發洩情緒",
+      "note": "115-E4 必備 #52（英文要會拼：steam）"
+    },
+    {
+      "word": "measure the intensity",
+      "pos": "phr.",
+      "zh": "測量強度",
+      "note": "115-E4 必備 #53（英文要會拼：intensity）"
+    },
+    {
+      "word": "a game-changer",
+      "pos": "n.",
+      "zh": "改變局勢的關鍵",
+      "note": "115-E4 必備 #54（英文要會拼：game-changer）"
+    },
+    {
+      "word": "quantify the strength",
+      "pos": "phr.",
+      "zh": "量化強度",
+      "note": "115-E4 必備 #55（英文要會拼：quantify）"
+    },
+    {
+      "word": "potential for destruction",
+      "pos": "n.",
+      "zh": "破壞的潛力",
+      "note": "115-E4 必備 #56（英文要會拼：destruction）"
+    },
+    {
+      "word": "a tenfold increase",
+      "pos": "n.",
+      "zh": "增加十倍",
+      "note": "115-E4 必備 #57（英文要會拼：tenfold）"
+    },
+    {
+      "word": "the difference is night and day",
+      "pos": "phr.",
+      "zh": "天壤之別",
+      "note": "115-E4 必備 #58（英文要會拼：day）"
+    },
+    {
+      "word": "bring cities to their knees",
+      "pos": "phr.",
+      "zh": "使城市癱瘓",
+      "note": "115-E4 必備 #59（英文要會拼：knees）"
+    },
+    {
+      "word": "like a house of cards",
+      "pos": "phr.",
+      "zh": "不堪一擊（像紙牌屋）",
+      "note": "115-E4 必備 #60（英文要會拼：cards）"
+    },
+    {
+      "word": "a household name",
+      "pos": "n.",
+      "zh": "家喻戶曉的名字",
+      "note": "115-E4 必備 #61（英文要會拼：household）"
+    },
+    {
+      "word": "take ... into account",
+      "pos": "phr.",
+      "zh": "將…列入考量",
+      "note": "115-E4 必備 #62（英文要會拼：account）"
+    },
+    {
+      "word": "a cornerstone",
+      "pos": "n.",
+      "zh": "基石",
+      "note": "115-E4 必備 #63（英文要會拼：cornerstone）"
+    },
+    {
+      "word": "stay one step ahead of",
+      "pos": "phr.",
+      "zh": "領先一步",
+      "note": "115-E4 必備 #64（英文要會拼：ahead）"
+    },
+    {
+      "word": "trace its roots back to",
+      "pos": "phr.",
+      "zh": "追溯根源至",
+      "note": "115-E4 必備 #65（英文要會拼：trace）"
+    },
+    {
+      "word": "commitment to simple living",
+      "pos": "n.",
+      "zh": "致力於簡樸生活",
+      "note": "115-E4 必備 #66（英文要會拼：commitment）"
+    },
+    {
+      "word": "a strong sense of community",
+      "pos": "n.",
+      "zh": "強烈的社群意識",
+      "note": "115-E4 必備 #67（英文要會拼：sense）"
+    },
+    {
+      "word": "seek religious freedom",
+      "pos": "phr.",
+      "zh": "尋求宗教自由",
+      "note": "115-E4 必備 #68（英文要會拼：seek）"
+    },
+    {
+      "word": "be persecuted for their beliefs",
+      "pos": "phr.",
+      "zh": "因信仰遭受迫害",
+      "note": "115-E4 必備 #69（英文要會拼：persecuted）"
+    },
+    {
+      "word": "adhere strictly to",
+      "pos": "phr.",
+      "zh": "嚴格遵守",
+      "note": "115-E4 必備 #70（英文要會拼：adhere）"
+    },
+    {
+      "word": "be integral to",
+      "pos": "phr.",
+      "zh": "是…不可或缺的一部分",
+      "note": "115-E4 必備 #71（英文要會拼：integral）"
+    },
+    {
+      "word": "reject modern conveniences",
+      "pos": "phr.",
+      "zh": "拒絕現代便利設施",
+      "note": "115-E4 必備 #72（英文要會拼：reject）"
+    },
+    {
+      "word": "a deliberate choice",
+      "pos": "n.",
+      "zh": "刻意的選擇",
+      "note": "115-E4 必備 #73（英文要會拼：deliberate）"
+    },
+    {
+      "word": "mutual support",
+      "pos": "n.",
+      "zh": "互相扶持",
+      "note": "115-E4 必備 #74（英文要會拼：mutual）"
+    },
+    {
+      "word": "foster a sense of belonging",
+      "pos": "phr.",
+      "zh": "培養歸屬感",
+      "note": "115-E4 必備 #75（英文要會拼：foster）"
+    },
+    {
+      "word": "a self-sufficient lifestyle",
+      "pos": "n.",
+      "zh": "自給自足的生活方式",
+      "note": "115-E4 必備 #76（英文要會拼：self-sufficient）"
+    },
+    {
+      "word": "a testament to",
+      "pos": "n.",
+      "zh": "證明了…",
+      "note": "115-E4 必備 #77（英文要會拼：testament）"
+    },
+    {
+      "word": "uphold their traditions",
+      "pos": "phr.",
+      "zh": "維護傳統",
+      "note": "115-E4 必備 #78（英文要會拼：uphold）"
+    },
+    {
+      "word": "die or resign",
+      "pos": "phr.",
+      "zh": "去世或辭職",
+      "note": "115-E4 必備 #79（英文要會拼：resign）"
+    },
+    {
+      "word": "a period of mourning",
+      "pos": "n.",
+      "zh": "哀悼期",
+      "note": "115-E4 必備 #80（英文要會拼：mourning）"
+    },
+    {
+      "word": "be isolated",
+      "pos": "phr.",
+      "zh": "被隔離",
+      "note": "115-E4 必備 #81（英文要會拼：isolated）"
+    },
+    {
+      "word": "a two-thirds majority",
+      "pos": "n.",
+      "zh": "三分之二多數",
+      "note": "115-E4 必備 #82（英文要會拼：majority）"
+    },
+    {
+      "word": "be not obligated to",
+      "pos": "phr.",
+      "zh": "沒有義務做…",
+      "note": "115-E4 必備 #83（英文要會拼：obligated）"
+    },
+    {
+      "word": "free from external pressures",
+      "pos": "phr.",
+      "zh": "不受外界壓力",
+      "note": "115-E4 必備 #84（英文要會拼：external）"
+    },
+    {
+      "word": "a critical shortage of organs",
+      "pos": "n.",
+      "zh": "器官嚴重短缺",
+      "note": "115-E4 必備 #85（英文要會拼：shortage）"
+    },
+    {
+      "word": "alleviate the burden",
+      "pos": "phr.",
+      "zh": "減輕負擔",
+      "note": "115-E4 必備 #86（英文要會拼：alleviate）"
+    },
+    {
+      "word": "compatible with the human immune system",
+      "pos": "phr.",
+      "zh": "與人體免疫系統相容",
+      "note": "115-E4 必備 #87（英文要會拼：compatible）"
+    },
+    {
+      "word": "reduce the risk of rejection",
+      "pos": "phr.",
+      "zh": "降低排斥的風險",
+      "note": "115-E4 必備 #88（英文要會拼：rejection）"
+    },
+    {
+      "word": "rigorous screening",
+      "pos": "n.",
+      "zh": "嚴格的篩檢",
+      "note": "115-E4 必備 #89（英文要會拼：rigorous）"
+    },
+    {
+      "word": "minimize the risk of complications",
+      "pos": "phr.",
+      "zh": "降低併發症的風險",
+      "note": "115-E4 必備 #90（英文要會拼：complications）"
+    },
+    {
+      "word": "maintain mental well-being",
+      "pos": "phr.",
+      "zh": "維持心理健康",
+      "note": "115-E4 必備 #91（英文要會拼：well-being）"
+    },
+    {
+      "word": "be exposed to a steady stream of sounds",
+      "pos": "phr.",
+      "zh": "接觸到源源不絕的聲音",
+      "note": "115-E4 必備 #92（英文要會拼：exposed）"
+    },
+    {
+      "word": "drain the mental energy",
+      "pos": "phr.",
+      "zh": "耗盡心力",
+      "note": "115-E4 必備 #93（英文要會拼：drain）"
+    },
+    {
+      "word": "filter out competing signals",
+      "pos": "phr.",
+      "zh": "過濾掉干擾訊號",
+      "note": "115-E4 必備 #94（英文要會拼：filter）"
+    },
+    {
+      "word": "interfere with sustained attention",
+      "pos": "phr.",
+      "zh": "干擾持續的專注",
+      "note": "115-E4 必備 #95（英文要會拼：interfere）"
+    },
+    {
+      "word": "reflect on their experiences",
+      "pos": "phr.",
+      "zh": "反思經驗",
+      "note": "115-E4 必備 #96（英文要會拼：reflect）"
+    },
+    {
+      "word": "from different perspectives",
+      "pos": "phr.",
+      "zh": "從不同的角度",
+      "note": "115-E4 必備 #97（英文要會拼：perspectives）"
+    },
+    {
+      "word": "come into play",
+      "pos": "phr.",
+      "zh": "開始發揮作用",
+      "note": "115-E4 必備 #98（英文要會拼：play）"
+    },
+    {
+      "word": "Online scams often use fake websites, attractive advertisements, and urgent messages to trick people into revealing their personal information.",
+      "pos": "sent.",
+      "zh": "網路詐騙經常利用假網站、吸引人的廣告和緊急訊息，誘騙民眾洩露個人資料。",
+      "note": "115-E4 必備 #99 翻譯句（重點拼寫：scams, attractive, urgent, trick, revealing）"
+    },
+    {
+      "word": "Learning to verify information and pay attention to warning signs can greatly reduce the risk of falling victim to online scams.",
+      "pos": "sent.",
+      "zh": "學會查證資訊並注意警訊，可以大幅降低成為網路詐騙受害者的風險。",
+      "note": "115-E4 必備 #100 翻譯句（重點拼寫：verify, warning, victim）"
+    }
   ]
 }
