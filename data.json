@@ -3765,5 +3765,325 @@
       ],
       "summary": "良好的晨間習慣與時間規劃能讓忙碌的日常生活變得輕鬆順暢。"
     }
+  },
+  {
+    "day": 14,
+    "date": "2026/12/15",
+    "vocab": [
+      {
+        "word": "out of date",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[aʊt ʌv det]",
+        "zh": "過時的；補充：反義：up to date",
+        "example": "This dictionary is out of date; we need a new one.",
+        "exampleZh": "這本字典過時了；我們需要一本新的。",
+        "example2": "His clothes look a bit out of date.",
+        "example2Zh": "他的衣服看起來有點過時。"
+      },
+      {
+        "word": "national holiday",
+        "source": "L5",
+        "pos": "n. phr.",
+        "kk": "[ˋnæʃənəl ˋhɑləde]",
+        "zh": "國定假日",
+        "example": "Tomorrow is a national holiday, so we don't have to go to school.",
+        "exampleZh": "明天是國定假日，所以我們不用去學校。",
+        "example2": "People usually celebrate the national holiday with fireworks.",
+        "example2Zh": "人們通常用煙火來慶祝國定假日。"
+      },
+      {
+        "word": "Easter (Day / Sunday)",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋistɚ]",
+        "zh": "復活節；補充：節日",
+        "example": "Children love to paint colorful eggs at Easter.",
+        "exampleZh": "孩子們喜歡在復活節畫彩蛋。",
+        "example2": "Easter usually comes in spring.",
+        "example2Zh": "復活節通常在春天到來。"
+      },
+      {
+        "word": "a period of mourning",
+        "source": "E4_MUST",
+        "pos": "n. phr.",
+        "kk": "[ə ˋpɪrɪəd ʌv ˋmɔrnɪŋ]",
+        "zh": "哀悼期；補充：115-E4 必備 #80（英文要會拼：mourning）",
+        "example": "The country entered a period of mourning after the great leader died.",
+        "exampleZh": "偉大領導人逝世後，國家進入了哀悼期。",
+        "example2": "People wore black clothes during the period of mourning.",
+        "example2Zh": "人們在哀悼期間穿著黑色的衣服。"
+      },
+      {
+        "word": "moral judgment",
+        "source": "E4_MUST",
+        "pos": "n. phr.",
+        "kk": "[ˋmɔrəl ˋdʒʌdʒmənt]",
+        "zh": "道德判斷；補充：115-E4 必備 #15（英文要會拼：judgment）",
+        "example": "Adults need to help children develop good moral judgment.",
+        "exampleZh": "大人需要幫助孩子培養良好的道德判斷力。",
+        "example2": "Sometimes it is hard to make a clear moral judgment.",
+        "example2Zh": "有時候很難做出清晰的道德判斷。"
+      },
+      {
+        "word": "in disguise",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ɪn dɪsˋɡaɪz]",
+        "zh": "喬裝的；補充：115-E4 認得 #14",
+        "example": "The detective entered the building in disguise.",
+        "exampleZh": "偵探喬裝打扮進入了大樓。",
+        "example2": "He thought no one would recognize him in disguise.",
+        "example2Zh": "他以為他喬裝後沒有人會認出他。"
+      },
+      {
+        "word": "seem unlikely",
+        "source": "E4_RECOG",
+        "pos": "v. phr.",
+        "kk": "[sim ʌnˋlaɪkli]",
+        "zh": "似乎不太可能；補充：115-E4 認得 #57",
+        "example": "It may rain today, but it still seems unlikely.",
+        "exampleZh": "今天可能會下雨，但看起來似乎不太可能。",
+        "example2": "It would seem unlikely that he will change his mind.",
+        "example2Zh": "他似乎不太可能會改變主意。"
+      },
+      {
+        "word": "experiment",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ɪkˋspɛrəmənt]",
+        "zh": "實驗",
+        "example": "The science teacher did an interesting experiment in class.",
+        "exampleZh": "自然老師在課堂上做了個有趣的實驗。",
+        "example2": "We need more data to prove the experiment.",
+        "example2Zh": "我们需要更多数据来证明这项实验。"
+      },
+      {
+        "word": "invent",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[ɪnˋvɛnt]",
+        "zh": "發明",
+        "example": "Thomas Edison did not invent the light bulb by himself easily.",
+        "exampleZh": "湯瑪斯·愛迪生發明燈泡可不容易。",
+        "example2": "Who can invent a machine to do housework?",
+        "example2Zh": "誰能發明一台做家事的機器？"
+      },
+      {
+        "word": "theory",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋθɪərɪ]",
+        "zh": "學說、理論",
+        "example": "Einstein is famous for his theory of relativity.",
+        "exampleZh": "愛因斯坦以他的相對論聞名。",
+        "example2": "This scientific theory needs more tests.",
+        "example2Zh": "這個科學理論需要更多的測試。"
+      }
+    ],
+    "grammar": {
+      "title": "also 的位置與用法",
+      "explanation": "哈囉！今天我們要來學 also（也）的超重要位置！規則很簡單：\n1. 當作「也」時，放在 beV（am/is/are）後面、一般動詞前面、助動詞或情態動詞後面。\n2. 當作「此外、再者」時，通常放在句首，後面加逗號，用來補充說明另一個觀點。",
+      "examples": [
+        {
+          "en": "Tom is a doctor, and his wife is also a doctor.",
+          "zh": "湯姆是一位醫生，他的太太也是醫生。（放在 beV 後面）"
+        },
+        {
+          "en": "Mary likes reading books, and she also plays the piano.",
+          "zh": "瑪麗喜歡看書，她也會彈鋼琴。（放在一般動詞 plays 前面）"
+        },
+        {
+          "en": "Science is interesting. Also, it is very useful in daily life.",
+          "zh": "科學很有趣。此外，它在日常生活中非常有用。（放在句首表此外）"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "My brother likes science, and he ____ enjoys doing experiments.",
+          "options": [
+            "is also",
+            "also",
+            "does also",
+            "also is"
+          ],
+          "answer": 1,
+          "explain": "enjoys 是一般動詞，also 需放在一般動詞「前面」，故選 also (enjoys)。",
+          "similar": {
+            "q": "Tina plays the guitar, and she ____ sings very well.",
+            "options": [
+              "is also",
+              "also",
+              "does also",
+              "also sings"
+            ],
+            "answer": 1,
+            "explain": "sings 是一般動詞，also 要放在它前面。"
+          }
+        },
+        {
+          "q": "Miss Chen ____ a science teacher, and she loves experiments.",
+          "options": [
+            "also is",
+            "is also",
+            "does also",
+            "also"
+          ],
+          "answer": 1,
+          "explain": "句中有 beV (is)，also 需放在 beV 的「後面」，故選 is also。",
+          "similar": {
+            "q": "The science book ____ very thick, and it is useful.",
+            "options": [
+              "also is",
+              "is also",
+              "does also",
+              "also"
+            ],
+            "answer": 1,
+            "explain": "beV 動詞為 is，also 應置於其後。"
+          }
+        },
+        {
+          "q": "Science helps us understand the world. ____, it can change our future.",
+          "options": [
+            "Also",
+            "Is also",
+            "Be also",
+            "Also is"
+          ],
+          "answer": 0,
+          "explain": "當 also 用在句首表示「此外」時，後面直接加逗號，不需跟 beV 結合。",
+          "similar": {
+            "q": "Reading is good for your eyes. ____, it opens your mind.",
+            "options": [
+              "Also",
+              "Are also",
+              "Do also",
+              "Also are"
+            ],
+            "answer": 0,
+            "explain": "表「此外」放在句首時，直接用 Also 開頭即可。"
+          }
+        },
+        {
+          "q": "Jack can swim fast, and he ____ run very fast.",
+          "options": [
+            "also can",
+            "can also",
+            "is also can",
+            "also"
+          ],
+          "answer": 1,
+          "explain": "can 是助動詞/情態動詞，also 應放在助動詞或情態動詞「後面」，故選 can also。",
+          "similar": {
+            "q": "Helen can speak English, and she ____ write it well.",
+            "options": [
+              "also can",
+              "can also",
+              "does also can",
+              "also"
+            ],
+            "answer": 1,
+            "explain": "情態動詞 can 的後面要接 also。"
+          }
+        },
+        {
+          "q": "Which sentence is CORRECT?",
+          "options": [
+            "I am also like science.",
+            "They also are good students.",
+            "He is a student, and his brother is also.",
+            "We love sports, and we also watch games on TV."
+          ],
+          "answer": 3,
+          "explain": "A選項 like 是動詞不能配 am；B選項應為 are also；C選項 is 後面未補完；D選項 also 放在一般動詞 watch 前面，完全正確！",
+          "similar": {
+            "q": "Which sentence is CORRECT?",
+            "options": [
+              "She also is smart.",
+              "He studies hard, and he also passes the test.",
+              "We are like science, and also we study it.",
+              "They can also plays basketball."
+            ],
+            "answer": 1,
+            "explain": "A選項應為 is also；C選項語法錯誤；D選項 can 後面動詞應為原形 plays 錯。B選項 also 在一般動詞 passes 前，正確。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "科學",
+      "title": "The Magic of Science",
+      "content": "Science is all around us. It helps us understand how the world works. Through every experiment, scientists discover new things and invent useful machines. Some old ideas might look out of date today, but they lead to better theories. Science is not just about learning facts; it changes our future. Also, it teaches us how to make a moral judgment when new technology appears. Let's keep exploring and learning!",
+      "vocab": [
+        {
+          "word": "experiment",
+          "pos": "n.",
+          "kk": "[ɪkˋspɛrəmənt]",
+          "zh": "實驗"
+        },
+        {
+          "word": "discover",
+          "pos": "v.",
+          "kk": "[dɪsˋkʌvɚ]",
+          "zh": "發現"
+        },
+        {
+          "word": "invent",
+          "pos": "v.",
+          "kk": "[ɪnˋvɛnt]",
+          "zh": "發明"
+        },
+        {
+          "word": "theory",
+          "pos": "n.",
+          "kk": "[ˋθɪərɪ]",
+          "zh": "學說、理論"
+        },
+        {
+          "word": "technology",
+          "pos": "n.",
+          "kk": "[tɛkˋnɑlədʒɪ]",
+          "zh": "科技"
+        }
+      ],
+      "translation": "科學無處不在。它幫助我們了解世界是如何運作的。透過每一個實驗，科學家們發現新事物並發明有用的機器。一些舊的觀念在今天可能看起來過時了，但它們引導出更好的理論。科學不僅僅是學習事實；它改變了我們的未來。此外，當新科技出現時，它教導我們如何做出道德判斷。讓我們繼續探索和學習吧！",
+      "quiz": [
+        {
+          "q": "What does science help us do according to the article?",
+          "options": [
+            "Understand how the world works",
+            "Make old ideas stay forever",
+            "Stop doing experiments",
+            "Forget about the future"
+          ],
+          "answer": 0,
+          "explain": "文章第二句提到「It helps us understand how the world works.」，故選 A。"
+        },
+        {
+          "q": "Which of the following is true about science?",
+          "options": [
+            "It only cares about learning old facts.",
+            "It changes our future.",
+            "It never changes old theories.",
+            "It has nothing to do with moral judgment."
+          ],
+          "answer": 1,
+          "explain": "文章提到「Science is not just about learning facts; it changes our future.」，故選 B。"
+        },
+        {
+          "q": "What does the word 'Also' in the article introduce?",
+          "options": [
+            "A sad story",
+            "An old experiment",
+            "Another benefit/point about science",
+            "A wrong idea"
+          ],
+          "answer": 2,
+          "explain": "文中使用 Also 來補充說明科學的另一個重要功能（教導我們如何做出道德判斷），故選 C。"
+        }
+      ],
+      "summary": "科學不僅幫助我們理解世界、發明創新並改變未來，也引導我們在科技時代做出正確的道德判斷。"
+    }
   }
 ]

@@ -1060,25 +1060,45 @@
       "word": "a highly intricate procedure",
       "pos": "n.",
       "zh": "極為精密的手術",
-      "note": "115-E4 認得 #97"
+      "note": "115-E4 認得 #97",
+      "kk": "",
+      "example": "The doctor performed a highly intricate procedure to save the patient's life.",
+      "exampleZh": "醫生進行了一場極為精密的手術來拯救病人的性命。",
+      "example2": "This computer chip requires a highly intricate procedure during manufacturing.",
+      "example2Zh": "這枚電腦晶片在製造過程中需要極為精密的程序。"
     },
     {
       "word": "vascular connections",
       "pos": "n.",
       "zh": "血管的連接",
-      "note": "115-E4 認得 #98"
+      "note": "115-E4 認得 #98",
+      "kk": "[ˋvæskjʊlɚ kəˋnɛkʃənz]",
+      "example": "The surgeon carefully restored the vascular connections in the injured hand.",
+      "exampleZh": "外科醫生小心翼翼地修復了受傷手部的血管連接。",
+      "example2": "Plants use vascular connections to transport water and nutrients from roots to leaves.",
+      "example2Zh": "植物利用維管束連接將水分和養分從根部輸送到葉子。"
     },
     {
       "word": "pathogens",
       "pos": "n.",
       "zh": "病原體",
-      "note": "115-E4 認得 #99"
+      "note": "115-E4 認得 #99",
+      "kk": "[ˋpæθədʒənz]",
+      "example": "Washing your hands frequently can help remove harmful pathogens.",
+      "exampleZh": "經常洗手可以幫助清除有害的病原體。",
+      "example2": "Our immune system protects our body against various pathogens every day.",
+      "example2Zh": "我們的免疫系統每天都在保護我們的身體免受各種病原體的侵害。"
     },
     {
       "word": "external stimulation",
       "pos": "n.",
       "zh": "外在刺激",
-      "note": "115-E4 認得 #100"
+      "note": "115-E4 認得 #100",
+      "kk": "[ɪkˋstɝnəl ˌstɪmjəˋleʃən]",
+      "example": "Babies learn about the world through external stimulation like sights and sounds.",
+      "exampleZh": "",
+      "example2": "The plant's leaves close up quickly when they receive external stimulation.",
+      "example2Zh": "當植物受到外在刺激時，它的葉子會迅速閉合。"
     }
   ]
 }
