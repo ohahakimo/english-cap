@@ -27,29 +27,37 @@ const todayDate = new Intl.DateTimeFormat('zh-TW', {
   day: '2-digit'
 }).format(new Date());
 
-// 讀取專屬題庫（70% 自訂題庫 + 30% AI 會考單字）
-let pickedCustomVocab = [];
-let pickedCustomGrammar = null;
+// 讀取三大專屬題庫（L5、115-E4 必備、115-E4 認得）
+const usedSet = new Set(usedWords.map(w => w.toLowerCase()));
+const pickUnusedFromBank = (filePath, sourceTag, count) => {
+  if (!fs.existsSync(filePath)) return [];
+  const bank = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  const unused = (bank.vocab || []).filter(item => !usedSet.has(item.word.toLowerCase()));
+  return unused
+    .sort(() => Math.random() - 0.5)
+    .slice(0, count)
+    .map(item => ({ ...item, source: sourceTag }));
+};
 
+// 每日自動生成時，從各專屬題庫均勻抽取（共 7 題），其餘 3 題由 AI 從會考 2000 單字補充
+const pickedL5 = pickUnusedFromBank('./custom_bank.json', 'L5', 3);
+const pickedE4Must = pickUnusedFromBank('./e4_must_bank.json', 'E4_MUST', 2);
+const pickedE4Recog = pickUnusedFromBank('./e4_recog_bank.json', 'E4_RECOG', 2);
+const pickedAllCustom = [...pickedL5, ...pickedE4Must, ...pickedE4Recog];
+
+let pickedCustomGrammar = null;
 if (fs.existsSync('./custom_bank.json')) {
   const bank = JSON.parse(fs.readFileSync('./custom_bank.json', 'utf8'));
-  const usedSet = new Set(usedWords.map(w => w.toLowerCase()));
-
-  const unusedCustom = (bank.vocab || []).filter(item => !usedSet.has(item.word.toLowerCase()));
-  pickedCustomVocab = unusedCustom
-    .sort(() => Math.random() - 0.5)
-    .slice(0, 7);
-
   if (bank.grammar && bank.grammar.length > 0 && Math.random() < 0.7) {
     pickedCustomGrammar = bank.grammar[Math.floor(Math.random() * bank.grammar.length)];
   }
 }
 
-const customVocabText = pickedCustomVocab.length > 0
-  ? pickedCustomVocab.map(v => `${v.word}（中文：${v.zh}${v.note ? '；補充：' + v.note : ''}）`).join('、')
+const customVocabText = pickedAllCustom.length > 0
+  ? pickedAllCustom.map(v => `[來源:${v.source}] ${v.word}（中文：${v.zh}${v.note ? '；補充：' + v.note : ''}）`).join('、')
   : '無';
 
-const aiVocabCount = 10 - pickedCustomVocab.length;
+const aiVocabCount = 10 - pickedAllCustom.length;
 
 const grammarInstruction = pickedCustomGrammar
   ? `2. 文法 (grammar)：請務必針對指定文法「${pickedCustomGrammar.title}（規則重點：${pickedCustomGrammar.rule}）」進行教學，用簡單中文講解，附 3 個例句與翻譯，再出 5 題選擇題（每題 4 選項、正確答案索引 0-3、中文解析，以及 1 題用來給答錯學生練習的類似題）。`
@@ -62,10 +70,11 @@ const prompt = `
 
 規則：
 1. 單字 (vocab)：總共輸出 10 個單字/片語，包含以下兩部分：
-   - 【指定必考 ${pickedCustomVocab.length} 題】：請務必完整收錄這 ${pickedCustomVocab.length} 個指定單字/片語，並為每個補上正確詞性、KK 音標、中文意思（保留補充註記）以及 2 個國中程度雙例句與翻譯：${customVocabText}。
-   - 【AI 補充 ${aiVocabCount} 題】：另外自行挑選 ${aiVocabCount} 個台灣國中會考 2000 單字，絕對不能與上述指定單字及以下已教過的單字重複：${usedWords.slice(-150).join(', ') || '無'}。
+   - 【指定必考 ${pickedAllCustom.length} 題】：請務必完整收錄這 ${pickedAllCustom.length} 個指定單字/片語，保留其對應的 source 標籤（L5、E4_MUST 或 E4_RECOG），並為每個補上正確詞性、KK 音標、中文意思（保留補充註記）以及 2 個國中程度雙例句與翻譯：${customVocabText}。
+   - 【AI 補充 ${aiVocabCount} 題】：另外自行挑選 ${aiVocabCount} 個台灣國中會考 2000 單字，將其 source 標籤設為 "2000"，絕對不能與上述指定單字及以下已教過的單字重複：${usedWords.slice(-150).join(', ') || '無'}。
 ${grammarInstruction}
 3. 閱讀 (reading)：一篇約 120 字的國中程度英文短文，今日指定主題為「${todayTopic}」（請盡量自然融入今日單字），附 5 個生字、全文中文翻譯、3 題閱讀理解選擇題，以及一句話中文重點總結。
+
 請嚴格遵守以下 JSON 結構：
 {
   "day": ${nextDay},
@@ -73,6 +82,7 @@ ${grammarInstruction}
   "vocab": [
     {
       "word": "achieve",
+      "source": "2000",
       "pos": "v.",
       "kk": "[əˋtʃiv]",
       "zh": "達成、實現",
