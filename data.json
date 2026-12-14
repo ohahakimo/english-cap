@@ -1217,5 +1217,325 @@
       ],
       "summary": "中秋節是台灣重要的文化傳統，透過聚會與美食拉近家人與人之間的距離。"
     }
+  },
+  {
+    "day": 5,
+    "date": "2026/12/14",
+    "vocab": [
+      {
+        "word": "Valentine's Day",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋvæləntɑɪnz de]",
+        "zh": "情人節（補充：節日）",
+        "example": "He bought a bunch of roses for his girlfriend on Valentine's Day.",
+        "exampleZh": "他在情人節買了一束玫瑰花送給女朋友。",
+        "example2": "Many couples go out for a romantic dinner on Valentine's Day.",
+        "example2Zh": "許多情侶在情人節外出吃浪漫晚餐。"
+      },
+      {
+        "word": "Independence Day",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ʹɪndɪˋpɛndəns de]",
+        "zh": "獨立紀念日（補充：節日）",
+        "example": "People in the US watch fireworks on Independence Day.",
+        "exampleZh": "美國人在獨立紀念日觀看煙火。",
+        "example2": "Independence Day is celebrated with great joy every July.",
+        "example2Zh": "每年七月獨立紀念日都以無比的喜悅來慶祝。"
+      },
+      {
+        "word": "walking around",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[ˋwɔkɪŋ əˋraʊnd]",
+        "zh": "四處走走",
+        "example": "I like walking around the park after dinner.",
+        "exampleZh": "我喜歡晚飯後在公園裡四處走走。",
+        "example2": "They spent the afternoon walking around the old town.",
+        "example2Zh": "他們花了一下午的時間在老城區四處走走。"
+      },
+      {
+        "word": "remain unmatched",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[rɪˋmen ʌnˋmætʃt]",
+        "zh": "依然無可匹敵（補充：115-E4 必備 #19（英文要會拼：unmatched））",
+        "example": "Her talent in science remains unmatched in our school.",
+        "exampleZh": "她在科學方面的才華在我們學校依然無可匹敵。",
+        "example2": "The team's speed on the field remains unmatched.",
+        "example2Zh": "這支球隊在場上的速度依然無可匹敵。"
+      },
+      {
+        "word": "lead to job cuts",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[lid tu dʒɑb kʌts]",
+        "zh": "導致裁員（補充：115-E4 必備 #24（英文要會拼：cuts））",
+        "example": "The bad economy may lead to job cuts this year.",
+        "example2": "The company's new policy could lead to job cuts.",
+        "exampleZh": "公司的新政策可能會導致裁員。",
+        "example2Zh": "不景氣的經濟今年可能會導致裁員。"
+      },
+      {
+        "word": "xenotransplantation",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ˋzino͵trænsplænˋteʃən]",
+        "zh": "異種器官移植（補充：115-E4 認得 #93）",
+        "example": "Xenotransplantation is a developing field in modern medical science.",
+        "exampleZh": "異種器官移植是現代醫學中一個發展中的領域。",
+        "example2": "Scientists are still studying the safety of xenotransplantation.",
+        "example2Zh": "科學家們仍在研究異種器官移植的安全性。"
+      },
+      {
+        "word": "intensify the conflict",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ɪnˋtɛnsəˌfaɪ ðə ˋkɑnflɪkt]",
+        "zh": "使衝突加劇（補充：115-E4 認得 #40）",
+        "example": "Do not say anything that might intensify the conflict.",
+        "exampleZh": "不要說任何可能會使衝突加劇的話。",
+        "example2": "Their argument only served to intensify the conflict.",
+        "example2Zh": "他們的爭論只會使衝突加劇。"
+      },
+      {
+        "word": "protect",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[prəˋtɛkt]",
+        "zh": "保護",
+        "example": "We should wear sunglasses to protect our eyes from the sun.",
+        "exampleZh": "我們應該戴太陽眼鏡來保護眼睛免受陽光傷害。",
+        "example2": "Parents always try to protect their children from danger.",
+        "example2Zh": "父母總是試著保護孩子免受危險。"
+      },
+      {
+        "word": "natural",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋnætʃərəl]",
+        "zh": "自然的、天然的",
+        "example": "Honey is a natural sweet food.",
+        "exampleZh": "蜂蜜是一種天然的甜食。",
+        "example2": "It is natural to feel nervous before a big test.",
+        "example2Zh": "在大考前感到緊張是很自然的。"
+      },
+      {
+        "word": "spirit",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋspɪrɪt]",
+        "zh": "精神、心靈",
+        "example": "Team spirit is important when playing basketball.",
+        "exampleZh": "打籃球時，團隊精神是很重要的。",
+        "example2": "The dancers showed great energy and team spirit.",
+        "example2Zh": "舞者們展現了極大的活力與團隊精神。"
+      }
+    ],
+    "grammar": {
+      "title": "before 的詞性與句型",
+      "explanation": "各位同學好！今天我們要學很有用的「before」。它有兩種常見用法喔：\n1. 當「介系詞 (prep.)」用時：後面直接接動詞的 V-ing 形式（表示「在……之前做某事」），例如：before going to bed（在上床睡覺前）。\n2. 當「連接詞 (conj.)」用時：後面要接一個完整的句子（包含主詞和動詞），例如：before I go to bed（在我去睡覺之前）。只要看它後面接的是 V-ing 還是完整句，就能輕鬆判斷囉！",
+      "examples": [
+        {
+          "en": "Wash your hands before eating dinner.",
+          "zh": "吃晚餐前先洗手。（before 當介系詞，後接 V-ing）"
+        },
+        {
+          "en": "Please turn off the lights before you leave the room.",
+          "zh": "離開房間前請把燈關掉。（before 當連接詞，後接完整句子）"
+        },
+        {
+          "en": "He finished his homework before playing video games.",
+          "zh": "他在打電動前寫完了功課。（before 當介系詞，後接 V-ing）"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "You should check the weather forecast ____ you plan a trip.",
+          "options": [
+            "before",
+            "during",
+            "after",
+            "until"
+          ],
+          "answer": 0,
+          "explain": "空格後面接的是完整句子「you plan a trip（你計畫旅行）」，因此需要用連接詞 before 來連接「在……之前」的概念。",
+          "similar": {
+            "q": "Remember to lock the door ____ you go out.",
+            "options": [
+              "before",
+              "during",
+              "after",
+              "for"
+            ],
+            "answer": 0,
+            "explain": "空格後接完整的子句「you go out」，所以要選擇連接詞 before。"
+          }
+        },
+        {
+          "q": "Helen drinks a glass of warm milk ____ going to sleep.",
+          "options": [
+            "before",
+            "because",
+            "although",
+            "if"
+          ],
+          "answer": 0,
+          "explain": "空格後方是動名詞片語「going to sleep」，前面需要接介系詞，故選 before（在……之前）。",
+          "similar": {
+            "q": "Make a shopping list ____ going to the supermarket.",
+            "options": [
+              "before",
+              "until",
+              "when",
+              "because"
+            ],
+            "answer": 0,
+            "explain": "「going to the supermarket」是 V-ing 片語，前面要用介系詞 before。"
+          }
+        },
+        {
+          "q": "Tom always washes his face ____ he brushes his teeth in the morning.",
+          "options": [
+            "before",
+            "to",
+            "for",
+            "with"
+          ],
+          "answer": 0,
+          "explain": "「he brushes his teeth」是一個完整的句子，前面需用連接詞 before 來引導時間副詞子句。",
+          "similar": {
+            "q": "Dad reads the newspaper ____ he drinks his morning coffee.",
+            "options": [
+              "before",
+              "of",
+              "about",
+              "in"
+            ],
+            "answer": 0,
+            "explain": "後面接的是完整句子「he drinks his morning coffee」，所以要選連接詞 before。"
+          }
+        },
+        {
+          "q": "Linda finished her report ____ leaving the office yesterday.",
+          "options": [
+            "before",
+            "if",
+            "so",
+            "though"
+          ],
+          "answer": 0,
+          "explain": "「leaving the office」是 V-ing 開頭的動名詞片語，前面搭配介系詞 before 最恰當。",
+          "similar": {
+            "q": "Please wash the vegetables ____ cooking them.",
+            "options": [
+              "before",
+              "because",
+              "although",
+              "until"
+            ],
+            "answer": 0,
+            "explain": "「cooking them」是 V-ing 片語，前面應使用介系詞 before。"
+          }
+        },
+        {
+          "q": "____ you start the exam, please write your name on the paper.",
+          "options": [
+            "Before",
+            "After",
+            "Because",
+            "Although"
+          ],
+          "answer": 0,
+          "explain": "句意邏輯是在考試開始「之前」寫上名字，且後方「you start the exam」是完整句，故選 Before。",
+          "similar": {
+            "q": "____ you cross the street, you should look both ways.",
+            "options": [
+              "Before",
+              "After",
+              "Because",
+              "Since"
+            ],
+            "answer": 0,
+            "explain": "過馬路「之前」要左右看，且後方為完整句子，故選 Before。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "運動",
+      "title": "A Healthy Habit: Sports",
+      "content": "Doing sports is a great way to stay healthy and protect our bodies. Many students enjoy walking around the park or playing basketball with friends after school. It helps them build team spirit and relax their minds. Before you start any hard exercise, remember to warm up well. Some people love playing on Valentine's Day or Independence Day with special sports events. No matter what you choose, regular exercise keeps you full of energy.",
+      "vocab": [
+        {
+          "word": "habit",
+          "pos": "n.",
+          "kk": "[ˋhæbɪt]",
+          "zh": "習慣"
+        },
+        {
+          "word": "body",
+          "pos": "n.",
+          "kk": "[ˋbɑdɪ]",
+          "zh": "身體"
+        },
+        {
+          "word": "relax",
+          "pos": "v.",
+          "kk": "[rɪˋlæks]",
+          "zh": "放鬆"
+        },
+        {
+          "word": "exercise",
+          "pos": "n./v.",
+          "kk": "[ˋɛksɚ͵saɪz]",
+          "zh": "運動"
+        },
+        {
+          "word": "energy",
+          "pos": "n.",
+          "kk": "[ˋɛnɚdʒɪ]",
+          "zh": "活力、精力"
+        }
+      ],
+      "translation": "從事運動是保持健康和保護身體的好方法。許多學生喜歡放學後在公園裡四處走走或和朋友打籃球。這有助於他們建立團隊精神並放鬆心情。在你開始任何激烈的運動之前，記得要充分熱身。有些人喜歡在情人節或獨立紀念日舉辦特別的體育活動。無論你選擇什麼，規律的運動能讓你充滿活力。",
+      "quiz": [
+        {
+          "q": "According to the reading, what is a good way to stay healthy?",
+          "options": [
+            "Doing sports",
+            "Watching TV all day",
+            "Sleeping after lunch",
+            "Eating junk food"
+          ],
+          "answer": 0,
+          "explain": "文章第一句提到「Doing sports is a great way to stay healthy and protect our bodies.」，因此選 Doing sports。"
+        },
+        {
+          "q": "What should you do before starting hard exercise?",
+          "options": [
+            "Warm up well",
+            "Eat a big meal",
+            "Go to sleep",
+            "Run a marathon"
+          ],
+          "answer": 0,
+          "explain": "文章中提到「Before you start any hard exercise, remember to warm up well.」，所以要好好熱身。"
+        },
+        {
+          "q": "Why do students enjoy playing basketball or walking around after school?",
+          "options": [
+            "To build team spirit and relax",
+            "To finish their homework",
+            "To buy festival gifts",
+            "To study science"
+          ],
+          "answer": 0,
+          "explain": "文章指出「It helps them build team spirit and relax their minds.」，所以是為了建立團隊精神與放鬆。"
+        }
+      ],
+      "summary": "規律運動能幫助我們保持身體健康、放鬆心情並充滿活力。"
+    }
   }
 ]

@@ -1,60 +1,510 @@
 {
   "vocab": [
-    { "word": "date", "pos": "n./v.", "zh": "1. 日期 2. 約會 3. 約會對象", "note": "一詞多義" },
-    { "word": "fix a date for...", "pos": "phr.", "zh": "替……確定日期", "note": "可用 fix 或 set，搭配介系詞 for" },
-    { "word": "blind date", "pos": "n.", "zh": "相親", "note": "" },
-    { "word": "up to date", "pos": "phr.", "zh": "最新的", "note": "反義：out of date" },
-    { "word": "out of date", "pos": "phr.", "zh": "過時的", "note": "反義：up to date" },
-    { "word": "date of birth", "pos": "n.", "zh": "出生日期", "note": "" },
-    { "word": "dating / seeing", "pos": "v.", "zh": "和……談戀愛", "note": "" },
-    { "word": "May God bless you.", "pos": "sent.", "zh": "神祝福你", "note": "常用祝福語" },
-    { "word": "get along", "pos": "phr.", "zh": "友好相處", "note": "" },
-    { "word": "sense of belonging", "pos": "n.", "zh": "歸屬感", "note": "" },
-    { "word": "of great importance", "pos": "phr.", "zh": "至關重要（= very important）", "note": "" },
-    { "word": "foreign language", "pos": "n.", "zh": "外語", "note": "" },
-    { "word": "of great help", "pos": "phr.", "zh": "很有幫助（= helpful）", "note": "" },
-    { "word": "national holiday", "pos": "n.", "zh": "國定假日", "note": "" },
-    { "word": "throw a birthday party", "pos": "phr.", "zh": "舉辦生日派對", "note": "throw / have / hold 皆可" },
-    { "word": "birthday boy/girl", "pos": "n.", "zh": "壽星", "note": "" },
-    { "word": "blow out", "pos": "phr.", "zh": "吹熄", "note": "如吹熄蠟燭" },
-    { "word": "take a lot of pictures", "pos": "phr.", "zh": "拍很多照片", "note": "many / a lot of 皆可；pictures / photos 皆可" },
-    { "word": "photographer", "pos": "n.", "zh": "攝影師", "note": "" },
-    { "word": "go camping", "pos": "phr.", "zh": "露營", "note": "" },
-    { "word": "walking around", "pos": "phr.", "zh": "四處走走", "note": "" },
-    { "word": "looking around", "pos": "phr.", "zh": "到處看看", "note": "" },
-    { "word": "leave for", "pos": "phr.", "zh": "出發前往", "note": "後接目的地" },
-    { "word": "around-the-clock", "pos": "adj./adv.", "zh": "不分晝夜、24小時全天候", "note": "" },
-    { "word": "wild animal", "pos": "n.", "zh": "野生動物", "note": "反義：domestic animal" },
-    { "word": "domestic animal", "pos": "n.", "zh": "家養動物", "note": "反義：wild animal" },
-    { "word": "be home to...", "pos": "phr.", "zh": "……的故鄉（棲息地、發源地）", "note": "" },
-    { "word": "think of", "pos": "phr.", "zh": "想到；腦袋浮現；想出點子", "note": "區別：think about（仔細考慮）" },
-    { "word": "think about", "pos": "phr.", "zh": "仔細考慮；深入思考", "note": "後接 V-ing / 名詞" },
-    { "word": "excuse for...", "pos": "phr.", "zh": "……的藉口", "note": "如 excuse for being late（遲到的藉口）" },
-    { "word": "unlucky", "pos": "adj.", "zh": "不幸運", "note": "" },
-    { "word": "misfortune", "pos": "n.", "zh": "運氣；成功（筆記註記）／一般字義：不幸、厄運", "note": "" },
-    { "word": "be in luck / lucky", "pos": "phr.", "zh": "運氣好", "note": "反義：out of luck" },
-    { "word": "out of luck", "pos": "phr.", "zh": "運氣差", "note": "反義：in luck / lucky" },
-    { "word": "romantic", "pos": "adj.", "zh": "浪漫", "note": "" },
-    { "word": "hundred / thousand", "pos": "n.", "zh": "百 / 千", "note": "數字單位" },
-    { "word": "million / billion / trillion", "pos": "n.", "zh": "百萬 / 十億 / 兆", "note": "數字單位" },
-    { "word": "Chinese New Year", "pos": "n.", "zh": "春節", "note": "節日" },
-    { "word": "New Year's Eve", "pos": "n.", "zh": "跨年夜", "note": "節日" },
-    { "word": "Lantern Festival", "pos": "n.", "zh": "元宵節", "note": "節日" },
-    { "word": "Ghost Festival", "pos": "n.", "zh": "中元節", "note": "節日" },
-    { "word": "Valentine's Day", "pos": "n.", "zh": "情人節", "note": "節日" },
-    { "word": "Easter (Day / Sunday)", "pos": "n.", "zh": "復活節", "note": "節日" },
-    { "word": "April Fool's Day", "pos": "n.", "zh": "愚人節", "note": "節日" },
-    { "word": "Moon Festival", "pos": "n.", "zh": "中秋節", "note": "節日" },
-    { "word": "Independence Day", "pos": "n.", "zh": "獨立紀念日", "note": "節日" },
-    { "word": "Teachers' Day", "pos": "n.", "zh": "教師節", "note": "節日" },
-    { "word": "Dragon Boat Festival", "pos": "n.", "zh": "端午節", "note": "節日" },
-    { "word": "Thanksgiving", "pos": "n.", "zh": "感恩節", "note": "節日" },
-    { "word": "Christmas Eve", "pos": "n.", "zh": "聖誕夜", "note": "節日" },
-    { "word": "Christmas", "pos": "n.", "zh": "聖誕節", "note": "節日" },
-    { "word": "Labor Day", "pos": "n.", "zh": "勞工節", "note": "節日" },
-    { "word": "Tomb Sweeping Day", "pos": "n.", "zh": "清明節", "note": "節日" },
-    { "word": "Father's Day", "pos": "n.", "zh": "父親節", "note": "節日" },
-    { "word": "Mother's Day", "pos": "n.", "zh": "母親節", "note": "節日" }
+    {
+      "word": "date",
+      "pos": "n./v.",
+      "zh": "1. 日期 2. 約會 3. 約會對象",
+      "note": "一詞多義",
+      "kk": "[det]",
+      "example": "What is the date today?",
+      "exampleZh": "今天是幾月幾日？",
+      "example2": "He asked her out on a date.",
+      "example2Zh": "他約她出去約會。"
+    },
+    {
+      "word": "fix a date for...",
+      "pos": "phr.",
+      "zh": "替……確定日期",
+      "note": "可用 fix 或 set，搭配介系詞 for",
+      "kk": "[fɪks e det fɔr]",
+      "example": "We need to fix a date for the school trip.",
+      "exampleZh": "我們需要為校外教學確定一個日期。",
+      "example2": "Have you fixed a date for your wedding?",
+      "example2Zh": "你們訂好結婚日期了嗎？"
+    },
+    {
+      "word": "blind date",
+      "pos": "n.",
+      "zh": "相親",
+      "note": "",
+      "kk": "[blaɪnd det]",
+      "example": "My aunt wants to set me up on a blind date.",
+      "exampleZh": "我阿姨想安排我去相親。",
+      "example2": "She was nervous before going on her first blind date.",
+      "example2Zh": "她去參加第一次相親前感到很緊張。"
+    },
+    {
+      "word": "up to date",
+      "pos": "phr.",
+      "zh": "最新的",
+      "note": "反義：out of date",
+      "kk": "[ʌp tu det]",
+      "example": "This smartphone has the most up-to-date software.",
+      "exampleZh": "這支智慧型手機有最新的軟體。",
+      "example2": "Please keep your contact information up to date.",
+      "example2Zh": "請隨時更新你的聯絡資訊。"
+    },
+    {
+      "word": "out of date",
+      "pos": "phr.",
+      "zh": "過時的",
+      "note": "反義：up to date",
+      "kk": "[aʊt ʌv det]",
+      "example": "This map is out of date; we need a new one.",
+      "exampleZh": "這張地圖過時了，我們需要一張新的。",
+      "example2": "His clothes look a bit out of date.",
+      "example2Zh": "他的衣服看起來有點過時。"
+    },
+    {
+      "word": "date of birth",
+      "pos": "n.",
+      "zh": "出生日期",
+      "note": "",
+      "kk": "[det ʌv bɝθ]",
+      "example": "Please write down your name and date of birth.",
+      "exampleZh": "請寫下您的姓名與出生日期。",
+      "example2": "I need to check your date of birth for the ticket.",
+      "example2Zh": "我需要核對你買票的出生日期。"
+    },
+    {
+      "word": "dating / seeing",
+      "pos": "v.",
+      "zh": "和……談戀愛",
+      "note": "",
+      "kk": "[ˋdetɪŋ / ˋsiɪŋ]",
+      "example": "John has been dating Mary for two months.",
+      "exampleZh": "約翰和瑪麗已經交往兩個月了。",
+      "example2": "Are they seeing each other now?",
+      "example2Zh": "他們現在在談戀愛嗎？"
+    },
+    {
+      "word": "May God bless you.",
+      "pos": "sent.",
+      "zh": "神祝福你",
+      "note": "常用祝福語",
+      "kk": "",
+      "example": "May God bless you and your family.",
+      "exampleZh": "願上帝降福於你和你的家人。",
+      "example2": "Thank you for your help, and may God bless you.",
+      "example2Zh": "謝謝你的幫忙，願上帝保佑你。"
+    },
+    {
+      "word": "get along",
+      "pos": "phr.",
+      "zh": "友好相處",
+      "note": "",
+      "kk": "[ɡɛt əˋlɔŋ]",
+      "example": "Do you get along with your classmates?",
+      "exampleZh": "你跟同學相處得融洽嗎？",
+      "example2": "My dog and cat get along very well.",
+      "example2Zh": "我的狗跟貓相處得非常好。"
+    },
+    {
+      "word": "sense of belonging",
+      "pos": "n.",
+      "zh": "歸屬感",
+      "note": "",
+      "kk": "[sɛns ʌv bəˋlɔŋɪŋ]",
+      "example": "Joining the club gave her a strong sense of belonging.",
+      "exampleZh": "加入這個社團給了她強烈的歸屬感。",
+      "example2": "Students need a sense of belonging in the classroom.",
+      "example2Zh": "學生在教室裡需要有歸屬感。"
+    },
+    {
+      "word": "of great importance",
+      "pos": "phr.",
+      "zh": "至關重要（= very important）",
+      "note": "",
+      "kk": "[ʌv ɡret ɪmˋpɔrtəns]",
+      "example": "Learning English is of great importance.",
+      "exampleZh": "學習英語至關重要。",
+      "example2": "This meeting is of great importance to our company.",
+      "example2Zh": "這次會議對我們公司至關重要。"
+    },
+    {
+      "word": "foreign language",
+      "pos": "n.",
+      "zh": "外語",
+      "note": "",
+      "kk": "[ˋfɔrɪn ˋlæŋɡwɪdʒ]",
+      "example": "Learning a foreign language takes time and effort.",
+      "exampleZh": "學習外語需要時間和努力。",
+      "example2": "What foreign languages can you speak?",
+      "example2Zh": "你會說哪些外國語言？"
+    },
+    {
+      "word": "of great help",
+      "pos": "phr.",
+      "zh": "很有幫助（= helpful）",
+      "note": "",
+      "kk": "[ʌv ɡret hɛlp]",
+      "example": "Your advice was of great help to me.",
+      "exampleZh": "你的建議對我很有幫助。",
+      "example2": "This dictionary is of great help when reading English books.",
+      "example2Zh": "這本字典在閱讀英文書時很有幫助。"
+    },
+    {
+      "word": "national holiday",
+      "pos": "n.",
+      "zh": "國定假日",
+      "note": "",
+      "kk": "[ˋnæʃənəl ˋhɑləde]",
+      "example": "Tomorrow is a national holiday, so we don't have to go to school.",
+      "exampleZh": "明天是國定假日，所以我們不用去學校。",
+      "example2": "How do people celebrate this national holiday?",
+      "example2Zh": "人們如何慶祝這個國定假日？"
+    },
+    {
+      "word": "throw a birthday party",
+      "pos": "phr.",
+      "zh": "舉辦生日派對",
+      "note": "throw / have / hold 皆可",
+      "kk": "[θro e ˋbɝθde ˋpɑrti]",
+      "example": "We are going to throw a birthday party for Tom.",
+      "exampleZh": "我們打算為湯姆舉辦一場生日派對。",
+      "example2": "She wants to throw a big birthday party this weekend.",
+      "example2Zh": "她這週末想要舉辦盛大的生日派對。"
+    },
+    {
+      "word": "birthday boy/girl",
+      "pos": "n.",
+      "zh": "壽星",
+      "note": "",
+      "kk": "[ˋbɝθde bɔɪ/ɡɝl]",
+      "example": "Let's sing a song for the birthday boy!",
+      "exampleZh": "我們一起為壽星唱首歌吧！",
+      "example2": "Where is the birthday girl? Everyone is waiting for her.",
+      "example2Zh": "壽星在哪裡？大家都在等她呢。"
+    },
+    {
+      "word": "blow out",
+      "pos": "phr.",
+      "zh": "吹熄",
+      "note": "如吹熄蠟燭",
+      "kk": "[blo aʊt]",
+      "example": "Make a wish and blow out the candles.",
+      "exampleZh": "許個願然後把蠟燭吹熄。",
+      "example2": "The little boy blew out all the candles in one breath.",
+      "example2Zh": "小男孩一口氣把所有蠟燭都吹熄了。"
+    },
+    {
+      "word": "take a lot of pictures",
+      "pos": "phr.",
+      "zh": "拍很多照片",
+      "note": "many / a lot of 皆可；pictures / photos 皆可",
+      "kk": "[tek e lɑt ʌv ˋpɪktʃɚz]",
+      "example": "We went to the beach and took a lot of pictures.",
+      "exampleZh": "我們去了海邊，拍了很多照片。",
+      "example2": "Don't forget to take a lot of pictures on the trip.",
+      "example2Zh": "旅行時別忘了拍很多照片。"
+    },
+    {
+      "word": "photographer",
+      "pos": "n.",
+      "zh": "攝影師",
+      "note": "",
+      "kk": "[fəˋtɑɡrəfɚ]",
+      "example": "The photographer told us to smile.",
+      "exampleZh": "攝影師叫我們笑一個。",
+      "example2": "She works as a professional wedding photographer.",
+      "example2Zh": "她是一名職業婚禮攝影師。"
+    },
+    {
+      "word": "go camping",
+      "pos": "phr.",
+      "zh": "露營",
+      "note": "",
+      "kk": "[ɡo ˋkæmpɪŋ]",
+      "example": "My family likes to go camping in the mountains.",
+      "exampleZh": "我們家喜歡去山上露營。",
+      "example2": "Are you going camping this weekend?",
+      "example2Zh": "你們這週末要去露營嗎？"
+    },
+    {
+      "word": "walking around",
+      "pos": "phr.",
+      "zh": "四處走走",
+      "note": "",
+      "kk": "[ˋwɔkɪŋ əˋraʊnd]",
+      "example": "I saw him walking around the park.",
+      "exampleZh": "我看到他在公園四處走走。",
+      "example2": "Let's stop walking around and take a rest.",
+      "example2Zh": "我們別四處走走了，休息一下吧。"
+    },
+    {
+      "word": "looking around",
+      "pos": "phr.",
+      "zh": "到處看看",
+      "note": "",
+      "kk": "[ˋlʊkɪŋ əˋraʊnd]",
+      "example": "She spent the afternoon looking around the night market.",
+      "exampleZh": "她花了一個下午在夜市到處看看。",
+      "example2": "Can I help you, or are you just looking around?",
+      "example2Zh": "需要我幫忙嗎，還是你只是隨便看看？"
+    },
+    {
+      "word": "leave for",
+      "pos": "phr.",
+      "zh": "出發前往",
+      "note": "後接目的地",
+      "kk": "[liv fɔr]",
+      "example": "We will leave for Japan next Monday.",
+      "exampleZh": "我們下週一要出發前往日本。",
+      "example2": "He packed his bags and left for the airport.",
+      "example2Zh": "他打包好行李，出發前往機場。"
+    },
+    {
+      "word": "around-the-clock",
+      "pos": "adj./adv.",
+      "zh": "不分晝夜、24小時全天候",
+      "note": "",
+      "kk": "[əˋraʊnd ðə ˋklɑk]",
+      "example": "Convenience stores in Taiwan are open around the clock.",
+      "exampleZh": "台灣的便利商店是24小時全天候營業的。",
+      "example2": "The nurses worked around-the-clock to save the patients.",
+      "example2Zh": "護理師們日夜不休地工作以拯救病患。"
+    },
+    {
+      "word": "wild animal",
+      "pos": "n.",
+      "zh": "野生動物",
+      "note": "反義：domestic animal",
+      "kk": "[waɪld ˋænəməl]",
+      "example": "We should not feed wild animals in the park.",
+      "exampleZh": "我們不應該在公園餵食野生動物。",
+      "example2": "Lions and tigers are wild animals.",
+      "example2Zh": "獅子和老虎是野生動物。"
+    },
+    {
+      "word": "domestic animal",
+      "pos": "n.",
+      "zh": "家養動物",
+      "note": "反義：wild animal",
+      "kk": "[dəˋmɛstɪk ˋænəməl]",
+      "example": "Dogs and cats are common domestic animals.",
+      "exampleZh": "狗和貓是常見的家養動物。",
+      "example2": "Cows and sheep are domestic animals kept on farms.",
+      "example2Zh": "牛和羊是養在農場裡的家養動物。"
+    },
+    {
+      "word": "be home to...",
+      "pos": "phr.",
+      "zh": "……的故鄉（棲息地、發源地）",
+      "note": "",
+      "kk": "[bi hom tu]",
+      "example": "Australia is home to many unique animals like kangaroos.",
+      "exampleZh": "澳洲是許多獨特動物（如袋鼠）的故鄉。",
+      "example2": "This deep forest is home to lots of birds.",
+      "example2Zh": "這座茂密的森林是許多鳥類的棲息地。"
+    },
+    {
+      "word": "think of",
+      "pos": "phr.",
+      "zh": "想到；腦袋浮現；想出點子",
+      "note": "區別：think about（仔細考慮）",
+      "kk": "[θɪŋk ʌv]",
+      "example": "Can you think of a better way to solve this problem?",
+      "exampleZh": "你想得到更好的方法來解決這個問題嗎？",
+      "example2": "When I hear that song, I think of my childhood.",
+      "example2Zh": "當我聽到那首歌時，我會想到我的童年。"
+    },
+    {
+      "word": "think about",
+      "pos": "phr.",
+      "zh": "仔細考慮；深入思考",
+      "note": "後接 V-ing / 名詞",
+      "kk": "[θɪŋk əˋbaʊt]",
+      "example": "Please think about my offer before you decide.",
+      "exampleZh": "在你做決定之前，請仔細考慮我的提議。",
+      "example2": "She is thinking about studying abroad next year.",
+      "example2Zh": "她正在考慮明年出國留學。"
+    },
+    {
+      "word": "excuse for...",
+      "pos": "phr.",
+      "zh": "……的藉口",
+      "note": "如 excuse for being late（遲到的藉口）",
+      "kk": "[ɪkˋskjuz fɔr]",
+      "example": "He always finds an excuse for being late.",
+      "exampleZh": "他總是可以為遲到找到藉口。",
+      "example2": "There is no excuse for breaking the school rules.",
+      "example2Zh": "違反校規是沒有藉口的。"
+    },
+    {
+      "word": "unlucky",
+      "pos": "adj.",
+      "zh": "不幸運",
+      "note": "",
+      "kk": "[ʌnˋlʌki]",
+      "example": "I was unlucky to miss the last bus home.",
+      "exampleZh": "我很不幸運地錯過了最後一班回家的公車。",
+      "example2": "He felt unlucky when it started to rain on his sports day.",
+      "example2Zh": "運動會那天開始下雨，他覺得自己很倒楣。"
+    },
+    {
+      "word": "misfortune",
+      "pos": "n.",
+      "zh": "運氣；成功（筆記註記）／一般字義：不幸、厄運",
+      "note": "",
+      "kk": "[mɪsˋfɔrtʃən]",
+      "example": "He suffered a great misfortune when his house burned down.",
+      "exampleZh": "他的房子被燒毀時，遭遇了巨大的不幸。",
+      "example2": "Sometimes misfortune can turn into a blessing.",
+      "example2Zh": "有時候不幸的事情也可能轉變成福氣。"
+    },
+    {
+      "word": "be in luck / lucky",
+      "pos": "phr.",
+      "zh": "運氣好",
+      "note": "反義：out of luck",
+      "kk": "[bi ɪn lʌk / ˋlʌki]",
+      "example": "You are in luck; the last ticket is yours.",
+      "exampleZh": "你真走運，最後一張票是你的了。",
+      "example2": "We were lucky to catch the train just in time.",
+      "example2Zh": "我們很幸運剛好趕上火車。"
+    },
+    {
+      "word": "out of luck",
+      "pos": "phr.",
+      "zh": "運氣差",
+      "note": "反義：in luck / lucky",
+      "kk": "[aʊt ʌv lʌk]",
+      "example": "If you want coffee, you're out of luck; the machine is broken.",
+      "exampleZh": "如果你想喝咖啡，那你真沒口福（運氣差）；機器壞了。",
+      "example2": "He tried to buy a ticket, but he was out of luck.",
+      "example2Zh": "他試著買票，但運氣不好沒買到。"
+    },
+    {
+      "word": "romantic",
+      "pos": "adj.",
+      "zh": "浪漫",
+      "note": "",
+      "kk": "[roˋmæntɪk]",
+      "example": "He bought some red roses for a romantic dinner.",
+      "exampleZh": "他買了一些紅玫瑰來準備浪漫的晚餐。",
+      "example2": "Paris is known as a romantic city.",
+      "example2Zh": "巴黎被認為是一座浪漫的城市。"
+    },
+    {
+      "word": "hundred / thousand",
+      "pos": "n.",
+      "zh": "百 / 千",
+      "note": "數字單位"
+    },
+    {
+      "word": "million / billion / trillion",
+      "pos": "n.",
+      "zh": "百萬 / 十億 / 兆",
+      "note": "數字單位"
+    },
+    {
+      "word": "Chinese New Year",
+      "pos": "n.",
+      "zh": "春節",
+      "note": "節日"
+    },
+    {
+      "word": "New Year's Eve",
+      "pos": "n.",
+      "zh": "跨年夜",
+      "note": "節日"
+    },
+    {
+      "word": "Lantern Festival",
+      "pos": "n.",
+      "zh": "元宵節",
+      "note": "節日"
+    },
+    {
+      "word": "Ghost Festival",
+      "pos": "n.",
+      "zh": "中元節",
+      "note": "節日"
+    },
+    {
+      "word": "Valentine's Day",
+      "pos": "n.",
+      "zh": "情人節",
+      "note": "節日"
+    },
+    {
+      "word": "Easter (Day / Sunday)",
+      "pos": "n.",
+      "zh": "復活節",
+      "note": "節日"
+    },
+    {
+      "word": "April Fool's Day",
+      "pos": "n.",
+      "zh": "愚人節",
+      "note": "節日"
+    },
+    {
+      "word": "Moon Festival",
+      "pos": "n.",
+      "zh": "中秋節",
+      "note": "節日"
+    },
+    {
+      "word": "Independence Day",
+      "pos": "n.",
+      "zh": "獨立紀念日",
+      "note": "節日"
+    },
+    {
+      "word": "Teachers' Day",
+      "pos": "n.",
+      "zh": "教師節",
+      "note": "節日"
+    },
+    {
+      "word": "Dragon Boat Festival",
+      "pos": "n.",
+      "zh": "端午節",
+      "note": "節日"
+    },
+    {
+      "word": "Thanksgiving",
+      "pos": "n.",
+      "zh": "感恩節",
+      "note": "節日"
+    },
+    {
+      "word": "Christmas Eve",
+      "pos": "n.",
+      "zh": "聖誕夜",
+      "note": "節日"
+    },
+    {
+      "word": "Christmas",
+      "pos": "n.",
+      "zh": "聖誕節",
+      "note": "節日"
+    },
+    {
+      "word": "Labor Day",
+      "pos": "n.",
+      "zh": "勞工節",
+      "note": "節日"
+    },
+    {
+      "word": "Tomb Sweeping Day",
+      "pos": "n.",
+      "zh": "清明節",
+      "note": "節日"
+    },
+    {
+      "word": "Father's Day",
+      "pos": "n.",
+      "zh": "父親節",
+      "note": "節日"
+    },
+    {
+      "word": "Mother's Day",
+      "pos": "n.",
+      "zh": "母親節",
+      "note": "節日"
+    }
   ],
   "grammar": [
     {
