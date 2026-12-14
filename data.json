@@ -2066,5 +2066,325 @@
       ],
       "summary": "米亞在母親節這天與哥哥和睦相處並親手準備午餐，在簡單的日常生活中度過了一個美好又特別的日子。"
     }
+  },
+  {
+    "day": 8,
+    "date": "2026/12/14",
+    "vocab": [
+      {
+        "word": "Lantern Festival",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋlæntɚn ˋfɛstəvəl]",
+        "zh": "元宵節；節日",
+        "example": "People eat tangyuan and watch lanterns during the Lantern Festival.",
+        "exampleZh": "人們在元宵節吃湯圓和看花燈。",
+        "example2": "The Lantern Festival is a wonderful traditional holiday in Taiwan.",
+        "example2Zh": "元宵節是台灣一個精彩的傳統節日。"
+      },
+      {
+        "word": "fix a date for...",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[fɪks ə det fɔr]",
+        "zh": "替……確定日期；可用 fix 或 set，搭配介系詞 for",
+        "example": "We need to fix a date for our next English meeting.",
+        "exampleZh": "我們需要為下一次的英語會議確定一個日期。",
+        "example2": "Have you fixed a date for the school trip yet?",
+        "example2Zh": "你們已經為校外教學確定好日期了嗎？"
+      },
+      {
+        "word": "Ghost Festival",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[gost ˋfɛstəvəl]",
+        "zh": "中元節；節日",
+        "example": "Many families prepare food to worship on the Ghost Festival.",
+        "exampleZh": "許多家庭在中元節準備食物來祭拜。",
+        "example2": "The Ghost Festival is an important culture in the seventh lunar month.",
+        "example2Zh": "中元節是農曆七月的重要文化。"
+      },
+      {
+        "word": "let off steam",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[lɛt ɔf stim]",
+        "zh": "發洩情緒；115-E4 必備 #52（英文要會拼：steam）",
+        "example": "Playing basketball is a great way for him to let off steam.",
+        "exampleZh": "打籃球是他發洩情緒的好方法。",
+        "example2": "She went for a long run to let off steam after the exam.",
+        "example2Zh": "考試後她去跑了一場長跑來發洩情緒。"
+      },
+      {
+        "word": "be superior to the old one",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[bi sʊˋpɪrɪɚ tu ði old wʌn]",
+        "zh": "比舊款更好；115-E4 必備 #3（英文要會拼：superior）",
+        "example": "The new smartphone is said to be superior to the old one.",
+        "exampleZh": "據說這款新智慧型手機比舊款更好。",
+        "example2": "In terms of speed, this computer is superior to the old one.",
+        "example2Zh": "就速度而言，這台電腦比舊款更好。"
+      },
+      {
+        "word": "a flaw",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ə flɔ]",
+        "zh": "瑕疵；115-E4 認得 #50",
+        "example": "The diamond has a small flaw, but it is still very beautiful.",
+        "exampleZh": "這顆鑽石有一個小瑕疵，但它仍然非常漂亮。",
+        "example2": "We must find every flaw in the design before selling it.",
+        "example2Zh": "我們必須在販售前找出設計中的每一個瑕疵。"
+      },
+      {
+        "word": "the changing landscape",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ðə ˋtʃendʒɪŋ ˋlænd͵skep]",
+        "zh": "不斷變化的局勢；115-E4 認得 #55",
+        "example": "Business owners need to watch the changing landscape of the market.",
+        "exampleZh": "企業主需要關注不斷變化的市場局勢。",
+        "example2": "Technology is shaping the changing landscape of modern education.",
+        "example2Zh": "科技正在塑造現代教育不斷變化的局勢。"
+      },
+      {
+        "word": "science",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋsaɪəns]",
+        "zh": "科學",
+        "example": "Leo loves reading books about science and space.",
+        "exampleZh": "里歐喜歡閱讀關於科學和太空的書。",
+        "example2": "Science helps us understand how the world works.",
+        "example2Zh": "科學幫助我們了解世界的運作方式。"
+      },
+      {
+        "word": "future",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋfjutʃɚ]",
+        "zh": "未來",
+        "example": "We all want to know what the future will look like.",
+        "exampleZh": "我們都想知道未來會是什麼樣子。",
+        "example2": "Young people are the hope of our future.",
+        "example2Zh": "年輕人是我們未來的希望。"
+      },
+      {
+        "word": "planet",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋplænɪt]",
+        "zh": "行星、地球",
+        "example": "Earth is the only planet we know that has life.",
+        "exampleZh": "地球是我們所知唯一有生命的行星。",
+        "example2": "We must work together to protect our planet.",
+        "example2Zh": "我們必須一起努力保護我們的地球。"
+      }
+    ],
+    "grammar": {
+      "title": "關係代名詞 (Relative Pronouns: who, which, that)",
+      "explanation": "關係代名詞就像是一個「黏著劑」，用來連接兩個句子並修飾前面的名詞（先行詞）。如果修飾人，我們用 who 或 that；如果修飾動物或東西，我們用 which 或 that。注意：that 不能用在逗號後面哦！",
+      "examples": [
+        {
+          "en": "The man who [that] is talking to the teacher is my uncle.",
+          "zh": "正在跟老師說話的那個人是我叔叔。"
+        },
+        {
+          "en": "I like the book which [that] tells stories about science.",
+          "zh": "我喜歡那本講述科學故事的書。"
+        },
+        {
+          "en": "She is a scientist who wants to change the changing landscape of energy.",
+          "zh": "她是一位想要改變能源局勢的科學家。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The girl ____ is playing the piano over there is my best friend.",
+          "options": [
+            "which",
+            "who",
+            "what",
+            "where"
+          ],
+          "answer": 1,
+          "explain": "先行詞是「the girl（女孩）」，指人，所以關代要用 who 或 that，不能用專門指事物的 which。",
+          "similar": {
+            "q": "The boy ____ won the science contest is very smart.",
+            "options": [
+              "which",
+              "whom",
+              "who",
+              "whose"
+            ],
+            "answer": 2,
+            "explain": "先行詞為「the boy（男孩）」表示人，且在子句中作主詞，故填入 who。"
+          }
+        },
+        {
+          "q": "Look at the cute cat ____ is sleeping on the sofa.",
+          "options": [
+            "who",
+            "whom",
+            "which",
+            "where"
+          ],
+          "answer": 2,
+          "explain": "先行詞是「the cute cat（可愛的貓）」，是動物，所以要用 which 或 that。",
+          "similar": {
+            "q": "I bought a new computer ____ is superior to the old one.",
+            "options": [
+              "who",
+              "that",
+              "whose",
+              "where"
+            ],
+            "answer": 1,
+            "explain": "先行詞為物品「computer」，關代可用 which 或 that。"
+          }
+        },
+        {
+          "q": "Is this the science lab ____ we used to do experiments?",
+          "options": [
+            "who",
+            "which",
+            "where",
+            "what"
+          ],
+          "answer": 2,
+          "explain": "先行詞是「lab（實驗室）」，表地點，且在子句中作地方副詞用（we used to do experiments in the lab），所以用關代副詞 where。",
+          "similar": {
+            "q": "This is the school ____ I studied science for three years.",
+            "options": [
+              "which",
+              "who",
+              "where",
+              "that"
+            ],
+            "answer": 2,
+            "explain": "先行詞為地點「school」，代入後作地方副詞，故用 where。"
+          }
+        },
+        {
+          "q": "Do you know the man ____ car was stolen yesterday?",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "whom"
+          ],
+          "answer": 2,
+          "explain": "空格後接名詞 car，表示「那個男人的車」，因此要用所有格關代 whose。",
+          "similar": {
+            "q": "I like the house ____ roof is painted red.",
+            "options": [
+              "who",
+              "whose",
+              "which",
+              "that"
+            ],
+            "answer": 1,
+            "explain": "表「房子的屋頂」，所有格關係代名詞用 whose。"
+          }
+        },
+        {
+          "q": "The movie ____ we watched last night was about space travel.",
+          "options": [
+            "who",
+            "what",
+            "where",
+            "which"
+          ],
+          "answer": 3,
+          "explain": "先行詞是「the movie（電影）」，指物，且在子句中作 watched 的受詞（we watched the movie），所以用 which 或 that。",
+          "similar": {
+            "q": "The book ____ you gave me yesterday is really useful.",
+            "options": [
+              "who",
+              "where",
+              "that",
+              "whose"
+            ],
+            "answer": 2,
+            "explain": "先行詞為物品 book，作受詞用，可用 that 或 which。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "科學",
+      "title": "The Magic of Science",
+      "content": "Science is a journey that helps us explore the world. From the changing landscape of technology to the mysteries of space, science is everywhere. Sometimes, young students feel stressed about heavy schoolwork and need to let off steam. Doing fun science experiments is a great way to relax. For example, during the Lantern Festival, students can build smart lanterns. They learn how science works while having fun. Earth is our home, and science helps us protect our planet and build a brighter future.",
+      "vocab": [
+        {
+          "word": "explore",
+          "pos": "v.",
+          "kk": "[ɪkˋsplor]",
+          "zh": "探索"
+        },
+        {
+          "word": "mystery",
+          "pos": "n.",
+          "kk": "[ˋmɪstərɪ]",
+          "zh": "奧秘、謎"
+        },
+        {
+          "word": "stressed",
+          "pos": "adj.",
+          "kk": "[strɛst]",
+          "zh": "感到壓力的"
+        },
+        {
+          "word": "experiment",
+          "pos": "n.",
+          "kk": "[ɪkˋspɛrəmənt]",
+          "zh": "實驗"
+        },
+        {
+          "word": "protect",
+          "pos": "v.",
+          "kk": "[prəˋtɛkt]",
+          "zh": "保護"
+        }
+      ],
+      "translation": "科學是一段幫助我們探索世界的旅程。從不斷變化的科技局勢到太空的奧秘，科學無處不在。有時候，年輕學生會對繁重的課業感到壓力並需要發洩情緒。做有趣的科學實驗是放鬆的好方法。例如，在元宵節期間，學生可以製作智慧燈籠。他們在玩樂的同時學習科學如何運作。地球是我們的家園，而科學幫助我們保護我們的星球並建立更美好的未來。",
+      "quiz": [
+        {
+          "q": "What is science according to the passage?",
+          "options": [
+            "A boring test",
+            "A journey to explore the world",
+            "A ghost story",
+            "A cooking show"
+          ],
+          "answer": 1,
+          "explain": "文章開頭提到「Science is a journey that helps us explore the world.」，因此科學是一段探索世界的旅程。"
+        },
+        {
+          "q": "What do students sometimes need when they feel stressed about schoolwork?",
+          "options": [
+            "To let off steam",
+            "To fix a date",
+            "To eat tangyuan",
+            "To buy a new car"
+          ],
+          "answer": 0,
+          "explain": "文中提到「young students feel stressed about heavy schoolwork and need to let off steam.」，壓力大時需要發洩情緒。"
+        },
+        {
+          "q": "According to the text, what can students build during the Lantern Festival?",
+          "options": [
+            "A big spaceship",
+            "Smart lanterns",
+            "A new computer",
+            "A tall building"
+          ],
+          "answer": 1,
+          "explain": "文中指出「during the Lantern Festival, students can build smart lanterns.」"
+        }
+      ],
+      "summary": "科學是一段探索世界的旅程，它不僅無處不在、能幫我們放鬆與學習，更是保護地球與迎向未來的重要關鍵。"
+    }
   }
 ]
