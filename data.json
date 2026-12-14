@@ -2386,5 +2386,324 @@
       ],
       "summary": "科學是一段探索世界的旅程，它不僅無處不在、能幫我們放鬆與學習，更是保護地球與迎向未來的重要關鍵。"
     }
+  },
+  {
+    "day": 9,
+    "date": "2026/12/14",
+    "vocab": [
+      {
+        "word": "of great importance",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[əv ɡret ɪmˋpɔrtns]",
+        "zh": "至關重要（= very important）",
+        "example": "Learning English well is of great importance for your future.",
+        "exampleZh": "學好英語對你的未來至關重要。",
+        "example2": "Health is of great importance to everyone.",
+        "example2Zh": "健康對每個人來說都至關重要。"
+      },
+      {
+        "word": "take a lot of pictures",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[tek ə lɑt ʌv ˋpɪktʃɚz]",
+        "zh": "拍很多照片；補充：many / a lot of 皆可；pictures / photos 皆可",
+        "example": "We like to take a lot of pictures on the farm.",
+        "exampleZh": "我們喜歡在農場拍很多照片。",
+        "example2": "Did you take a lot of pictures during the trip?",
+        "example2Zh": "你在旅途中拍了很多照片嗎？"
+      },
+      {
+        "word": "looking around",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[ˋlʊkɪŋ əˋraʊnd]",
+        "zh": "到處看看",
+        "example": "She spent the afternoon looking around the night market.",
+        "exampleZh": "她花了一個下午在夜市到處看看。",
+        "example2": "He was looking around the zoo for his lost bag.",
+        "example2Zh": "他正在動物園裡到處找他弄丟的包包。"
+      },
+      {
+        "word": "ripen naturally",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[ˋraɪpən ˋnætʃrəlɪ]",
+        "zh": "自然成熟；補充：115-E4 必備 #35（英文要會拼：ripen）",
+        "example": "Let the fruit ripen naturally on the tree.",
+        "exampleZh": "讓水果在樹上自然成熟。",
+        "example2": "These bananas will ripen naturally in a few days.",
+        "example2Zh": "這些香蕉幾天後就會自然成熟。"
+      },
+      {
+        "word": "measure the intensity",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[ˋmɛʒɚ ði ɪnˋtɛnsətɪ]",
+        "zh": "測量強度；補充：115-E4 必備 #53（英文要會拼：intensity）",
+        "example": "Scientists use special tools to measure the intensity of the wind.",
+        "exampleZh": "科學家使用特殊的工具來測量風的強度。",
+        "example2": "We need to measure the intensity of the light in the room.",
+        "example2Zh": "我們需要測量房間裡的光線強度。"
+      },
+      {
+        "word": "on the flip side",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ɑn ðə flɪp saɪd]",
+        "zh": "另一方面；補充：115-E4 認得 #54",
+        "example": "City life is busy. On the flip side, it is very convenient.",
+        "exampleZh": "城市生活很忙碌。另一方面，它也非常方便。",
+        "example2": "It's a hard job, but on the flip side, the pay is good.",
+        "example2Zh": "這是一份辛苦的工作，但另一方面，薪水很好。"
+      },
+      {
+        "word": "webbing",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ˋwɛbɪŋ]",
+        "zh": "網狀紋路；補充：115-E4 認得 #61",
+        "example": "Look at the cool webbing on this spider's back!",
+        "exampleZh": "看看這隻蜘蛛背上酷炫的網狀紋路！",
+        "example2": "The leaf has some special webbing patterns.",
+        "example2Zh": "這片葉子有一些特別的網狀紋路圖案。"
+      },
+      {
+        "word": "protect",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[prəˋtɛkt]",
+        "zh": "保護",
+        "example": "We must wear masks to protect ourselves from the virus.",
+        "exampleZh": "我們必須戴口罩來保護自己免受病毒感染。",
+        "example2": "Parents always try to protect their children from danger.",
+        "example2Zh": "父母總是試圖保護孩子免受危險。"
+      },
+      {
+        "word": "natural",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋnætʃrəl]",
+        "zh": "自然的",
+        "example": "It is important to keep the natural environment clean.",
+        "exampleZh": "保持自然環境清潔是很重要的。",
+        "example2": "Honey is a natural sweet food.",
+        "example2Zh": "蜂蜜是一種天然的甜食。"
+      },
+      {
+        "word": "spirit",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋspɪrɪt]",
+        "zh": "精神、心靈",
+        "example": "The team showed great team spirit in the basketball game.",
+        "example2": "He has a strong spirit and never gives up.",
+        "exampleZh": "他有強大的精神，從不放棄。"
+      }
+    ],
+    "grammar": {
+      "title": "before 的詞性與句型",
+      "explanation": "各位同學好！今天我們要學會考常考的「before」。它有兩種常見身份：當「介系詞」時，後面直接加動詞加 -ing（V-ing）；當「連接詞」時，後面要接一個完整的句子（主詞＋動詞）。記得：介系詞後面像名詞一樣接 V-ing，連接詞後面接子句喔！",
+      "examples": [
+        {
+          "en": "Wash your hands before eating dinner.",
+          "zh": "吃晚餐前先洗手。（before 當介系詞，後接 V-ing）"
+        },
+        {
+          "en": "Wash your hands before you eat dinner.",
+          "zh": "在你吃晚餐前先洗手。（before 當連接詞，後接完整句子）"
+        },
+        {
+          "en": "She finished her homework before going to bed.",
+          "zh": "她在上床睡覺前寫完了作業。（before 當介系詞，後接 V-ing）"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Please turn off the lights ____ leaving the classroom.",
+          "options": [
+            "before",
+            "after",
+            "because",
+            "if"
+          ],
+          "answer": 0,
+          "explain": "空格後方接的是動詞ing形（leaving），所以前面需要用介系詞 before 來連接，表示「在離開教室之前」。",
+          "similar": {
+            "q": "Remember to lock the door ____ you leave the house.",
+            "options": [
+              "before going",
+              "before",
+              "after",
+              "because"
+            ],
+            "answer": 1,
+            "explain": "空格後方接的是完整的句子（you leave the house），所以要用連接詞 before 來引導。"
+          }
+        },
+        {
+          "q": "Dad read a story to me ____ I went to sleep last night.",
+          "options": [
+            "before",
+            "after",
+            "so",
+            "but"
+          ],
+          "answer": 0,
+          "explain": "空格後接完整子句「I went to sleep」，且語意是「在我入睡之前」，故選連接詞 before。",
+          "similar": {
+            "q": "Mom checked my homework ____ going to bed.",
+            "options": [
+              "before",
+              "because",
+              "if",
+              "though"
+            ],
+            "answer": 0,
+            "explain": "空格後接 V-ing（going to bed），表「上床睡覺前」，故選介系詞 before。"
+          }
+        },
+        {
+          "q": "You should check the map ____ you start driving.",
+          "options": [
+            "before",
+            "so",
+            "or",
+            "and"
+          ],
+          "answer": 0,
+          "explain": "空格後方為完整句子「you start driving」，語意為「在你開始開車之前」，應填入連接詞 before。",
+          "similar": {
+            "q": "Always clean your room ____ playing video games.",
+            "options": [
+              "before",
+              "because",
+              "after",
+              "although"
+            ],
+            "answer": 0,
+            "explain": "空格後為動詞ing「playing」，表「玩電動之前」，故選 before。"
+          }
+        },
+        {
+          "q": "The little boy brushed his teeth ____ going to bed.",
+          "options": [
+            "before",
+            "because",
+            "if",
+            "when"
+          ],
+          "answer": 0,
+          "explain": "後方接的是動詞ing（going），前面需要介系詞 before（在……之前）。",
+          "similar": {
+            "q": "Wash the vegetables ____ you cook them.",
+            "options": [
+              "before",
+              "because",
+              "so",
+              "but"
+            ],
+            "answer": 0,
+            "explain": "後方接完整子句「you cook them」，需用連接詞 before。"
+          }
+        },
+        {
+          "q": "____ buying the ticket, Amy checked the price online.",
+          "options": [
+            "Before",
+            "Because",
+            "If",
+            "Although"
+          ],
+          "answer": 0,
+          "explain": "句首空格後接 V-ing（buying），作介系詞片語用，表示「在買票之前」。",
+          "similar": {
+            "q": "____ she went out, she took her umbrella.",
+            "options": [
+              "Before",
+              "Because",
+              "If",
+              "Although"
+            ],
+            "answer": 0,
+            "explain": "句首空格後接完整子句（she went out），需用連接詞 before 引導時間副詞子句。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "動物",
+      "title": "A Day at the Animal Farm",
+      "content": "Today, Leo went to a natural farm with his family. The trip was of great importance to him because he wanted to learn how to protect animals. While walking around the farm, he saw many cute animals. He looked around happily and started to take a lot of pictures with his phone. On the flip side, he also noticed some animals resting quietly under the trees. He even saw a little spider with interesting webbing on its web. Leo learned that every animal has its own spirit and plays a special part in nature.",
+      "vocab": [
+        {
+          "word": "farm",
+          "pos": "n.",
+          "kk": "[fɑrm]",
+          "zh": "農場"
+        },
+        {
+          "word": "trip",
+          "pos": "n.",
+          "kk": "[trɪp]",
+          "zh": "旅行"
+        },
+        {
+          "word": "spider",
+          "pos": "n.",
+          "kk": "[ˋspaɪdɚ]",
+          "zh": "蜘蛛"
+        },
+        {
+          "word": "web",
+          "pos": "n.",
+          "kk": "[wɛb]",
+          "zh": "蜘蛛網"
+        },
+        {
+          "word": "nature",
+          "pos": "n.",
+          "kk": "[ˋnetʃɚ]",
+          "zh": "大自然"
+        }
+      ],
+      "translation": "今天，里歐和家人去了一個自然農場對他來說，這次旅行至關重要，因為他想學習如何保護動物。在農場裡走來走去時，他看到了許多可愛的動物。他開心地到處看看，並開始用手機拍很多照片。另一方面，他也注意到有些動物安靜地在樹下休息。他甚至看到一隻蜘蛛，牠的網上有著有趣的網狀紋路。里歐學到，每隻動物都有牠們自己的精神，並在大自然中扮演著特殊的角色。",
+      "quiz": [
+        {
+          "q": "Why was the trip of great importance to Leo?",
+          "options": [
+            "He wanted to learn how to protect animals.",
+            "He wanted to sell his phone.",
+            "He wanted to sleep under the trees.",
+            "He wanted to buy a spider."
+          ],
+          "answer": 0,
+          "explain": "根據文章第二句「The trip was of great importance to him because he wanted to learn how to protect animals.」可知，他想學習如何保護動物。"
+        },
+        {
+          "q": "What did Leo do while looking around the farm?",
+          "options": [
+            "He took a lot of pictures.",
+            "He fed the spiders.",
+            "He planted trees.",
+            "He cleaned the house."
+          ],
+          "answer": 0,
+          "explain": "根據文章「He looked around happily and started to take a lot of pictures with his phone.」可知他拍了很多照片。"
+        },
+        {
+          "q": "What did Leo learn at the end of the story?",
+          "options": [
+            "Every animal has its own spirit and plays a special part in nature.",
+            "Animals should live in cages.",
+            "Spiders are dangerous to people.",
+            "Farms are not natural places."
+          ],
+          "answer": 0,
+          "explain": "根據文章結尾「Leo learned that every animal has its own spirit and plays a special part in nature.」可知答案。"
+        }
+      ],
+      "summary": "里歐參觀自然農場並學習如何保護動物，體會到每種動物在大自然中的獨特意義。"
+    }
   }
 ]
