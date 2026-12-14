@@ -2705,5 +2705,215 @@
       ],
       "summary": "里歐參觀自然農場並學習如何保護動物，體會到每種動物在大自然中的獨特意義。"
     }
+  },
+  {
+    "day": 10,
+    "date": "2026/12/15",
+    "vocab": [
+      {
+        "word": "Christmas",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋkrɪsməs]",
+        "zh": "聖誕節；補充：節日",
+        "example": "We always decorate a big tree at Christmas.",
+        "exampleZh": "我們總是在聖誕節裝飾一棵大樹。",
+        "example2": "Children love to get gifts on Christmas.",
+        "example2Zh": "孩子們喜歡在聖誕節收到禮物。"
+      },
+      {
+        "word": "date",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[det]",
+        "zh": "1. 日期 2. 約會 3. 約會對象；補充：一詞多義",
+        "example": "What is the date today?",
+        "exampleZh": "今天是幾號？",
+        "example2": "He asked her out on a date.",
+        "example2Zh": "他約她出去約會。"
+      },
+      {
+        "word": "birthday boy/girl",
+        "source": "L5",
+        "pos": "n. phr.",
+        "kk": "[ˋbɝθde ͵bɔɪ / ɡɝl]",
+        "zh": "壽星",
+        "example": "Let's sing a birthday song for the birthday boy.",
+        "exampleZh": "我們一起為壽星唱生日快樂歌吧。",
+        "example2": "Where is the birthday girl? Everyone is waiting for her.",
+        "example2Zh": "壽星在哪裡？大家都在等她。"
+      },
+      {
+        "word": "the difference is night and day",
+        "source": "E4_MUST",
+        "pos": "idiom",
+        "kk": "[ðə ˋdɪfərəns ɪz naɪt ənd de]",
+        "zh": "天壤之別；補充：115-E4 必備 #58（英文要會拼：day）",
+        "example": "Between his old phone and the new one, the difference is night and day.",
+        "exampleZh": "在他舊的手機和新手機之間，簡直是天壤之別。",
+        "example2": "Her mood today compared to yesterday—the difference is night and day.",
+        "example2Zh": "她今天的心情跟昨天比起來，真是天壤之別。"
+      },
+      {
+        "word": "conservation efforts",
+        "source": "E4_MUST",
+        "pos": "n. phr.",
+        "kk": "[͵kɑnsɚˋveʃən ˋɛfɚts]",
+        "zh": "保育行動；補充：115-E4 必備 #45（英文要會拼：conservation）",
+        "example": "We need more conservation efforts to save wild animals.",
+        "exampleZh": "我們需要更多保育行動來拯救野生動物。",
+        "example2": "Their conservation efforts have finally paid off.",
+        "example2Zh": "他們的保育行動終於有了回報。"
+      },
+      {
+        "word": "embark on a journey",
+        "source": "E4_RECOG",
+        "pos": "v. phr.",
+        "kk": "[ɪmˋbɑrk ɑn ə ˋdʒɝnɪ]",
+        "zh": "展開旅程；補充：115-E4 認得 #4",
+        "example": "It is time to embark on a journey of discovery.",
+        "exampleZh": "是時候展開一場探索之旅了。",
+        "example2": "They will embark on a journey across the sea tomorrow.",
+        "example2Zh": "他們明天將展開跨海之旅。"
+      },
+      {
+        "word": "evaluate the results",
+        "source": "E4_RECOG",
+        "pos": "v. phr.",
+        "kk": "[ɪˋvæljʊ͵et ðə rɪˋzʌlts]",
+        "zh": "評估結果；補充：115-E4 認得 #23",
+        "example": "Teachers need time to evaluate the results of the test.",
+        "exampleZh": "老師們需要時間來評估考試結果。",
+        "example2": "We will evaluate the results after the experiment.",
+        "example2Zh": "我們將在實驗後評估結果。"
+      },
+      {
+        "word": "festival",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋfɛstəvəl]",
+        "zh": "節慶、節日",
+        "example": "The Dragon Boat Festival is a traditional holiday in Taiwan.",
+        "exampleZh": "端午節是台灣的傳統節日。",
+        "example2": "Many people join the music festival every summer.",
+        "example2Zh": "每年夏天許多人都參加音樂節。"
+      },
+      {
+        "word": "tradition",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[trəˋdɪʃən]",
+        "zh": "傳統",
+        "example": "It is a tradition to eat mooncakes on Mid-Autumn Festival.",
+        "exampleZh": "在中秋節吃月餅是一個傳統。",
+        "example2": "We should respect the culture and tradition of other countries.",
+        "example2Zh": "我們應該尊重其他國家的文化與傳統。"
+      },
+      {
+        "word": "celebrate",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[ˋsɛlə͵bret]",
+        "zh": "慶祝",
+        "example": "How do you usually celebrate your birthday?",
+        "exampleZh": "你通常怎麼慶祝生日？",
+        "example2": "They gathered together to celebrate the good news.",
+        "example2Zh": "他們聚在一起慶祝這個好消息。"
+      }
+    ],
+    "grammar": {
+      "title": "also 的位置與用法",
+      "explanation": "同學們，「also」有「也」的意思。它的位置要記好喔：當作「也」的時候，要放在 **be 動詞後面、一般動詞前面**。另外，如果把它放在句首加上逗號，就會變成「此外」的意思，用來補充說明另一個重點！",
+      "examples": [
+        {
+          "en": "Mary is a student, and her brother is also a student.",
+          "zh": "瑪麗是一名學生，她的弟弟也是一名學生。(放在 be 動詞 is 後面)"
+        },
+        {
+          "en": "Jack speaks English, and he also learns Chinese.",
+          "zh": "傑克說英文，他也學中文。(放在一般動詞 learns 前面)"
+        },
+        {
+          "en": "The food at the restaurant is delicious. Also, the service is great.",
+          "zh": "這家餐廳的食物很美味。此外，服務也很棒。(放在句首當「此外」)"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "My sister likes reading books, and she ____ likes listening to music.",
+          "options": [
+            "also is",
+            "is also",
+            "also likes",
+            "likes also"
+          ],
+          "answer": 2,
+          "explain": "likes 是一般動詞，所以「also」要放在一般動詞前面，形成「also likes」。",
+          "similar": {
+            "q": "Tom plays basketball, and he ____ swimming.",
+            "options": [
+              "also loves",
+              "loves also",
+              "also is",
+              "is also"
+            ],
+            "answer": 0,
+            "explain": "loves 是一般動詞，also 需放在其前方。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "文化",
+      "title": "A Special Festival and Tradition",
+      "content": "Culture is like a window to different worlds. Around the world, people celebrate various festivals with unique traditions. For example, Christmas is not just about gifts; it is a time when families gather together to share warmth. When we embark on a journey to foreign countries, we can experience local customs firsthand. Between our hometown and a new place, the difference is night and day. By learning about different cultures, we can evaluate the results of cultural exchange and respect each other better.",
+      "vocab": [
+        {
+          "word": "culture",
+          "pos": "n.",
+          "kk": "[ˋkʌltʃɚ]",
+          "zh": "文化"
+        },
+        {
+          "word": "various",
+          "pos": "adj.",
+          "kk": "[ˋvɛrɪəs]",
+          "zh": "各種的"
+        },
+        {
+          "word": "unique",
+          "pos": "adj.",
+          "kk": "[juˋnik]",
+          "zh": "獨特的"
+        },
+        {
+          "word": "custom",
+          "pos": "n.",
+          "kk": "[ˋkʌstəm]",
+          "zh": "習俗"
+        },
+        {
+          "word": "exchange",
+          "pos": "n.",
+          "kk": "[ɪksˋtʃendʒ]",
+          "zh": "交流"
+        }
+      ],
+      "translation": "文化就像通往不同世界的窗戶。世界各地的人們以獨特的傳統慶舉各種節日。例如，聖誕節不只是關於禮物；這是一個家人聚在一起分享溫暖的時刻。當我們展開前往異國的旅程時，我們可以親身體驗當地的習俗。我們的家鄉和一個新地方之間，簡直是天壤之別。透過了解不同的文化，我們可以評估文化交流的成果並更好地尊重彼此。",
+      "quiz": [
+        {
+          "q": "What is Christmas mentioned as in the passage?",
+          "options": [
+            "A time for families to gather and share warmth",
+            "A journey to a foreign country",
+            "A day to evaluate test results",
+            "A traditional business meeting"
+          ],
+          "answer": 0,
+          "explain": "文章中提到 Christmas 是家人聚在一起分享溫暖的時刻 (it is a time when families gather together to share warmth)。"
+        }
+      ],
+      "summary": "透過探索不同國家的節慶與傳統文化，我們能學會尊重與欣賞世界的多樣性。"
+    }
   }
 ]
