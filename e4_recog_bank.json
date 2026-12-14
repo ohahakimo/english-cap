@@ -180,109 +180,199 @@
       "word": "be hesitant to",
       "pos": "phr.",
       "zh": "猶豫要不要…",
-      "note": "115-E4 認得 #17"
+      "note": "115-E4 認得 #17",
+      "kk": "[bi ˋhɛzə-tənt tu]",
+      "example": "Don't be hesitant to ask questions if you don't understand.",
+      "exampleZh": "如果你不懂，不要猶豫趕快發問。",
+      "example2": "She was hesitant to try the new food at first.",
+      "example2Zh": "她一開始對於嘗試這道新食物感到有些猶豫。"
     },
     {
       "word": "peculiar",
       "pos": "adj.",
       "zh": "奇特的",
-      "note": "115-E4 認得 #18"
+      "note": "115-E4 認得 #18",
+      "kk": "[pɪˋkjuljɚ]",
+      "example": "There is a peculiar smell coming from the kitchen.",
+      "exampleZh": "廚房裡傳來一股奇怪的味道。",
+      "example2": "It is peculiar that he didn't show up for the party.",
+      "example2Zh": "他沒有現身派對，這真奇特。"
     },
     {
       "word": "a minimum of",
       "pos": "phr.",
       "zh": "至少…（最低限度）",
-      "note": "115-E4 認得 #19"
+      "note": "115-E4 認得 #19",
+      "kk": "[ə ˋmɪnəməm ʌv]",
+      "example": "You need a minimum of 60 points to pass the test.",
+      "exampleZh": "你至少需要 60 分才能通過考試。",
+      "example2": "Please drink a minimum of eight glasses of water a day.",
+      "example2Zh": "請一天至少喝八杯水。"
     },
     {
       "word": "public facilities",
       "pos": "n.",
       "zh": "公共設施",
-      "note": "115-E4 認得 #20"
+      "note": "115-E4 認得 #20",
+      "kk": "[ˋpʌblɪk fəˋsɪlɪtiz]",
+      "example": "We should take good care of public facilities in our neighborhood.",
+      "exampleZh": "我們應該好好愛護鄰近地區的公共設施。",
+      "example2": "The park has great public facilities for families and kids.",
+      "example2Zh": "這座公園有很棒的公共設施，適合家庭和小孩。"
     },
     {
       "word": "dietary supplements",
       "pos": "n.",
       "zh": "營養補充品",
-      "note": "115-E4 認得 #21"
+      "note": "115-E4 認得 #21",
+      "kk": "[ˋdaɪə͵tɛri ˋsʌpləmənts]",
+      "example": "Some people take dietary supplements to stay healthy.",
+      "exampleZh": "有些人會吃營養補充品來保持健康。",
+      "example2": "Always consult a doctor before taking any dietary supplements.",
+      "example2Zh": "在服用任何營養補充品之前，務必先諮詢醫生。"
     },
     {
       "word": "a new dimension",
       "pos": "n.",
       "zh": "新的面向",
-      "note": "115-E4 認得 #22"
+      "note": "115-E4 認得 #22",
+      "kk": "[ə nu dɪˋmɛnʃən]",
+      "example": "Virtual reality brings a new dimension to video games.",
+      "exampleZh": "虛擬實境為電玩遊戲帶來了全新的面向。",
+      "example2": "Travel opens up a new dimension in our understanding of the world.",
+      "example2Zh": "旅行開拓了我們對世界理解的新視野。"
     },
     {
       "word": "evaluate the results",
       "pos": "phr.",
       "zh": "評估結果",
-      "note": "115-E4 認得 #23"
+      "note": "115-E4 認得 #23",
+      "kk": "[ɪˋvæljʊ͵et ðə rɪˋzʌlts]",
+      "example": "Teachers need time to evaluate the results of the final exam.",
+      "exampleZh": "老師們需要時間來評估期末考的結果。",
+      "example2": "We will evaluate the results next Monday to make a new plan.",
+      "example2Zh": "我們將在下週一評估結果以制定新計畫。"
     },
     {
       "word": "discard old clothes",
       "pos": "phr.",
       "zh": "丟棄舊衣",
-      "note": "115-E4 認得 #24"
+      "note": "115-E4 認得 #24",
+      "kk": "[dɪˋskɑrd old kloðz]",
+      "example": "I plan to donate or discard old clothes this weekend.",
+      "exampleZh": "我計畫這週末把舊衣服捐出去或丟掉。",
+      "example2": "It's hard for her to discard old clothes full of memories.",
+      "example2Zh": "要她丟掉充滿回憶的舊衣服是很難的。"
     },
     {
       "word": "stretch your legs",
       "pos": "phr.",
       "zh": "伸展雙腿",
-      "note": "115-E4 認得 #25"
+      "note": "115-E4 認得 #25",
+      "kk": "[strɛtʃ jʊr lɛɡz]",
+      "example": "Let's stop at the rest area to stretch our legs.",
+      "exampleZh": "我們在休息站停一下，伸展一下雙腿吧。",
+      "example2": "Sitting for too long is bad; you need to stand up and stretch your legs.",
+      "example2Zh": "坐太久不好，你需要站起來動一動雙腿。"
     },
     {
       "word": "an intimate relationship",
       "pos": "n.",
       "zh": "親密的關係",
-      "note": "115-E4 認得 #26"
+      "note": "115-E4 認得 #26",
+      "kk": "[ən ˋɪntəmɪt rɪˋleʃən͵ʃɪp]",
+      "example": "Trust is the key to building an intimate relationship.",
+      "exampleZh": "信任是建立親密關係的關鍵。",
+      "example2": "They share an intimate relationship and tell each other everything.",
+      "example2Zh": "他們擁有親密的關係，什麼事都跟對方說。"
     },
     {
       "word": "a flexible schedule",
       "pos": "n.",
       "zh": "彈性的時間表",
-      "note": "115-E4 認得 #27"
+      "note": "115-E4 認得 #27",
+      "kk": "[ə ˋflɛksəbəl ˋskɛdʒul]",
+      "example": "Many young people prefer a job with a flexible schedule.",
+      "exampleZh": "許多年輕人偏好工時彈性的工作。",
+      "example2": "Working from home allows me to have a flexible schedule.",
+      "example2Zh": "在家工作讓我可以擁有彈性的時間表。"
     },
     {
       "word": "a portable charger",
       "pos": "n.",
       "zh": "行動電源",
-      "note": "115-E4 認得 #28"
+      "note": "115-E4 認得 #28",
+      "kk": "[ə ˋportəbəl ˋtʃɑrdʒɚ]",
+      "example": "Always remember to bring a portable charger when you go out.",
+      "exampleZh": "出門時一定要記得帶行動電源。",
+      "example2": "My phone is dying; do you happen to have a portable charger?",
+      "example2Zh": "我的手機快沒電了，你剛好有行動電源嗎？"
     },
     {
       "word": "professional competence",
       "pos": "n.",
       "zh": "專業能力",
-      "note": "115-E4 認得 #29"
+      "note": "115-E4 認得 #29",
+      "kk": "[prəˋfɛʃənəl ˋkɑmpətəns]",
+      "example": "Her professional competence impressed the interviewers.",
+      "exampleZh": "她專業的能力讓面試官留下深刻印象。",
+      "example2": "Continuous learning is important to maintain professional competence.",
+      "example2Zh": "持續學習對於維持專業能力是很重要的。"
     },
     {
       "word": "increase productivity",
       "pos": "phr.",
       "zh": "提高生產力",
-      "note": "115-E4 認得 #30"
+      "note": "115-E4 認得 #30",
+      "kk": "[ɪnˋkris ˋprɑdʌkˋtɪvəti]",
+      "example": "Listening to soft music can help increase productivity.",
+      "exampleZh": "聽輕柔的音樂有助於提高生產力。",
+      "example2": "The company used new software to increase work productivity.",
+      "example2Zh": "公司使用新軟體來提高工作生產力。"
     },
     {
       "word": "the realization of a dream",
       "pos": "n.",
       "zh": "夢想的實現",
-      "note": "115-E4 認得 #31"
+      "note": "115-E4 認得 #31",
+      "kk": "[ðə ˌriəlɪˋzeʃən ʌv ə drim]",
+      "example": "Winning the competition was the realization of a lifelong dream.",
+      "exampleZh": "贏得這場比賽是一生夢想的實現。",
+      "example2": "Hard work is necessary for the realization of a dream.",
+      "example2Zh": "努力工作是實現夢想所必需的。"
     },
     {
       "word": "save a penny",
       "pos": "phr.",
       "zh": "省下一分錢",
-      "note": "115-E4 認得 #32"
+      "note": "115-E4 認得 #32",
+      "kk": "[sev ə ˋpɛni]",
+      "example": "Every little bit counts when you are trying to save a penny.",
+      "exampleZh": "當你想省下每一塊錢時，積少成多是很重要的。",
+      "example2": "He tries to save a penny wherever he can to buy a new bike.",
+      "example2Zh": "他盡其所能地省錢，好買一輛新腳踏車。"
     },
     {
       "word": "make a comeback",
       "pos": "phr.",
       "zh": "東山再起",
-      "note": "115-E4 認得 #33"
+      "note": "115-E4 認得 #33",
+      "kk": "[mek ə ˋkʌm͵bæk]",
+      "example": "The singer is planning to make a comeback next year.",
+      "exampleZh": "這位歌手計畫明年要東山再起。",
+      "example2": "Our basketball team made a great comeback in the second half.",
+      "example2Zh": "我們的籃球隊在下半場上演了精彩的逆轉勝。"
     },
     {
       "word": "burn the midnight oil",
       "pos": "phr.",
       "zh": "熬夜",
-      "note": "115-E4 認得 #34"
+      "note": "115-E4 認得 #34",
+      "kk": "[bɝn ðə ˋmɪdnaɪt ɔɪl]",
+      "example": "Students often burn the midnight oil before exams.",
+      "exampleZh": "學生們在考試前常常熬夜唸書。",
+      "example2": "I had to burn the midnight oil to finish the report on time.",
+      "example2Zh": "為了準時完成報告，我不得不熬夜趕工。"
     },
     {
       "word": "without breaking a sweat",

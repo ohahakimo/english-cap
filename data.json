@@ -2915,5 +2915,214 @@
       ],
       "summary": "透過探索不同國家的節慶與傳統文化，我們能學會尊重與欣賞世界的多樣性。"
     }
+  },
+  {
+    "day": 11,
+    "date": "2026/12/15",
+    "vocab": [
+      {
+        "word": "of great help",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[əv gret hɛlp]",
+        "zh": "很有幫助（= helpful）",
+        "example": "Your advice was of great help to me when I was in trouble.",
+        "exampleZh": "當我遇到麻煩時，你的建議對我很有幫助。",
+        "example2": "This dictionary is of great help for learning English.",
+        "example2Zh": "這本字典對學習英文很有幫助。"
+      },
+      {
+        "word": "April Fool's Day",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋeprəl fulz de]",
+        "zh": "愚人節；補充：節日",
+        "example": "People like to play funny tricks on each other on April Fool's Day.",
+        "exampleZh": "人們喜歡在愚人節互相開有趣的玩笑。",
+        "example2": "Don't believe everything you hear today; it's April Fool's Day!",
+        "example2Zh": "不要相信你今天聽到的每一件事；今天是愚人節！"
+      },
+      {
+        "word": "blind date",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[blaɪnd det]",
+        "zh": "相親",
+        "example": "My friend set me up on a blind date last weekend.",
+        "exampleZh": "我朋友上週末幫我安排了一場相親。",
+        "example2": "She was very nervous before going on her first blind date.",
+        "example2Zh": "她在去第一次相親之前非常緊張。"
+      },
+      {
+        "word": "a major breakthrough",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[ə ˋmedʒɚ ˋbrek͵θru]",
+        "zh": "重大突破；補充：115-E4 必備 #10（英文要會拼：breakthrough）",
+        "example": "Scientists have made a major breakthrough in cancer research.",
+        "exampleZh": "科學家們在癌症研究上取得了重大突破。",
+        "example2": "This new invention is a major breakthrough in technology.",
+        "example2Zh": "這項新發明是科技領域的一大重大突破。"
+      },
+      {
+        "word": "examine the appearance",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[ɪgˋzæmɪn ði əˋpɪrəns]",
+        "zh": "檢查外觀；補充：115-E4 必備 #33（英文要會拼：examine）",
+        "example": "Please examine the appearance of the box before signing for the package.",
+        "exampleZh": "簽收包裹前，請先檢查箱子的外觀。",
+        "example2": "The mechanic needs to examine the appearance of the car for any scratches.",
+        "example2Zh": "技工需要檢查汽車外觀是否有任何刮痕。"
+      },
+      {
+        "word": "vascular connections",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ˋvæskjəlɚ kəˋnɛkʃənz]",
+        "zh": "血管的連接；補充：115-E4 認得 #98",
+        "example": "Doctors study vascular connections to understand how blood flows.",
+        "exampleZh": "醫生們研究血管的連接來了解血液是如何流動的。",
+        "example2": "The surgery requires careful work on the tiny vascular connections.",
+        "example2Zh": "這場手術需要對微小的血管連接進行細心的處理。"
+      },
+      {
+        "word": "punctually",
+        "source": "E4_RECOG",
+        "pos": "adv.",
+        "kk": "[ˋpʌŋktʃuəlɪ]",
+        "zh": "準時地；補充：115-E4 認得 #12",
+        "example": "The train arrived punctually at eight o'clock.",
+        "exampleZh": "火車在八點鐘準時到達。",
+        "example2": "If you want to catch the bus, you must arrive punctually.",
+        "example2Zh": "如果你想趕上公車，你必須準時到達。"
+      },
+      {
+        "word": "health",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[hɛlθ]",
+        "zh": "健康",
+        "example": "Eating a balanced diet is important for your health.",
+        "exampleZh": "吃均衡的飲食對你的健康很重要。",
+        "example2": "Regular exercise can help improve your physical health.",
+        "example2Zh": "規律運動有助於改善你的身體健康。"
+      },
+      {
+        "word": "energy",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋɛnɚdʒɪ]",
+        "zh": "活力、能量",
+        "example": "Children usually have a lot of energy in the morning.",
+        "exampleZh": "小孩子通常在早上有很充沛的活力。",
+        "example2": "Playing basketball for two hours took away all my energy.",
+        "example2Zh": "打兩小時籃球耗盡了我所有的精力。"
+      },
+      {
+        "word": "relax",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[rɪˋlæks]",
+        "zh": "放鬆",
+        "example": "Listening to soft music helps me relax after a long day.",
+        "example2": "He likes to read books in his room to relax.",
+        "exampleZh": "他喜歡在房間看書來放鬆。"
+      }
+    ],
+    "grammar": {
+      "title": "before 的詞性與句型",
+      "explanation": "同學好！「before」在國中英文裡有兩種常見用法，記得看它後面接的是「動作（V-ing）」還是「整句話（主詞＋動詞）」喔！\n1. 介系詞 (prep.)：當作介系詞時，後面直接接名詞或 V-ing 動名詞。例如：before going to bed（在上床睡覺之前）。\n2. 連接詞 (conj.)：當作連接詞時，後面接完整的子句（包含主詞和動詞）。例如：before I go to bed（在我去睡覺之前）。",
+      "examples": [
+        {
+          "en": "Wash your hands before eating dinner.",
+          "zh": "吃晚餐前先洗手。（before + V-ing）"
+        },
+        {
+          "en": "Please turn off the lights before you leave the room.",
+          "zh": "離開房間前請把燈關掉。（before + 子句）"
+        },
+        {
+          "en": "She finished her homework before watching TV.",
+          "zh": "她在看電視前寫完了作業。（before + V-ing）"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Kevin always checks his schoolbag ____ he goes to school every morning.",
+          "options": [
+            "before",
+            "after",
+            "during",
+            "because"
+          ],
+          "answer": 0,
+          "explain": "空格後接的是完整句子「he goes to school」（主詞＋動詞），因此要用連接詞 before（在……之前）。",
+          "similar": {
+            "q": "You should brush your teeth ____ you go to sleep at night.",
+            "options": [
+              "before",
+              "while",
+              "until",
+              "because"
+            ],
+            "answer": 0,
+            "explain": "空格後方「you go to sleep」是完整的子句，且語意是睡覺前要刷牙，故選 before。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "運動",
+      "title": "A Healthy Habit: Sports",
+      "content": "Doing sports is of great help to our health. Many students love to play basketball or run on the playground after school. These activities give us energy and help us relax after a long day of studying. When we examine our daily life, we can see that making time for sports is a major breakthrough for our body and mind. It is not just about staying fit; it also helps us make friends and learn teamwork. So, let's put down our phones and go outside to play!",
+      "vocab": [
+        {
+          "word": "playground",
+          "pos": "n.",
+          "kk": "[ˋplegˋraʊnd]",
+          "zh": "運動場、操場"
+        },
+        {
+          "word": "activity",
+          "pos": "n.",
+          "kk": "[ækˋtɪvətɪ]",
+          "zh": "活動"
+        },
+        {
+          "word": "staying fit",
+          "pos": "phr.",
+          "kk": "[ˋsteɪɪŋ fɪt]",
+          "zh": "保持身材健康"
+        },
+        {
+          "word": "teamwork",
+          "pos": "n.",
+          "kk": "[ˋtim͵wɝk]",
+          "zh": "團隊合作"
+        },
+        {
+          "word": "outside",
+          "pos": "adv.",
+          "kk": "[ˋaʊtˋsaɪd]",
+          "zh": "在戶外"
+        }
+      ],
+      "translation": "做運動對我們的健康很有幫助。許多學生喜歡在放學後打籃球或在操場上跑步。這些活動帶給我們活力，並幫助我們在一整天的漫長學習後放鬆身心。當我們檢視日常生活時，會發現空出時間做運動對身心來說是一項重大突破。這不僅僅是為了保持健康；它也幫助我們交朋友並學習團隊合作。所以，讓我們放下手機，到戶外去玩吧！",
+      "quiz": [
+        {
+          "q": "According to the article, why are sports good for us?",
+          "options": [
+            "They help us make money.",
+            "They give us energy and help us relax.",
+            "They make us sleep all day.",
+            "They stop us from going to school."
+          ],
+          "answer": 1,
+          "explain": "文章中提到「These activities give us energy and help us relax after a long day of studying.」，所以運動能帶給我們活力並幫助我們放鬆。"
+        }
+      ],
+      "summary": "運動對身心健康很有幫助，能提供活力、讓人放鬆並學會團隊合作。"
+    }
   }
 ]
