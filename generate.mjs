@@ -154,9 +154,95 @@ async function run() {
   const text = result.candidates[0].content.parts[0].text;
   const newDayData = JSON.parse(text);
 
-  allDays.push(newDayData);
+allDays.push(newDayData);
   fs.writeFileSync(DATA_FILE, JSON.stringify(allDays, null, 2), 'utf-8');
   console.log(`✅ 成功生成第 ${nextDay} 天（主題：${todayTopic}）並寫入 data.json！`);
+
+  // 5. 自動幫三大專屬題庫補齊缺少的 KK 音標與雙例句（每次最多處理 35 題）
+  await enrichCustomBanks();
+}
+
+async function enrichCustomBanks() {
+  const bankFiles = ['./custom_bank.json', './e4_must_bank.json', './e4_recog_bank.json'];
+  let remainingQuota = 35; // 每次執行最多補 35 題，確保穩定不超時
+
+  for (const filePath of bankFiles) {
+    if (remainingQuota <= 0 || !fs.existsSync(filePath)) continue;
+
+    const bank = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+    if (!Array.isArray(bank.vocab)) continue;
+
+    // 找出還沒補齊 example 或 kk 的單字
+    const targets = bank.vocab.filter(v => !v.example || !v.kk).slice(0, remainingQuota);
+    if (targets.length === 0) continue;
+
+    const listText = targets.map((v, idx) => `${idx + 1}. "${v.word}"（中文：${v.zh}）`).join('\n');
+    const enrichPrompt = `
+你是一位親切的台灣英文老師。請為以下 ${targets.length} 個英文單字或片語補上 KK 音標與 2 個實用英文例句及中文翻譯。
+規則：
+- 若為單字或短片語，請提供標準 KK 音標（例如 "[əˋtʃiv]"）；若本身已是完整長句子，kk 可填 ""。
+- 例句請貼近台灣國中會考至高一程度，自然好懂。
+- 嚴格回傳合法 JSON 陣列，順序與數量必須與下方清單完全一致：
+
+清單：
+${listText}
+
+回傳格式範例：
+[
+  {
+    "word": "leave for",
+    "kk": "[liv fɔr]",
+    "example": "We will leave for Taipei early tomorrow morning.",
+    "exampleZh": "我們明天一早就要出發前往台北。",
+    "example2": "What time does the train leave for Kaohsiung?",
+    "example2Zh": "往高雄的火車幾點出發？"
+  }
+]`;
+
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${API_KEY}`;
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: enrichPrompt }] }],
+        generationConfig: { responseMimeType: 'application/json' }
+      })
+    });
+
+    if (!res.ok) {
+      console.warn(`⚠️ 補齊 ${filePath} 時 API 回傳錯誤：${res.status}`);
+      continue;
+    }
+
+    const result = await res.json();
+    const enrichedList = JSON.parse(result.candidates[0].content.parts[0].text);
+
+    // 將補齊的欄位寫回原題庫物件
+    const enrichedMap = new Map(enrichedList.map(item => [item.word.toLowerCase(), item]));
+    let updatedCount = 0;
+
+    bank.vocab = bank.vocab.map(v => {
+      const match = enrichedMap.get(v.word.toLowerCase());
+      if (match && (!v.example || !v.kk)) {
+        updatedCount++;
+        return {
+          ...v,
+          kk: v.kk || match.kk || '',
+          example: v.example || match.example || '',
+          exampleZh: v.exampleZh || match.exampleZh || '',
+          example2: v.example2 || match.example2 || '',
+          example2Zh: v.example2Zh || match.example2Zh || ''
+        };
+      }
+      return v;
+    });
+
+    if (updatedCount > 0) {
+      fs.writeFileSync(filePath, JSON.stringify(bank, null, 2), 'utf-8');
+      console.log(`✨ 已為 ${filePath} 自動補齊 ${updatedCount} 題 KK 音標與雙例句！`);
+      remainingQuota -= updatedCount;
+    }
+  }
 }
 
 run().catch(err => {
