@@ -233,13 +233,24 @@
       </div>
 
       <!-- 單字分頁 -->
-      <div id="tab-vocab">
-        <div id="yesterdayReview"></div>
-        <div class="section-header">🔤 今日新單字（10 個）</div>
-        <div class="section-desc">國中會考 2000 單字範圍。先遮住意思自己想，想好再對照，記得點發音聽一聽。</div>
-        <div id="vocabList"></div>
-        <div id="smartReviewBox"></div>
+<div id="tab-vocab">
+    <div id="yesterdayReview"></div>
+
+    <!-- 題庫來源複選與占比控制台 -->
+    <div class="card" id="sourceControlBox" style="margin-bottom:16px; border-color:#cbd5e1; background:#f8fafc;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+        <div style="font-weight:700; color:var(--primary); font-size:15px;">📚 題庫來源與出題占比（共 10 題）</div>
+        <button class="btn-outline" style="padding:4px 10px; font-size:13px;" onclick="rerollVocab()">🔄 依占比重新抽題</button>
       </div>
+      <div id="sourceRows" style="display:flex; flex-direction:column; gap:8px;"></div>
+      <div id="sourceSummaryText" style="margin-top:8px; font-size:12px; color:var(--muted);"></div>
+    </div>
+
+    <div class="section-header" id="vocabSectionHeader">🔤 今日新單字 (10 個)</div>
+    <div class="section-desc" id="vocabSectionDesc">依勾選題庫比例出題。先遮住意思自己想，想好再對照，記得點發音聽一聽。</div>
+    <div id="vocabList"></div>
+    <div id="smartReviewBox"></div>
+  </div>
 
       <!-- 文法分頁 -->
       <div id="tab-grammar" class="hidden">
@@ -762,24 +773,26 @@ yBox.innerHTML = `
         yBox.innerHTML = '';
       }
 
-      // 今日單字
-      renderSmartReview();
-      document.getElementById('vocabList').innerHTML = d.vocab.map((v, i) => `
-        <div class="card">
-<div class="vocab-top">
-          <div>
-            <span style="color:var(--muted); font-size:13px; margin-right:6px;">${i + 1}</span>
-            <span class="vocab-word">${v.word}</span>
-          </div>
-          <div class="audio-btns">
-            <button class="btn-outline" onclick="speak('${v.word.replace(/'/g, "\\'")}', 'en-GB')">🔊 英式</button>
-            <button class="btn-outline" onclick="speak('${v.word.replace(/'/g, "\\'")}', 'en-US')">🔊 美式</button>
-          </div>
-        </div>
-        <div class="vocab-meta">
-          <span class="pos-tag">${v.pos}</span>
-          <span class="kk">${v.kk}</span>
-        </div>
+// 今日單字
+  renderSmartReview();
+  const activeVocab = getWeightedVocab(d);
+  document.getElementById('vocabList').innerHTML = activeVocab.map((v, i) => `
+    <div class="card">
+    <div class="vocab-top">
+      <div>
+        <span style="color:var(--muted); font-size:13px; margin-right:6px;">${i + 1}</span>
+        <span class="vocab-word">${v.word}</span>
+      </div>
+      <div class="audio-btns">
+        <button class="btn-outline" onclick="speak('${v.word.replace(/'/g, "\\'")}', 'en-GB')">🔊 英式</button>
+        <button class="btn-outline" onclick="speak('${v.word.replace(/'/g, "\\'")}', 'en-US')">🔊 美式</button>
+      </div>
+    </div>
+    <div class="vocab-meta">
+      <span class="pos-tag">${v.pos}</span>
+      <span class="kk">${v.kk || ''}</span>
+      ${v.sourceLabel ? `<span style="font-size:11px; padding:2px 8px; border-radius:999px; background:#e0e7ff; color:#3730a3; font-weight:600;">${v.sourceLabel}</span>` : ''}
+    </div>
           <button class="btn-reveal" onclick="revealWord('${v.word.replace(/'/g, "\\'")}', ${i})">👁️ 先想一想，再看意思</button>
 <div id="v-ans-${i}" class="vocab-answer hidden">
   <div class="vocab-zh">${v.zh}</div>
@@ -922,12 +935,163 @@ const sumBox = document.getElementById('readingSummary');
       saveState();
     }
 
-    async function init() {
-      try {
-        const res = await fetch('./data.json?t=' + Date.now());
-        if (!res.ok) throw new Error('尚未生成 data.json');
-        const raw = await res.json();
-        allDays = Array.isArray(raw) ? raw : [raw];
+// === 四大題庫設定與占比抽題引擎 ===
+  const BANK_CONFIG = [
+    { id: 'L5', label: 'L5 課程筆記', file: './custom_bank.json', checked: true, weight: 30 },
+    { id: 'E4_MUST', label: '115-E4 必備 1–100', file: './e4_must_bank.json', checked: true, weight: 20 },
+    { id: 'E4_RECOG', label: '115-E4 認得 1–100', file: './e4_recog_bank.json', checked: true, weight: 20 },
+    { id: '2000', label: '國中會考 2000 單字', file: null, checked: true, weight: 30 }
+  ];
+
+  let bankPools = { L5: [], E4_MUST: [], E4_RECOG: [], '2000': [] };
+  let userBankPrefs = JSON.parse(localStorage.getItem('english_cap_bank_prefs') || 'null') ||
+    BANK_CONFIG.reduce((acc, b) => {
+      acc[b.id] = { checked: b.checked, weight: b.weight };
+      return acc;
+    }, {});
+
+  function saveBankPrefs() {
+    localStorage.setItem('english_cap_bank_prefs', JSON.stringify(userBankPrefs));
+  }
+
+  function calculateQuotas(activeBanks, totalCount = 10) {
+    const totalW = activeBanks.reduce((s, b) => s + (userBankPrefs[b.id]?.weight || 10), 0);
+    if (totalW <= 0) return [];
+    const quotas = activeBanks.map(b => {
+      const exact = ((userBankPrefs[b.id]?.weight || 10) / totalW) * totalCount;
+      return { id: b.id, label: b.label, count: Math.floor(exact), rem: exact - Math.floor(exact) };
+    });
+    let allocated = quotas.reduce((s, q) => s + q.count, 0);
+    quotas.sort((a, b) => b.rem - a.rem);
+    for (let i = 0; allocated < totalCount; i++) {
+      quotas[i % quotas.length].count++;
+      allocated++;
+    }
+    return quotas;
+  }
+
+  function renderSourceControls() {
+    const container = document.getElementById('sourceRows');
+    if (!container) return;
+
+    const activeBanks = BANK_CONFIG.filter(b => userBankPrefs[b.id]?.checked);
+    const totalW = activeBanks.reduce((s, b) => s + (userBankPrefs[b.id]?.weight || 0), 0);
+
+    container.innerHTML = BANK_CONFIG.map(b => {
+      const pref = userBankPrefs[b.id] || { checked: true, weight: 25 };
+      const pct = (pref.checked && totalW > 0) ? Math.round((pref.weight / totalW) * 100) : 0;
+      const poolCount = bankPools[b.id]?.length || 0;
+      return `
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:6px 8px; background:#fff; border-radius:8px; border:1px solid #e2e8f0;">
+          <label style="display:flex; align-items:center; gap:6px; min-width:175px; cursor:pointer; font-weight:600; font-size:14px;">
+            <input type="checkbox" ${pref.checked ? 'checked' : ''} onchange="toggleBankSource('${b.id}', this.checked)">
+            <span>${b.label}</span>
+            <span style="font-size:11px; color:var(--muted); font-weight:400;">(${poolCount}題)</span>
+          </label>
+          <input type="range" min="10" max="100" step="10" value="${pref.weight}"
+            ${!pref.checked ? 'disabled' : ''}
+            style="flex:1; min-width:100px; accent-color:var(--primary);"
+            oninput="updateBankWeight('${b.id}', this.value)">
+          <span style="min-width:48px; text-align:right; font-weight:700; font-size:13px; color:${pref.checked ? 'var(--primary)' : '#94a3b8'};">
+            ${pref.checked ? pct + '%' : '停用'}
+          </span>
+        </div>
+      `;
+    }).join('');
+
+    const summaryEl = document.getElementById('sourceSummaryText');
+    if (summaryEl) {
+      if (activeBanks.length === 0) {
+        summaryEl.textContent = '⚠️ 請至少勾選一個題庫來源（目前自動顯示當日預設單字）。';
+      } else {
+        const quotas = calculateQuotas(activeBanks, 10);
+        summaryEl.textContent = '目前每輪 10 題分配：' + quotas.map(q => `${q.label} ${q.count} 題`).join(' ＋ ');
+      }
+    }
+  }
+
+  function getWeightedVocab(dayObj) {
+    const activeBanks = BANK_CONFIG.filter(b => userBankPrefs[b.id]?.checked);
+    if (activeBanks.length === 0) return dayObj.vocab || [];
+
+    const quotas = calculateQuotas(activeBanks, 10);
+    let result = [];
+    quotas.forEach(q => {
+      if (q.count <= 0) return;
+      let pool = bankPools[q.id] || [];
+      if (pool.length === 0 && q.id === '2000') pool = dayObj.vocab || [];
+      const shuffled = [...pool].sort(() => Math.random() - 0.5);
+      result = result.concat(shuffled.slice(0, q.count));
+    });
+    return result.length > 0 ? result : (dayObj.vocab || []);
+  }
+
+  window.toggleBankSource = function(id, isChecked) {
+    userBankPrefs[id] = userBankPrefs[id] || { checked: true, weight: 25 };
+    userBankPrefs[id].checked = isChecked;
+    saveBankPrefs();
+    renderSourceControls();
+    renderDay(currentIndex);
+  };
+
+  window.updateBankWeight = function(id, val) {
+    userBankPrefs[id] = userBankPrefs[id] || { checked: true, weight: 25 };
+    userBankPrefs[id].weight = Number(val);
+    saveBankPrefs();
+    renderSourceControls();
+    renderDay(currentIndex);
+  };
+
+  window.rerollVocab = function() {
+    renderDay(currentIndex);
+  };
+
+  async function init() {
+    try {
+      const res = await fetch('./data.json?t=' + Date.now());
+      if (!res.ok) throw new Error('尚未生成 data.json');
+      const raw = await res.json();
+      allDays = Array.isArray(raw) ? raw : [raw];
+
+      // 彙整 data.json 中的單字池（依 source 分類，無標記者歸為 2000 會考）
+      allDays.forEach(day => {
+        (day.vocab || []).forEach(v => {
+          const src = v.source || '2000';
+          if (!bankPools[src]) bankPools[src] = [];
+          const cfg = BANK_CONFIG.find(b => b.id === src);
+          bankPools[src].push({ ...v, sourceLabel: cfg ? cfg.label : '國中會考 2000 單字' });
+        });
+      });
+
+      // 同步讀取三個專屬 JSON 題庫檔，確保不需等 Actions 也能立刻抽題
+      for (const b of BANK_CONFIG) {
+        if (!b.file) continue;
+        try {
+          const bRes = await fetch(b.file + '?t=' + Date.now());
+          if (bRes.ok) {
+            const bData = await bRes.json();
+            const existingSet = new Set(bankPools[b.id].map(x => x.word.toLowerCase()));
+            (bData.vocab || []).forEach(item => {
+              if (!existingSet.has(item.word.toLowerCase())) {
+                bankPools[b.id].push({
+                  word: item.word,
+                  pos: item.pos || 'phr.',
+                  kk: item.kk || '',
+                  zh: item.zh + (item.note ? `（${item.note}）` : ''),
+                  example: item.example || '',
+                  exampleZh: item.exampleZh || '',
+                  example2: item.example2 || '',
+                  example2Zh: item.example2Zh || '',
+                  source: b.id,
+                  sourceLabel: b.label
+                });
+              }
+            });
+          }
+        } catch (e) { /* 單一題庫檔尚未建立時略過 */ }
+      }
+
+      renderSourceControls();
         if (!allDays.length) throw new Error('題庫為空');
         const sel = document.getElementById('daySelect');
         sel.innerHTML = allDays.map((d, i) => `<option value="${i}">第 ${d.day} 天</option>`).join('');
