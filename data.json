@@ -3124,5 +3124,326 @@
       ],
       "summary": "運動對身心健康很有幫助，能提供活力、讓人放鬆並學會團隊合作。"
     }
+  },
+  {
+    "day": 12,
+    "date": "2026/12/15",
+    "vocab": [
+      {
+        "word": "million / billion / trillion",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋmɪljən / ˋbɪljən / ˋtrɪljən]",
+        "zh": "百萬 / 十億 / 兆（補充：數字單位）",
+        "example": "There are millions of stars in the night sky.",
+        "exampleZh": "夜空中有數百萬顆星星。",
+        "example2": "The population of this city is over two million.",
+        "example2Zh": "這座城市的人口超過兩百萬。"
+      },
+      {
+        "word": "dating / seeing",
+        "source": "L5",
+        "pos": "v. / n.",
+        "kk": "[ˋdetɪŋ / ˋsiɪŋ]",
+        "zh": "和……談戀愛",
+        "example": "John has been dating Amy for six months.",
+        "exampleZh": "約翰和艾美交往六個月了。",
+        "example2": "They started dating after they met at the art club.",
+        "example2Zh": "他們在美術社相遇後開始交往。"
+      },
+      {
+        "word": "Labor Day",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋlebɚ de]",
+        "zh": "勞工節（補充：節日）",
+        "example": "We don't have to go to school on Labor Day.",
+        "exampleZh": "我們在勞工節不用去學校。",
+        "example2": "Labor Day is a great time to take a short trip.",
+        "example2Zh": "勞工節是個進行短途旅行的好時機。"
+      },
+      {
+        "word": "trace its roots back to",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[tres ɪts ruts bæk tʊ]",
+        "zh": "追溯根源至（補充：115-E4 必備 #65（英文要會拼：trace））",
+        "example": "This old custom can trace its roots back to the Tang Dynasty.",
+        "exampleZh": "這個古老的習俗可以追溯到唐朝。",
+        "example2": "We can trace our school's history back to fifty years ago.",
+        "example2Zh": "我們可以將我們學校的歷史追溯到五十年前。"
+      },
+      {
+        "word": "like a house of cards",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[laɪk ə haʊs ʌv kɑrdz]",
+        "zh": "不堪一擊（像紙牌屋）（補充：115-E4 必備 #60（英文要會拼：cards））",
+        "example": "His plan fell apart like a house of cards after the bad news.",
+        "exampleZh": "聽到壞消息後，他的計畫就像紙牌屋一樣瓦解了。",
+        "example2": "Without solid evidence, the argument collapsed like a house of cards.",
+        "example2Zh": "沒有扎實的證據，這個論點便不堪一擊地倒塌了。"
+      },
+      {
+        "word": "bring ... to the table",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[brɪŋ ... tʊ ðə ˋtebəl]",
+        "zh": "帶來；貢獻（補充：115-E4 認得 #56）",
+        "example": "Everyone brings unique skills to the table in this group project.",
+        "exampleZh": "在這個分組專案中，每個人都帶入了獨特的技能。",
+        "example2": "She brings a lot of experience to the table.",
+        "example2Zh": "她帶來了許多的經驗。"
+      },
+      {
+        "word": "a power failure",
+        "source": "E4_RECOG",
+        "pos": "n. phr.",
+        "kk": "[ə ˋpaʊɚ ˋfeljɚ]",
+        "zh": "停電（補充：115-E4 認得 #44）",
+        "example": "A sudden power failure made all the lights go out.",
+        "exampleZh": "一場突如其來的停電使所有的燈都熄滅了。",
+        "example2": "We used candles during the power failure last night.",
+        "example2Zh": "昨晚停電時我們使用了蠟燭。"
+      },
+      {
+        "word": "modern",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋmɑdɚn]",
+        "zh": "現代的",
+        "example": "People use smartphones in modern society.",
+        "exampleZh": "人們在現代社會中使用智慧型手機。",
+        "example2": "This building has a very modern design.",
+        "example2Zh": "這棟建築物有非常現代化的設計。"
+      },
+      {
+        "word": "skill",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[skɪl]",
+        "zh": "技能、技巧",
+        "example": "Cooking is a useful skill to learn.",
+        "exampleZh": "烹飪是一項學了很有用的技能。",
+        "example2": "English speaking skills are important for your future job.",
+        "example2Zh": "英語口說技能對你未來的工作很重要。"
+      },
+      {
+        "word": "useful",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋjusfəl]",
+        "zh": "有用的",
+        "example": "This app is very useful for learning new words.",
+        "exampleZh": "這個應用程式對學習新單字非常有用。",
+        "example2": "He gave me some useful advice.",
+        "example2Zh": "他給了我一些有用的建議。"
+      }
+    ],
+    "grammar": {
+      "title": "also 的位置與用法",
+      "explanation": "同學們，今天我們來看看「also（也）」這個常考字！它的位置有兩個重點：\n1. 「也」的意思：放在 be 動詞之後、一般動詞之前（be 後 V 前）。\n2. 「此外」的意思：如果放在句首，通常後面會加逗號，用來補充說明前一句的事。",
+      "examples": [
+        {
+          "en": "Tina is a singer, and she is also a dancer.",
+          "zh": "蒂娜是一位歌手，她也是一位舞者。（be 動詞 is 後面）"
+        },
+        {
+          "en": "Kevin likes playing basketball. He also plays baseball.",
+          "zh": "凱文喜歡打籃球。他也打棒球。（一般動詞 plays 前面）"
+        },
+        {
+          "en": "The book is interesting. Also, it is very cheap.",
+          "zh": "這本書很有趣。此外，它非常便宜。（句首表「此外」）"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "My brother likes science, and he ____ loves reading storybooks.",
+          "options": [
+            "also",
+            "too",
+            "either",
+            "as well"
+          ],
+          "answer": 0,
+          "explain": "解析：空格在一般動詞 loves 的前面，故選 also。「也」放在一般動詞前。",
+          "similar": {
+            "q": "Linda studies hard every day, and she ____ gets good grades.",
+            "options": [
+              "too",
+              "also",
+              "either",
+              "so"
+            ],
+            "answer": 1,
+            "explain": "解析：一般動詞 gets 的前面要放 also。"
+          }
+        },
+        {
+          "q": "Mr. Wang is a good teacher. ____, he is a kind father.",
+          "options": [
+            "Also",
+            "Too",
+            "Either",
+            "Or"
+          ],
+          "answer": 0,
+          "explain": "解析：放在句首且後面有逗號，用來補充前句，當作「此外」解，要用 Also 開頭。",
+          "similar": {
+            "q": "The restaurant serves delicious food. ____, the price is very cheap.",
+            "options": [
+              "Too",
+              "Also",
+              "Either",
+              "Also,",
+              "Also"
+            ],
+            "answer": 4,
+            "explain": "解析：句首作「此外」解時，直接用 Also 開頭並接逗號。"
+          }
+        },
+        {
+          "q": "Mary is a hardworking student, and her sister ____ is smart.",
+          "options": [
+            "also",
+            "too",
+            "either",
+            "but"
+          ],
+          "answer": 0,
+          "explain": "解析：空格在 be 動詞 is 的後面，故選 also（be 後 V 前）。",
+          "similar": {
+            "q": "Tom is a talented musician, and he ____ is a good painter.",
+            "options": [
+              "too",
+              "also",
+              "either",
+              "so"
+            ],
+            "answer": 1,
+            "explain": "解析：be 動詞 is 的後面要放 also。"
+          }
+        },
+        {
+          "q": "Which sentence is CORRECT about 'also'?",
+          "options": [
+            "He also can swim fast.",
+            "He can also swim fast.",
+            "He can swim also fast.",
+            "Also he can swim fast."
+          ],
+          "answer": 1,
+          "explain": "解析：當有助動詞或情態動詞（如 can）時，also 要放在助動詞/情態動詞之後、主要動詞之前（can also swim）。",
+          "similar": {
+            "q": "Choose the correct sentence:",
+            "options": [
+              "She will also join the club.",
+              "She also will join the club.",
+              "She will join also the club.",
+              "Also will she join the club."
+            ],
+            "answer": 0,
+            "explain": "解析：助動詞 will 後面、主要動詞 join 前面要放 also。"
+          }
+        },
+        {
+          "q": "My parents like traveling. I ____ like traveling with them.",
+          "options": [
+            "also",
+            "too",
+            "either",
+            "neither"
+          ],
+          "answer": 0,
+          "explain": "解析：空格位於一般動詞 like 的前面，表示「也」，所以選 also。",
+          "similar": {
+            "q": "Dogs are smart animals. Cats ____ are lovely pets.",
+            "options": [
+              "too",
+              "also",
+              "either",
+              "so"
+            ],
+            "answer": 1,
+            "explain": "解析：位於 be 動詞 are 的後面，填 also。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "科技",
+      "title": "Technology in Our Daily Life",
+      "content": "Technology is changing our world fast. In modern society, we use computers and smartphones every day. These useful tools help us learn new skills and connect with friends easily. Sometimes, a sudden power failure can remind us how much we depend on technology. Also, online learning tools bring a lot of value to the table. They make education much easier. As students, we should use technology wisely to achieve our goals.",
+      "vocab": [
+        {
+          "word": "technology",
+          "pos": "n.",
+          "kk": "[tɛkˋnɑlədʒɪ]",
+          "zh": "科技"
+        },
+        {
+          "word": "modern",
+          "pos": "adj.",
+          "kk": "[ˋmɑdɚn]",
+          "zh": "現代的"
+        },
+        {
+          "word": "depend",
+          "pos": "v.",
+          "kk": "[dɪˋpɛnd]",
+          "zh": "依賴"
+        },
+        {
+          "word": "value",
+          "pos": "n.",
+          "kk": "[ˋvælju]",
+          "zh": "價值"
+        },
+        {
+          "word": "wisely",
+          "pos": "adv.",
+          "kk": "[ˋwaɪzlɪ]",
+          "zh": "明智地"
+        }
+      ],
+      "translation": "科技正在快速改變我們的世界。在現代社會中，我們每天使用電腦和智慧型手機。這些有用的工具幫助我們學習新技能並輕鬆與朋友聯繫。有時候，一場突如其來的停電會提醒我們有多麼依賴科技。此外，線上學習工具帶來了許多價值，它們使教育變得容易得多。身為學生，我們應該明智地使用科技來達成我們的目標。",
+      "quiz": [
+        {
+          "q": "What does technology help us do according to the article?",
+          "options": [
+            "Learn new skills and connect with friends",
+            "Waste time every day",
+            "Cause power failures",
+            "Stop going to school"
+          ],
+          "answer": 0,
+          "explain": "解析：根據文章，這些有用的工具幫助我們學習新技能並與朋友聯繫。"
+        },
+        {
+          "q": "What can remind us how much we depend on technology?",
+          "options": [
+            "A long holiday",
+            "A sudden power failure",
+            "A new computer",
+            "A difficult test"
+          ],
+          "answer": 1,
+          "explain": "解析：文章提到「a sudden power failure can remind us how much we depend on technology（突如其來的停電提醒我們多依賴科技）」。"
+        },
+        {
+          "q": "What should students do with technology?",
+          "options": [
+            "Use it wisely to achieve goals",
+            "Never use it at all",
+            "Only use it for playing games",
+            "Hide it from friends"
+          ],
+          "answer": 0,
+          "explain": "解析：文末提到我們應該明智地使用科技來達成目標。"
+        }
+      ],
+      "summary": "科技改變了我們的生活，我們應明智地使用它來學習與達成目標。"
+    }
   }
 ]

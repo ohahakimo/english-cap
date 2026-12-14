@@ -378,193 +378,353 @@
       "word": "without breaking a sweat",
       "pos": "phr.",
       "zh": "不費吹灰之力",
-      "note": "115-E4 認得 #35"
+      "note": "115-E4 認得 #35",
+      "kk": "",
+      "example": "He solved the difficult math problem without breaking a sweat.",
+      "exampleZh": "他輕輕鬆鬆就解開了這道困難的數學題。",
+      "example2": "Mary finished her homework without breaking a sweat and went out to play.",
+      "example2Zh": "瑪麗不費吹灰之力就寫完功課，然後出門玩了。"
     },
     {
       "word": "be infected with a virus",
       "pos": "phr.",
       "zh": "感染病毒",
-      "note": "115-E4 認得 #36"
+      "note": "115-E4 認得 #36",
+      "kk": "",
+      "example": "Many computers can be infected with a virus if you click on unknown links.",
+      "exampleZh": "如果你點擊不明連結，許多電腦可能會感染病毒。",
+      "example2": "Patients who are infected with a virus should stay home to rest.",
+      "example2Zh": "感染病毒的患者應該待在家裡休息。"
     },
     {
       "word": "transmit diseases",
       "pos": "phr.",
       "zh": "傳染疾病",
-      "note": "115-E4 認得 #37"
+      "note": "115-E4 認得 #37",
+      "kk": "[trænzˋmɪt dɪˋzizɪz]",
+      "example": "Mosquitoes can transmit diseases like dengue fever.",
+      "exampleZh": "蚊子會傳播像登革熱這樣的疾病。",
+      "example2": "Dirty water can easily transmit diseases in poor areas.",
+      "example2Zh": "在貧困地區，髒水很容易傳染疾病。"
     },
     {
       "word": "evacuate residents",
       "pos": "phr.",
       "zh": "疏散居民",
-      "note": "115-E4 認得 #38"
+      "note": "115-E4 認得 #38",
+      "kk": "[ɪˋvækjueɪt ˋrɛzədənts]",
+      "example": "The government decided to evacuate residents before the big typhoon hit.",
+      "exampleZh": "在大颱風來襲之前，政府決定疏散居民。",
+      "example2": "Police worked quickly to evacuate residents from the burning building.",
+      "example2Zh": "警方迅速行動，將居民從失火的大樓中疏散出來。"
     },
     {
       "word": "exploit workers",
       "pos": "phr.",
       "zh": "剝削勞工",
-      "note": "115-E4 認得 #39"
+      "note": "115-E4 認得 #39",
+      "kk": "[ɪkˋsplɔɪt ˋwɝkɚz]",
+      "example": "It is illegal for factories to exploit workers by paying them too little.",
+      "exampleZh": "工廠付給工人極少薪資來剝削他們是違法的。",
+      "example2": "Consumers should support brands that do not exploit workers.",
+      "example2Zh": "消費者應該支持那些不剝削勞工的品牌。"
     },
     {
       "word": "intensify the conflict",
       "pos": "phr.",
       "zh": "使衝突加劇",
-      "note": "115-E4 認得 #40"
+      "note": "115-E4 認得 #40",
+      "kk": "[ɪnˋtɛnsəˋfaɪ ðə ˋkɑnflɪkt]",
+      "example": "Their argument only served to intensify the conflict.",
+      "exampleZh": "他們的爭吵只會使衝突更加劇烈。",
+      "example2": "Both countries are trying not to intensify the conflict.",
+      "example2Zh": "兩國都在努力避免使衝突加劇。"
     },
     {
       "word": "magnify the image",
       "pos": "phr.",
       "zh": "放大影像",
-      "note": "115-E4 認得 #41"
+      "note": "115-E4 認得 #41",
+      "kk": "[ˋmægnəˋfaɪ ði ˋɪmɪdʒ]",
+      "example": "You can use a magnifying glass to magnify the image.",
+      "exampleZh": "你可以用放大鏡來放大影像。",
+      "example2": "The software allows users to magnify the image on the screen.",
+      "example2Zh": "這個軟體允許使用者放大螢幕上的影像。"
     },
     {
       "word": "labor shortage",
       "pos": "n.",
       "zh": "勞力短缺",
-      "note": "115-E4 認得 #42"
+      "note": "115-E4 認得 #42",
+      "kk": "[ˋlebɚ ˋʃɔrtɪdʒ]",
+      "example": "Many restaurants are facing a serious labor shortage nowadays.",
+      "exampleZh": "現在許多餐廳都面臨嚴重的勞力短缺。",
+      "example2": "The labor shortage has caused many stores to close early.",
+      "example2Zh": "勞力短缺已經導致許多店家提早打烊。"
     },
     {
       "word": "a pay raise",
       "pos": "n.",
       "zh": "加薪",
-      "note": "115-E4 認得 #43"
+      "note": "115-E4 認得 #43",
+      "kk": "[ə pe ˋrez]",
+      "example": "John asked his boss for a pay raise after working hard all year.",
+      "exampleZh": "約翰辛苦工作了一整年後，向老闆要求加薪。",
+      "example2": "Getting a pay raise made her very happy.",
+      "example2Zh": "獲得加薪讓她非常開心。"
     },
     {
       "word": "a power failure",
       "pos": "n.",
       "zh": "停電",
-      "note": "115-E4 認得 #44"
+      "note": "115-E4 認得 #44",
+      "kk": "[ə ˋpaʊɚ ˋfeiljɚ]",
+      "example": "The heavy storm caused a power failure in our neighborhood.",
+      "exampleZh": "強烈的風暴造成我們鄰近地區停電。",
+      "example2": "We used candles and flashlights during the sudden power failure.",
+      "example2Zh": "在突然的停電期間，我們使用了蠟燭和手電筒。"
     },
     {
       "word": "income inequality",
       "pos": "n.",
       "zh": "所得不均",
-      "note": "115-E4 認得 #45"
+      "note": "115-E4 認得 #45",
+      "kk": "[ˋɪnkʌm ˋɪnɪˋkwɑlətɪ]",
+      "example": "The government is trying to solve the problem of income inequality.",
+      "exampleZh": "政府正試圖解決所得不均的問題。",
+      "example2": "Income inequality is a major issue in many modern cities.",
+      "example2Zh": "所得不均是許多現代城市中的一個重大問題。"
     },
     {
       "word": "brain drain",
       "pos": "n.",
       "zh": "人才外流",
-      "note": "115-E4 認得 #46"
+      "note": "115-E4 認得 #46",
+      "kk": "[bren dren]",
+      "example": "Poor job opportunities often lead to a brain drain in small towns.",
+      "exampleZh": "工作機會貧乏常導致小鎮的人才外流。",
+      "example2": "The country is trying to keep its young scientists to stop the brain drain.",
+      "example2Zh": "這個國家正努力留住年輕科學家以阻止人才外流。"
     },
     {
       "word": "sample the food",
       "pos": "phr.",
       "zh": "試吃食物",
-      "note": "115-E4 認得 #47"
+      "note": "115-E4 認得 #47",
+      "kk": "[ˋsæmpəl ðə fud]",
+      "example": "Visitors can sample the food at the night market for free.",
+      "exampleZh": "遊客可以在夜市免費試吃食物。",
+      "example2": "She loves to sample the food whenever she travels to a new country.",
+      "example2Zh": "每當她去一個新國家旅遊時，她都很喜歡試吃當地的食物。"
     },
     {
       "word": "outline the plan",
       "pos": "phr.",
       "zh": "概述計畫",
-      "note": "115-E4 認得 #48"
+      "note": "115-E4 認得 #48",
+      "kk": "[ˋaʊtˋlaɪn ðə plæn]",
+      "example": "The manager will outline the plan at the meeting tomorrow.",
+      "exampleZh": "經理將在明天的會議上概述計畫。",
+      "example2": "Please outline the plan before you start writing the report.",
+      "example2Zh": "在你開始寫報告之前，請先概述計畫。"
     },
     {
       "word": "stripes",
       "pos": "n.",
       "zh": "條紋",
-      "note": "115-E4 認得 #49"
+      "note": "115-E4 認得 #49",
+      "kk": "[straɪps]",
+      "example": "Zebras are famous for their black and white stripes.",
+      "exampleZh": "斑馬以牠們黑白相間的條紋而聞名。",
+      "example2": "He is wearing a blue shirt with white stripes.",
+      "example2Zh": "他穿著一件帶有白色條紋的藍色襯衫。"
     },
     {
       "word": "a flaw",
       "pos": "n.",
       "zh": "瑕疵",
-      "note": "115-E4 認得 #50"
+      "note": "115-E4 認得 #50",
+      "kk": "[ə flɔ]",
+      "example": "There is a small flaw in this diamond, but it is still very beautiful.",
+      "exampleZh": "這顆鑽石有一個小瑕疵，但它依然非常漂亮。",
+      "example2": "Every person has flaws, so we should learn to accept each other.",
+      "example2Zh": "每個人都有缺點與瑕疵，所以我們應該學會包容彼此。"
     },
     {
       "word": "a confession",
       "pos": "n.",
       "zh": "自白；坦承",
-      "note": "115-E4 認得 #51"
+      "note": "115-E4 認得 #51",
+      "kk": "[ə kənˋfɛʃən]",
+      "example": "The police finally got a confession from the thief.",
+      "exampleZh": "警方終於取得了小偷的自白。",
+      "example2": "His emotional confession surprised everyone in the room.",
+      "example2Zh": "他感性的坦承讓房裡的每個人都感到驚訝。"
     },
     {
       "word": "make a distinction between A and B",
       "pos": "phr.",
       "zh": "區分A與B",
-      "note": "115-E4 認得 #52"
+      "note": "115-E4 認得 #52",
+      "kk": "[mek ə dɪˋstɪŋkʃən bɪˋtwɪn e ənd bi]",
+      "example": "It is important to make a distinction between right and wrong.",
+      "exampleZh": "區分是非對錯是很重要的。",
+      "example2": "Can you make a distinction between these two similar words?",
+      "example2Zh": "你能區分這兩個相似的單字嗎？"
     },
     {
       "word": "a shiny appearance",
       "pos": "n.",
       "zh": "光亮的外觀",
-      "note": "115-E4 認得 #53"
+      "note": "115-E4 認得 #53",
+      "kk": "[ə ˋʃaɪni əˋpɪrəns]",
+      "example": "The new car has a shiny appearance under the sun.",
+      "exampleZh": "這輛新車在陽光下有著光亮的外觀。",
+      "example2": "Regular cleaning can help keep your shoes looking with a shiny appearance.",
+      "example2Zh": "定期清潔能讓你的鞋子保持光亮的外觀。"
     },
     {
       "word": "on the flip side",
       "pos": "phr.",
       "zh": "另一方面",
-      "note": "115-E4 認得 #54"
+      "note": "115-E4 認得 #54",
+      "kk": "[ɑn ðə flɪp saɪd]",
+      "example": "Living in the country is quiet; on the flip side, it can be a bit boring.",
+      "exampleZh": "住在鄉下很安靜；但另一方面，可能會有點無聊。",
+      "example2": "She loves her job, but on the flip side, she has very little free time.",
+      "example2Zh": "她很愛她的工作，但另一方面，她幾乎沒有什麼空閒時間。"
     },
     {
       "word": "the changing landscape",
       "pos": "n.",
       "zh": "不斷變化的局勢",
-      "note": "115-E4 認得 #55"
+      "note": "115-E4 認得 #55",
+      "kk": "[ðə ˋtʃendʒɪŋ ˋlænd͵skep]",
+      "example": "We need to adapt to the changing landscape of technology.",
+      "exampleZh": "我們需要適應不斷變化的科技局勢。",
+      "example2": "Business owners must pay attention to the changing landscape of the market.",
+      "example2Zh": "企業老闆必須關注不斷變化的市場局勢。"
     },
     {
       "word": "bring ... to the table",
       "pos": "phr.",
       "zh": "帶來；貢獻",
-      "note": "115-E4 認得 #56"
+      "note": "115-E4 認得 #56",
+      "kk": "[brɪŋ ... tu ðə ˋtebəl]",
+      "example": "Every member brings unique skills to the table.",
+      "exampleZh": "每個成員都帶來了獨特的技能與貢獻。",
+      "example2": "What kind of experience do you bring to the table for this job?",
+      "example2Zh": "針對這份工作，你能帶來什麼樣的經驗？"
     },
     {
       "word": "seem unlikely",
       "pos": "phr.",
       "zh": "似乎不太可能",
-      "note": "115-E4 認得 #57"
+      "note": "115-E4 認得 #57",
+      "kk": "[sim ʌnˋlaɪklɪ]",
+      "example": "It would seem unlikely for it to snow in Taiwan in summer.",
+      "exampleZh": "夏天在台灣下雪似乎不太可能。",
+      "example2": "They had a big fight, but a breakup still seems unlikely.",
+      "example2Zh": "他們大吵了一架，但分手似乎還是不太可能。"
     },
     {
       "word": "tap with your knuckles",
       "pos": "phr.",
       "zh": "用指關節輕敲",
-      "note": "115-E4 認得 #58"
+      "note": "115-E4 認得 #58",
+      "kk": "[tæp wɪð jʊr ˋnʌkəlz]",
+      "example": "Please tap with your knuckles before entering the office.",
+      "exampleZh": "進辦公室前請用指關節輕敲門。",
+      "example2": "You can tap with your knuckles to test if the wall is solid.",
+      "example2Zh": "你可以用指關節輕敲來測試牆壁是否堅實。"
     },
     {
       "word": "a hollow sound",
       "pos": "n.",
       "zh": "空洞的聲音",
-      "note": "115-E4 認得 #59"
+      "note": "115-E4 認得 #59",
+      "kk": "[ə ˋhɑlo saʊnd]",
+      "example": "Hitting the empty box made a hollow sound.",
+      "exampleZh": "敲擊空盒子發出了空洞的聲音。",
+      "example2": "If you hear a hollow sound, the wood might be rotten inside.",
+      "example2Zh": "如果你聽到空洞的聲音，這塊木頭內部可能已經腐爛了。"
     },
     {
       "word": "a firm surface",
       "pos": "n.",
       "zh": "堅實的表面",
-      "note": "115-E4 認得 #60"
+      "note": "115-E4 認得 #60",
+      "kk": "[ə fɝm ˋsɝfɪs]",
+      "example": "Babies should sleep on a firm surface for safety.",
+      "exampleZh": "為了安全起見，嬰兒應該睡在堅實的表面上。",
+      "example2": "Make sure the ladder is placed on a firm surface before climbing.",
+      "example2Zh": "爬上去之前，確保梯子是放在堅實的表面上。"
     },
     {
       "word": "webbing",
       "pos": "n.",
       "zh": "網狀紋路",
-      "note": "115-E4 認得 #61"
+      "note": "115-E4 認得 #61",
+      "kk": "[ˋwɛbɪng]",
+      "example": "Ducks have webbing between their toes to help them swim.",
+      "exampleZh": "鴨子的腳趾之間有網狀紋路來幫助牠們游泳。",
+      "example2": "The chair was repaired with strong nylon webbing.",
+      "example2Zh": "這張椅子是用堅固的尼龍網帶修理的。"
     },
     {
       "word": "a subspecies",
       "pos": "n.",
       "zh": "亞種",
-      "note": "115-E4 認得 #62"
+      "note": "115-E4 認得 #62",
+      "kk": "[ə ˋsʌb͵spiʃiz]",
+      "example": "This tiger is considered a rare subspecies found only in Asia.",
+      "exampleZh": "這隻老虎被認為是僅在亞洲發現的稀有亞種。",
+      "example2": "Scientists discovered a new subspecies of bird in the rainforest.",
+      "example2Zh": "科學家在雨林中發現了一種新的鳥類亞種。"
     },
     {
       "word": "the Southern Hemisphere",
       "pos": "n.",
       "zh": "南半球",
-      "note": "115-E4 認得 #63"
+      "note": "115-E4 認得 #63",
+      "kk": "[ðə ˋsʌðɚn ˋhɛmɪ͵sfɪr]",
+      "example": "Australia is located in the Southern Hemisphere.",
+      "exampleZh": "澳洲位於南半球。",
+      "example2": "When it is winter in the Northern Hemisphere, it is summer in the Southern Hemisphere.",
+      "example2Zh": "當北半球是冬天時，南半球則是夏天。"
     },
     {
       "word": "crustaceans",
       "pos": "n.",
       "zh": "甲殼類動物",
-      "note": "115-E4 認得 #64"
+      "note": "115-E4 認得 #64",
+      "kk": "[krʌˋsteʃənz]",
+      "example": "Crabs and lobsters are common examples of crustaceans.",
+      "exampleZh": "螃蟹和龍蝦是甲殼類動物常見的例子。",
+      "example2": "Some people are allergic to seafood, especially crustaceans.",
+      "example2Zh": "有些人對海鮮過敏，尤其是甲殼類動物。"
     },
     {
       "word": "filter feeders",
       "pos": "n.",
       "zh": "濾食性動物",
-      "note": "115-E4 認得 #65"
+      "note": "115-E4 認得 #65",
+      "kk": "[ˋfɪltɚ ˋfidɚz]",
+      "example": "Whales and clams are known as filter feeders in the ocean.",
+      "exampleZh": "鯨魚和蛤蜊在海洋中被稱為濾食性動物。",
+      "example2": "Filter feeders help keep the ocean water clean by eating tiny particles.",
+      "example2Zh": "濾食性動物透過吃微小顆粒來幫助保持海水乾淨。"
     },
     {
       "word": "baleen plates",
       "pos": "n.",
       "zh": "鯨鬚板",
-      "note": "115-E4 認得 #66"
+      "note": "115-E4 認得 #66",
+      "kk": "[bəˋlin plets]",
+      "example": "Blue whales use baleen plates in their mouths to catch small fish.",
+      "exampleZh": "藍鯨用嘴裡的鯨鬚板來捕捉小魚。",
+      "example2": "Baleen plates act like a comb to filter food from the seawater.",
+      "example2Zh": "鯨鬚板就像梳子一樣，用來從海水過濾食物。"
     },
     {
       "word": "breeding grounds",
