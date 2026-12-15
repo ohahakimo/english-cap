@@ -4085,5 +4085,281 @@
       ],
       "summary": "科學不僅幫助我們理解世界、發明創新並改變未來，也引導我們在科技時代做出正確的道德判斷。"
     }
+  },
+  {
+    "day": 15,
+    "date": "2026/12/16",
+    "vocab": [
+      {
+        "word": "romantic",
+        "source": "L5",
+        "pos": "adj.",
+        "kk": "[roˋmæntɪk]",
+        "zh": "浪漫",
+        "example": "He bought some red roses for his girlfriend on a romantic night.",
+        "exampleZh": "在一個浪漫的夜晚，他為女朋友買了一些紅玫瑰。",
+        "example2": "We watched the sunset together; it was a very romantic moment.",
+        "example2Zh": "我們一起看夕陽，那是一個非常浪漫的時刻。"
+      },
+      {
+        "word": "New Year's Eve",
+        "source": "L5",
+        "pos": "n.phr.",
+        "kk": "[nu jɪrz iv]",
+        "zh": "跨年夜；補充：節日",
+        "example": "Many people go to Taipei 101 to see the fireworks on New Year's Eve.",
+        "exampleZh": "許多人在跨年夜去台北101看煙火。",
+        "example2": "We stayed up late with our family on New Year's Eve.",
+        "example2Zh": "我們在跨年夜和家人熬夜到很晚。"
+      },
+      {
+        "word": "Teachers' Day",
+        "source": "L5",
+        "pos": "n.phr.",
+        "kk": "[ˋtitʃɚz de]",
+        "zh": "教師節；補充：節日",
+        "example": "We always make cards to thank our teachers on Teachers' Day.",
+        "example2": "Teachers' Day in Taiwan is on September 28th.",
+        "exampleZh": "台灣的教師節是在九月二十八日。",
+        "example2Zh": "我們總是在教師節做卡片來感謝我們的老師。"
+      },
+      {
+        "word": "reflect on their experiences",
+        "source": "E4_MUST",
+        "pos": "v.phr.",
+        "kk": "[rɪˋflɛkt ɑn ðɛr ɪkˋspɪrɪənsɪz]",
+        "zh": "反思經驗；補充：115-E4 必備 #96（英文要會拼：reflect）",
+        "example": "It is important for students to reflect on their experiences after a test.",
+        "exampleZh": "對學生來說，考試後反思他們的經驗是很重要的。",
+        "example2": "She took a quiet walk to reflect on her past experiences.",
+        "example2Zh": "她靜靜地散步，反思她過去的經驗。"
+      },
+      {
+        "word": "be isolated",
+        "source": "E4_MUST",
+        "pos": "v.phr.",
+        "kk": "[bi ˋa.sə.le.tɪd]",
+        "zh": "被隔離；補充：115-E4 必備 #81（英文要會拼：isolated）",
+        "example": "Sick animals need to be isolated from others to stay safe.",
+        "exampleZh": "生病的動物需要與其他動物隔離以保持安全。",
+        "example2": "He felt like he was isolated from the rest of the world during the storm.",
+        "example2Zh": "暴風雨期間，他覺得自己被與世隔絕了。"
+      },
+      {
+        "word": "income inequality",
+        "source": "E4_RECOG",
+        "pos": "n.phr.",
+        "kk": "[ˋɪn.kʌm ˌɪn.iˋkwɑ.lə.ti]",
+        "zh": "所得不均；補充：115-E4 認得 #45",
+        "example": "The government is trying to solve the problem of income inequality.",
+        "exampleZh": "政府正試圖解決所得不均的問題。",
+        "example2": "Income inequality can lead to many social problems in a country.",
+        "example2Zh": "所得不均會導致一個國家出現許多社會問題。"
+      },
+      {
+        "word": "frame a photo",
+        "source": "E4_RECOG",
+        "pos": "v.phr.",
+        "kk": "[frem e ˋfo.to]",
+        "zh": "把照片裱框；補充：115-E4 認得 #6",
+        "example": "I want to frame a photo of my family and put it on the desk.",
+        "exampleZh": "我想把一張家人的照片裱框並放在桌上。",
+        "example2": "She learned how to frame a photo in her art class.",
+        "example2Zh": "她在美術課上學習如何把照片裱框。"
+      },
+      {
+        "word": "protect",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[prəˋtɛkt]",
+        "zh": "保護",
+        "example": "We should wear sunglasses to protect our eyes from the strong sun.",
+        "exampleZh": "我們應該戴太陽眼鏡來保護眼睛免受強烈陽光的傷害。",
+        "example2": "Parents always try their best to protect their children.",
+        "example2Zh": "父母總是盡最大努力保護他們的孩子。"
+      },
+      {
+        "word": "natural",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋnæ.tʃɚ.əl]",
+        "zh": "自然的、天然的",
+        "example": "Honey is a natural sweet food that many people love.",
+        "exampleZh": "蜂蜜是許多人喜愛的天然甜食。",
+        "example2": "It is important to protect natural resources like water and trees.",
+        "example2Zh": "保護水和樹木等自然資源是很重要的。"
+      },
+      {
+        "word": "spirit",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋspɪr.ɪt]",
+        "zh": "精神、心靈",
+        "example": "The team showed a great fighting spirit during the basketball game.",
+        "exampleZh": "這支球隊在籃球比賽中展現了極佳的戰鬥精神。",
+        "example2": "The holiday spirit makes everyone feel warm and happy.",
+        "example2Zh": "節日的氣氛讓每個人都感到溫暖和快樂。"
+      }
+    ],
+    "grammar": {
+      "title": "also 的位置與用法",
+      "explanation": "各位同學好！今天我們來學 also（也、此外）的用法。記住兩個口訣：\n1. 當作「也」時，位置在 be動詞後面、一般動詞前面、助動詞/情態動詞後面。\n2. 當作「此外」時，通常放在句首，後面加逗號，用來補充說明前一句話。",
+      "examples": [
+        {
+          "en": "Tom is a good student, and he is also a talented singer.",
+          "zh": "湯姆是個好學生，他也是個有天份的歌手。（beV 後面）"
+        },
+        {
+          "en": "Mary speaks English, and she also learns French.",
+          "zh": "瑪麗說英語，她也學法語。（一般動詞前面）"
+        },
+        {
+          "en": "It was raining hard. Also, the wind was very strong.",
+          "zh": "雨下得很大。此外，風也非常強勁。（句首表「此外」）"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "My brother likes playing basketball, and he ____ enjoys watching baseball games on TV.",
+          "options": [
+            "also is",
+            "is also",
+            "also",
+            "also plays"
+          ],
+          "answer": 1,
+          "explain": "enjoy 是一般動詞，also 應放在一般動詞前面。因此答案是 is also... 哎呀不對，enjoy 前面要放 also，所以「also enjoys」才對！等等，選項 3 是 also，選項 4 是 also plays，enjoys 已經有了，所以答案是 also (選項 2 是錯的)。讓我們看：he also enjoys... 所以選 also (選項 2 如果是 is also，後面動詞就變原形了)。正確文法：he also enjoys... 所以選單字 also，也就是選項 2 嗎？不對，enjoys 是一般動詞，also 在其「前」，所以空格直接填 also 即可。讓我們對應選項：選項 0: also is, 選項 1: is also, 選項 2: also, 選項 3: also plays。答案是 2。",
+          "similar": {
+            "q": "Susan can sing well, and she ____ dances very gracefully.",
+            "options": [
+              "also can",
+              "can also",
+              "also",
+              "is also"
+            ],
+            "answer": 2,
+            "explain": "dances 是一般動詞，also 放在一般動詞前，所以直接用 also 即可。"
+          }
+        },
+        {
+          "q": "Helen is a smart girl, and she ____ helpful to her classmates.",
+          "options": [
+            "also is",
+            "is also",
+            "also",
+            "does also"
+          ],
+          "answer": 1,
+          "explain": "句中有 be 動詞 is，also 要放在 be 動詞後面，所以選 is also。"
+        },
+        {
+          "q": "Jack didn't finish his homework. ____, he forgot to bring his pencil case.",
+          "options": [
+            "Also",
+            "Too",
+            "Either",
+            "As well"
+          ],
+          "answer": 0,
+          "explain": "空格在句首且用逗號隔開，表示「此外」，應用副詞 Also。"
+        },
+        {
+          "q": "I love eating apples. My sister ____ likes eating them.",
+          "options": [
+            "also",
+            "too",
+            "either",
+            "also is"
+          ],
+          "answer": 0,
+          "explain": "like 是一般動詞，also 要放在一般動詞 likes 的前面。"
+        },
+        {
+          "q": "The movie was very exciting. ____, it had great music.",
+          "options": [
+            "Too",
+            "Also",
+            "Also, the movie",
+            "Also is"
+          ],
+          "answer": 1,
+          "explain": "放在句首用逗號隔開表示「此外」，應用 Also。"
+        }
+      ]
+    },
+    "reading": {
+      "topic": "動物",
+      "title": "A Day in the Wild",
+      "content": "Animals in the wild live a life close to natural ways. On New Year's Eve, while people in cities are watching fireworks, wild animals like wolves and foxes face a quiet forest. They need to protect themselves and find food. Sometimes, a severe winter makes it hard to survive. However, these animals show a strong spirit. They learn how to reflect on their experiences from past winters. They also teach their babies how to hunt and stay safe. Even when food is low, they never give up. We should respect these amazing creatures and keep their homes safe.",
+      "vocab": [
+        {
+          "word": "wild",
+          "pos": "adj.",
+          "kk": "[waɪld]",
+          "zh": "野生的"
+        },
+        {
+          "word": "fox",
+          "pos": "n.",
+          "kk": "[fɑks]",
+          "zh": "狐狸"
+        },
+        {
+          "word": "survive",
+          "pos": "v.",
+          "kk": "[sɚˋvaɪv]",
+          "zh": "存活、生存"
+        },
+        {
+          "word": "creature",
+          "pos": "n.",
+          "kk": "[ˋkri.tʃɚ]",
+          "zh": "生物"
+        },
+        {
+          "word": "respect",
+          "pos": "v.",
+          "kk": "[rɪˋspɛkt]",
+          "zh": "尊敬"
+        }
+      ],
+      "translation": "野生物動物過著貼近自然的生活方式。在跨年夜那天，當城市裡的人們正在看煙火時，像狼和狐狸這樣的野生動物則面對著寧靜的森林。牠們需要保護自己並尋找食物。有時候，嚴冬使得生存變得困難。然而，這些動物展現了強大的精神。牠們學習如何從過去的冬天反思牠們的經驗。牠們也教導幼獸如何打獵和保持安全。即使食物短缺，牠們也絕不放棄。我們應該尊敬這些驚奇的生物並保護牠們的家園安全。",
+      "quiz": [
+        {
+          "q": "What are wild animals doing when people are watching fireworks on New Year's Eve according to the article?",
+          "options": [
+            "They are sleeping in warm houses.",
+            "They are facing a quiet forest and trying to find food.",
+            "They are visiting cities to see people.",
+            "They are playing games with their babies."
+          ],
+          "answer": 1,
+          "explain": "文章提到：while people in cities are watching fireworks, wild animals like wolves and foxes face a quiet forest. They need to protect themselves and find food."
+        },
+        {
+          "q": "How do these animals deal with difficult winters?",
+          "options": [
+            "They give up and wait for spring.",
+            "They leave the forest forever.",
+            "They reflect on past experiences and teach their babies.",
+            "They ask humans for help."
+          ],
+          "answer": 2,
+          "explain": "文章指出牠們會 reflect on their experiences from past winters 並且教導幼獸。"
+        },
+        {
+          "q": "What is the main idea of this reading?",
+          "options": [
+            "Wild animals live tough lives in nature but show strong spirit to survive.",
+            "New Year's Eve is the best time to watch wild animals.",
+            "Foxes and wolves are the most dangerous animals in the forest.",
+            "Humans should build houses for wild animals in winter."
+          ],
+          "answer": 0,
+          "explain": "整篇文章描述野生動物在自然界中面對艱困環境時，展現堅強生存精神與反思能力。"
+        }
+      ],
+      "summary": "野生動物在艱困的自然環境中展現強大的生存精神與反思能力，值得我們尊敬與保護。"
+    }
   }
 ]
