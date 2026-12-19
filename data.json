@@ -4361,5 +4361,325 @@
       ],
       "summary": "野生動物在艱困的自然環境中展現強大的生存精神與反思能力，值得我們尊敬與保護。"
     }
+  },
+  {
+    "day": 16,
+    "date": "2026/12/20",
+    "vocab": [
+      {
+        "word": "around-the-clock",
+        "source": "L5",
+        "pos": "adj.",
+        "kk": "[əˋraʊnd-ðəˋklɑk]",
+        "zh": "不分晝夜、24小時全天候",
+        "example": "Convenience stores offer around-the-clock service for people in Taiwan.",
+        "exampleZh": "台灣的便利商店為民眾提供 24 小時全天候的服務。",
+        "example2": "The nurses took care of the sick boy around-the-clock.",
+        "example2Zh": "護理師們不分晝夜地照顧那個生病的男孩。"
+      },
+      {
+        "word": "Thanksgiving",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋθæŋks͵vɪvɪŋ]",
+        "zh": "感恩節（節日）",
+        "example": "Many families eat turkey together on Thanksgiving.",
+        "exampleZh": "許多家庭在感恩節一起吃火雞。",
+        "example2": "Thanksgiving is a time to thank people for their help.",
+        "example2Zh": "感恩節是一個感謝他人幫助的時刻。"
+      },
+      {
+        "word": "excuse for...",
+        "source": "L5",
+        "pos": "n.phr.",
+        "kk": "[ɪkˋskjuz fɔr]",
+        "zh": "……的藉口（如 excuse for being late（遲到的藉口））",
+        "example": "He had no good excuse for missing the important meeting.",
+        "exampleZh": "他錯過那場重要會議，沒有好的藉口。",
+        "example2": "Dog eating homework is a funny excuse for not doing it.",
+        "example2Zh": "狗吃掉作業是不寫作業的好笑藉口。"
+      },
+      {
+        "word": "a tenfold increase",
+        "source": "E4_MUST",
+        "pos": "n.phr.",
+        "kk": "[ə ˋtɛn͵fold ˋɪŋkris]",
+        "zh": "增加十倍（115-E4 必備 #57，英文要會拼：tenfold）",
+        "example": "The online shop saw a tenfold increase in sales this month.",
+        "exampleZh": "這家網路商店這個月的銷售量增加了十倍。",
+        "example2": "We hope to achieve a tenfold increase in our recycling rate.",
+        "example2Zh": "我們希望能達成回收率增加十倍的目標。"
+      },
+      {
+        "word": "a piece of cake",
+        "source": "E4_MUST",
+        "pos": "idiom",
+        "kk": "[ə pis ʌv kek]",
+        "zh": "易如反掌（115-E4 必備 #37，英文要會拼：cake）",
+        "example": "Don't worry about the English test; it will be a piece of cake for you.",
+        "exampleZh": "別擔心英文考試，對你來說易如反掌。",
+        "example2": "Fixing this computer problem is a piece of cake for him.",
+        "example2Zh": "修理這個電腦問題對他來說易如反掌。"
+      },
+      {
+        "word": "dietary supplements",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ˋdaɪə͵tɛri ˋsʌpləmənts]",
+        "zh": "營養補充品（115-E4 認得 #21）",
+        "example": "Some old people like to take dietary supplements to stay healthy.",
+        "exampleZh": "有些老人喜歡吃營養補充品來保持健康。",
+        "example2": "Always ask your doctor before you buy dietary supplements.",
+        "example2Zh": "買營養補充品之前，一定要先問你的醫生。"
+      },
+      {
+        "word": "insist on",
+        "source": "E4_RECOG",
+        "pos": "v.phr.",
+        "kk": "[ɪnˋsɪst ɑn]",
+        "zh": "堅持要…（115-E4 認得 #5）",
+        "example": "Mom insists on eating fresh vegetables every day.",
+        "exampleZh": "媽媽堅持每天都要吃新鮮蔬菜。",
+        "example2": "He insists on paying for dinner, even though I told him no.",
+        "example2Zh": "儘管我拒絕了，他還是堅持要付晚餐錢。"
+      },
+      {
+        "word": "market",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋmɑrkɪt]",
+        "zh": "市場",
+        "example": "My grandma goes to the traditional market to buy fresh fruit.",
+        "exampleZh": "我阿嬤去傳統市場買新鮮水果。",
+        "example2": "The night market is very popular with foreign tourists.",
+        "example2Zh": "夜市在國外遊客中非常受歡迎。"
+      },
+      {
+        "word": "culture",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋkʌltʃɚ]",
+        "zh": "文化",
+        "example": "Learning a new language helps you understand a new culture.",
+        "exampleZh": "學習新語言有助於你理解新文化。",
+        "example2": "Taiwanese culture is famous for its friendly people and night markets.",
+        "example2Zh": "台灣文化以友善的人民和夜市聞名。"
+      },
+      {
+        "word": "share",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[ʃɛr]",
+        "zh": "分享",
+        "example": "It is good manners to share food with your classmates.",
+        "exampleZh": "跟同學分享食物是好禮貌。",
+        "example2": "She likes to share her travel stories on social media.",
+        "example2Zh": "她喜歡在社群媒體上分享她的旅遊故事。"
+      }
+    ],
+    "grammar": {
+      "title": "also 的位置與用法",
+      "explanation": "各位同學好！「also」的意思是「也」或「此外」。它的放法有兩個重點要記住：1. 當作「也」時，要放在 be 動詞後面、一般動詞前面（記得：be後動前！）。2. 當作「此外、而且」放在句首時，後面通常要逗號隔開。",
+      "examples": [
+        {
+          "en": "Tina is a smart student, and she is also very kind.",
+          "zh": "蒂娜是個聰明的學生，而且她也非常善良。（be 動詞 is 後面）"
+        },
+        {
+          "en": "Kevin likes playing basketball, and he also plays baseball.",
+          "zh": "凱文喜歡打籃球，他也打棒球。（一般動詞 plays 前面）"
+        },
+        {
+          "en": "The food in the night market is delicious. Also, it is cheap.",
+          "zh": "夜市的食物很美味。此外，它也很便宜。（放在句首表此外）"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "My brother likes science, and he ____ studies hard for the exam.",
+          "options": [
+            "also studies",
+            "studies also",
+            "is also",
+            "also is"
+          ],
+          "answer": 0,
+          "explain": "「studies」是一般動詞，所以「also」要放在一般動詞的前面，因此選「also studies」。",
+          "similar": {
+            "q": "Judy can sing well, and she ____ dances nicely.",
+            "options": [
+              "dances also",
+              "also dances",
+              "is also",
+              "also can"
+            ],
+            "answer": 1,
+            "explain": "「dances」是一般動詞，也是放在動詞前面，故選「also dances」。"
+          }
+        },
+        {
+          "q": "Mr. Wang is an art teacher, and he ____ a basketball coach.",
+          "options": [
+            "also is",
+            "is also",
+            "plays also",
+            "also plays"
+          ],
+          "answer": 1,
+          "explain": "句子中使用 be 動詞 is，「also」要放在 be 動詞的後面，因此選「is also」。",
+          "similar": {
+            "q": "The test was difficult, and the classroom ____ very noisy.",
+            "options": [
+              "also was",
+              "was also",
+              "is also",
+              "also is"
+            ],
+            "answer": 1,
+            "explain": "配合過去式的 be 動詞 was，「also」要放在 was 後面，故選「was also」。"
+          }
+        },
+        {
+          "q": "Learning English is very useful for your future. ____, it can help you make friends around the world.",
+          "options": [
+            "Also",
+            "Too",
+            "Either",
+            "As well"
+          ],
+          "answer": 0,
+          "explain": "空格在句首且後面有逗號，用來補充說明「此外」，應使用「Also」。",
+          "similar": {
+            "q": "Visiting museums is fun. ____, you can learn a lot of history there.",
+            "options": [
+              "Also",
+              "Too",
+              "To",
+              "Or"
+            ],
+            "answer": 0,
+            "explain": "句首表「此外」，應填入 Also。"
+          }
+        },
+        {
+          "q": "Emily doesn't like eating meat, and she ____ doesn't like milk.",
+          "options": [
+            "also",
+            "too",
+            "either",
+            "neither"
+          ],
+          "answer": 0,
+          "explain": "在否定句中，想要表達「也」時，also 可以放在助動詞 doesn't 後面、一般動詞 like 前面。",
+          "similar": {
+            "q": "Peter didn't pass the quiz, and he ____ missed the bus.",
+            "options": [
+              "also",
+              "too",
+              "either",
+              "so"
+            ],
+            "answer": 0,
+            "explain": "肯定語氣中接「也」且位於動詞前，使用 also。"
+          }
+        },
+        {
+          "q": "Which sentence is CORRECT? (哪一個句子是正確的？)",
+          "options": [
+            "Ben is also a good basketball player.",
+            "Ben also is a good basketball player.",
+            "Ben plays baseball also.",
+            "Also Ben is my best friend."
+          ],
+          "answer": 0,
+          "explain": "選項 A 的 also 放在 be 動詞 is 後面，完全正確！選項 B 的 also 位置錯誤；選項 C 的 also 不適合放在句尾；選項 D 若放在句首表示「此外」，應用逗號隔開。",
+          "similar": {
+            "q": "Which sentence is CORRECT? (哪一個句子是正確的？)",
+            "options": [
+              "She likes apples also.",
+              "She also likes apples.",
+              "Also she likes apples.",
+              "She is likes also."
+            ],
+            "answer": 1,
+            "explain": "also 放在一般動詞 likes 前面，故選項 B 正確。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "文化",
+      "title": "Sharing Our Culture with the World",
+      "content": "Culture is what makes a country special. In Taiwan, night markets and traditional festivals like Thanksgiving-like family reunions are around-the-clock parts of our colorful life. Learning foreign culture is like opening a window to a new world. When we share our own food and stories, we find out that making friends is a piece of cake. Also, we can gain a tenfold increase in happiness when we understand each other better. Let's keep exploring and sharing our lovely traditions with everyone around the globe!",
+      "vocab": [
+        {
+          "word": "special",
+          "pos": "adj.",
+          "kk": "[ˋspɛʃəl]",
+          "zh": "特別的"
+        },
+        {
+          "word": "colorful",
+          "pos": "adj.",
+          "kk": "[ˋkʌlɚfəl]",
+          "zh": "多彩的、豐富的"
+        },
+        {
+          "word": "window",
+          "pos": "n.",
+          "kk": "[ˋwɪndo]",
+          "zh": "窗戶"
+        },
+        {
+          "word": "story",
+          "pos": "n.",
+          "kk": "[ˋstɔrɪ]",
+          "zh": "故事"
+        },
+        {
+          "word": "explore",
+          "pos": "v.",
+          "kk": "[ɪkˋsplɔr]",
+          "zh": "探索"
+        }
+      ],
+      "translation": "文化是一個國家之所以特別的地方。在台灣，夜市以及像家庭團聚這樣的傳統節日，是我們多采多姿生活中不可或缺的一部分。學習外國文化就像是打開一扇通往新世界的窗戶。當我們分享自己的食物與故事時，我們會發現交朋友是易如反掌的事。此外，當我們更好地理解彼此時，我們的快樂也能增加十倍。讓我們繼續探索，並與全球的每個人分享我們可愛的傳統吧！",
+      "quiz": [
+        {
+          "q": "According to the article, what makes a country special?",
+          "options": [
+            "Its tall buildings",
+            "Its culture",
+            "Its weather",
+            "Its money"
+          ],
+          "answer": 1,
+          "explain": "文章第一句開宗明義提到「Culture is what makes a country special.（文化是一個國家之所以特別的地方）」，故選 B。"
+        },
+        {
+          "q": "What does the author say about learning foreign culture?",
+          "options": [
+            "It is a piece of cake.",
+            "It is like opening a window to a new world.",
+            "It brings a tenfold increase in homework.",
+            "It is around-the-clock work."
+          ],
+          "answer": 1,
+          "explain": "文章中提到「Learning foreign culture is like opening a window to a new world.（學習外國文化就像是打開一扇通往新世界的窗戶）」，故選 B。"
+        },
+        {
+          "q": "Which of the following is TRUE about the reading?",
+          "options": [
+            "Taiwanese night markets are mentioned as part of our life.",
+            "Sharing food is very difficult.",
+            "We should stop exploring new traditions.",
+            "Foreign cultures are not important."
+          ],
+          "answer": 0,
+          "explain": "文章提到「In Taiwan, night markets and traditional festivals... are around-the-clock parts of our colorful life.」，可知台灣夜市被提及為生活的一部分，故選 A。"
+        }
+      ],
+      "summary": "透過分享食物、故事與傳統文化，我們能增進彼此了解、結交朋友並收穫加倍的快樂。"
+    }
   }
 ]
