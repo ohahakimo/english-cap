@@ -4681,5 +4681,324 @@
       ],
       "summary": "透過分享食物、故事與傳統文化，我們能增進彼此了解、結交朋友並收穫加倍的快樂。"
     }
+  },
+  {
+    "day": 17,
+    "date": "2026/12/21",
+    "vocab": [
+      {
+        "word": "go camping",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[go ˋkæmpɪŋ]",
+        "zh": "露營",
+        "example": "We like to go camping in the mountains on weekends.",
+        "exampleZh": "我們喜歡在週末去山上露營。",
+        "example2": "Did you go camping with your family last summer?",
+        "example2Zh": "你去年夏天和家人去露營了嗎？"
+      },
+      {
+        "word": "leave for",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[liv fɔr]",
+        "zh": "出發前往",
+        "example": "They will leave for Japan tomorrow morning.",
+        "example2": "He packed his bags and left for the airport.",
+        "exampleZh": "他們明天早上將出發前往日本。"
+      },
+      {
+        "word": "wild animal",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[waɪld ˋænɪməl]",
+        "zh": "野生動物",
+        "example": "A bear is a wild animal, so we shouldn't get too close to it.",
+        "exampleZh": "熊是野生動物，所以我們不應該靠它太近。",
+        "example2": "We saw many wild animals during our trip to Africa.",
+        "example2Zh": "我們在非洲旅行時看到了許多野生動物。"
+      },
+      {
+        "word": "a rare but deadly disease",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[ə rɛr bʌt ˋdɛdli dɪˋziz]",
+        "zh": "罕見但致命的疾病",
+        "example": "Scientists are trying to find a cure for a rare but deadly disease.",
+        "exampleZh": "科學家們正試圖尋找治療一種罕見但致命疾病的方法。",
+        "example2": "The old man passed away from a rare but deadly disease.",
+        "example2Zh": "這位老人因一種罕見但致命的疾病而過世。"
+      },
+      {
+        "word": "mutual support",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[ˋmjutʃuəl səˋpɔrt]",
+        "zh": "互相扶持",
+        "example": "Good friends always offer mutual support in hard times.",
+        "exampleZh": "好朋友在困難時總是互相扶持。",
+        "example2": "Teamwork is all about trust and mutual support.",
+        "example2Zh": "團隊合作的核心就是信任與互相扶持。"
+      },
+      {
+        "word": "the Southern Hemisphere",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ðə ˋsʌðɚn ˋhɛmɪsˌfɪr]",
+        "zh": "南半球",
+        "example": "Australia is located in the Southern Hemisphere.",
+        "exampleZh": "澳洲位於南半球。",
+        "example2": "When it is winter in the Northern Hemisphere, it is summer in the Southern Hemisphere.",
+        "example2Zh": "當北半球是冬天時，南半球則是夏天。"
+      },
+      {
+        "word": "evacuate residents",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ɪˋvækjueɪt ˋrɛzədənts]",
+        "zh": "疏散居民",
+        "example": "The typhoon was coming, so the police had to evacuate residents quickly.",
+        "exampleZh": "颱風就要來了，所以警方必須迅速疏散居民。",
+        "example2": "The government planned to evacuate residents before the volcano erupted.",
+        "example2Zh": "政府計劃在火山爆發前疏散居民。"
+      },
+      {
+        "word": "healthy",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋhɛlθi]",
+        "zh": "健康的",
+        "example": "Eating more vegetables can help you stay healthy.",
+        "exampleZh": "多吃蔬菜能幫助你保持健康。",
+        "example2": "He exercises every day to keep a healthy body.",
+        "example2Zh": "他每天運動以保持健康的身體。"
+      },
+      {
+        "word": "practice",
+        "source": "2000",
+        "pos": "v. / n.",
+        "kk": "[ˋpræktɪs]",
+        "zh": "練習",
+        "example": "You need to practice speaking English every day.",
+        "exampleZh": "你需要每天練習說英語。",
+        "example2": "Practice makes perfect; don't give up.",
+        "example2Zh": "熟能生巧；不要放棄。"
+      },
+      {
+        "word": "energy",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋɛnɚdʒɪ]",
+        "zh": "活力、能量",
+        "example": "Children usually have a lot of energy after a good sleep.",
+        "exampleZh": "孩子們在睡飽後通常有很多活力。",
+        "example2": "Playing sports helps me burn energy and feel happy.",
+        "example2Zh": "做運動幫我消耗體力並感到快樂。"
+      }
+    ],
+    "grammar": {
+      "title": "感官動詞用法 (see, hear, watch, listen to, feel)",
+      "explanation": "當我們使用感官動詞（如 see 看見、hear 聽到、watch 觀看、feel 感覺）時，後面接受詞，再接動作有兩種表現方式：若強調動作正在進行（或是看到一部分過程），用原形動詞 (V)；若強調動作正在進行中（強調當下的畫面），用現在分詞 (V-ing)。注意：絕不能用過去式動詞喔！",
+      "examples": [
+        {
+          "en": "I saw him run across the street.",
+          "zh": "我看到他跑過馬路（強調看到整個過程）。"
+        },
+        {
+          "en": "I saw him running across the street.",
+          "zh": "我看到他正在跑過馬路（強調當下正在進行的動作）。"
+        },
+        {
+          "en": "She heard someone singing in the room.",
+          "zh": "她聽到有人正在房間裡唱歌。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Look! I see the little boy ____ in the park happily.",
+          "options": [
+            "play",
+            "played",
+            "plays",
+            "playing"
+          ],
+          "answer": 3,
+          "explain": "解析：句中有 \"Look!\" 提示我們動作正在進行，因此感官動詞 see 後面要接現在分詞 (V-ing) 表達「正在做某事」，故選 playing。",
+          "similar": {
+            "q": "Listen! Can you hear the birds ____ in the tall tree?",
+            "options": [
+              "sing",
+              "sang",
+              "sings",
+              "to sing"
+            ],
+            "answer": 0,
+            "explain": "解析：聽到鳥兒在唱歌的整體過程，hear 後面也可以接原形動詞 sing（或 singing）。此題正確答案為選項 A 的原形動詞。"
+          }
+        },
+        {
+          "q": "My mom watched me ____ my homework before she went to bed.",
+          "options": [
+            "finish",
+            "finished",
+            "finishing",
+            "to finish"
+          ],
+          "answer": 0,
+          "explain": "解析：watched 是感官動詞，強調完成作業的整個過程，後面可接原形動詞 finish。",
+          "similar": {
+            "q": "Did you watch the players ____ basketball on the playground just now?",
+            "options": [
+              "plays",
+              "played",
+              "playing",
+              "to play"
+            ],
+            "answer": 2,
+            "explain": "解析：強調看到球員們「正在」打籃球的畫面，watch 後面接 V-ing (playing)。"
+          }
+        },
+        {
+          "q": "The earthquake was so strong that we could feel the ground ____.",
+          "options": [
+            "shake",
+            "shook",
+            "shaken",
+            "shaking"
+          ],
+          "answer": 3,
+          "explain": "解析：feel 是感官動詞，感覺到地面「正在」晃動，因此用現在分詞 shaking 表現動態過程（用原形 shake 亦可，但選項中常見 V-ing）。",
+          "similar": {
+            "q": "She felt a bug ____ on her arm and screamed.",
+            "options": [
+              "crawl",
+              "crawled",
+              "crawling",
+              "crawls"
+            ],
+            "answer": 2,
+            "explain": "解析：感覺到一隻蟲正在手臂上爬，用現在分詞 crawling。"
+          }
+        },
+        {
+          "q": "I heard my sister ____ her favorite song in her bedroom yesterday.",
+          "options": [
+            "sing",
+            "sang",
+            "sung",
+            "to sing"
+          ],
+          "answer": 0,
+          "explain": "解析：heard 是感官動詞，後面接原形動詞 sing 來表示聽到她唱歌這件事。",
+          "similar": {
+            "q": "We heard someone ____ the door loudly at midnight.",
+            "options": [
+              "knock",
+              "knocked",
+              "knocks",
+              "to knock"
+            ],
+            "answer": 0,
+            "explain": "解析：聽到有人敲門，用原形動詞 knock。"
+          }
+        },
+        {
+          "q": "Ben watched his cat ____ after a butterfly in the garden.",
+          "options": [
+            "run",
+            "ran",
+            "to run",
+            "runs"
+          ],
+          "answer": 0,
+          "explain": "解析：watched 為感官動詞，後面接原形動詞 run 表示觀看貓咪追逐蝴蝶的過程。",
+          "similar": {
+            "q": "Did you see anyone ____ into the office a minute ago?",
+            "options": [
+              "walk",
+              "walked",
+              "walks",
+              "walking"
+            ],
+            "answer": 3,
+            "explain": "解析：看到有人正在走進辦公室，用現在分詞 walking。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "運動",
+      "title": "A Healthy Day with Sports",
+      "content": "Playing sports is a great way to stay healthy and happy. Every weekend, John likes to go camping with his friends near the mountains. Before they leave for the trip, they always check their gear and prepare enough healthy food. In the morning, they love to run and play ball games, which helps them burn a lot of energy. Sometimes, they even see wild animals running through the trees. John says that sports give him mutual support and teamwork skills with his friends. They practice hard and enjoy every moment together. Staying active makes their lives full of joy.",
+      "vocab": [
+        {
+          "word": "gear",
+          "pos": "n.",
+          "kk": "[gɪr]",
+          "zh": "裝備"
+        },
+        {
+          "word": "teamwork",
+          "pos": "n.",
+          "kk": "[ˋtim͵wɝk]",
+          "zh": "團隊合作"
+        },
+        {
+          "word": "moment",
+          "pos": "n.",
+          "kk": "[ˋmomənt]",
+          "zh": "時刻"
+        },
+        {
+          "word": "joy",
+          "pos": "n.",
+          "kk": "[dʒɔɪ]",
+          "zh": "快樂"
+        },
+        {
+          "word": "active",
+          "pos": "adj.",
+          "kk": "[ˋæktɪv]",
+          "zh": "活躍的"
+        }
+      ],
+      "translation": "從事運動是保持健康與快樂的好方法。每個週末，約翰喜歡和朋友去山附近露營。在他們出發去旅行之前，他們總是檢查裝備並準備足夠的健康食物。早晨時，他們喜歡跑步和打球，這幫助他們消耗許多精力。有時，他們甚至會看到野生動物在樹林間奔跑。約翰說，運動帶給他和朋友互相扶持的團隊合作技巧。他們努力練習並享受在一起的每一個時刻。保持活躍讓他們的生活充滿喜悅。",
+      "quiz": [
+        {
+          "q": "What does John like to do with his friends every weekend?",
+          "options": [
+            "Go camping near the mountains",
+            "Stay at home and watch TV",
+            "Leave for the city to shop",
+            "Clean up the campsite"
+          ],
+          "answer": 0,
+          "explain": "解析：根據文章第二句 “Every weekend, John likes to go camping with his friends near the mountains.” 可知他喜歡去山邊露營。"
+        },
+        {
+          "q": "Why do John and his friends play ball games and run in the morning?",
+          "options": [
+            "To find wild animals",
+            "To burn a lot of energy",
+            "To catch a bus",
+            "To wait for their parents"
+          ],
+          "answer": 1,
+          "explain": "解析：文章提到 “run and play ball games, which helps them burn a lot of energy”，因此是為了消耗大量精力。"
+        },
+        {
+          "q": "Which of the following is TRUE according to the reading?",
+          "options": [
+            "John hates sports because they are boring.",
+            "They never check their gear before leaving.",
+            "Sports help John and his friends build teamwork.",
+            "They only see domestic animals in the forest."
+          ],
+          "answer": 2,
+          "explain": "解析：文章提及 “John says that sports give him mutual support and teamwork skills”，證明運動幫助他們建立團隊合作。"
+        }
+      ],
+      "summary": "運動不僅能保持健康與消耗精力，還能透過團隊合作帶給人們快樂與互相扶持的力量。"
+    }
   }
 ]
