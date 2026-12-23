@@ -5000,5 +5000,332 @@
       ],
       "summary": "運動不僅能保持健康與消耗精力，還能透過團隊合作帶給人們快樂與互相扶持的力量。"
     }
+  },
+  {
+    "day": 18,
+    "date": "2026/12/24",
+    "vocab": [
+      {
+        "word": "out of luck",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[aʊt ʌv lʌk]",
+        "zh": "運氣差",
+        "example": "We were out of luck and missed the last train.",
+        "exampleZh": "我們運氣真差，錯過了末班車。",
+        "example2": "If you don't have a ticket, you are out of luck.",
+        "example2Zh": "如果你沒有票，那就運氣不好囉。",
+        "supplement": "反義：in luck / lucky"
+      },
+      {
+        "word": "Tomb Sweeping Day",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[tum ˋswipɪŋ de]",
+        "zh": "清明節",
+        "example": "People usually visit their ancestors' graves on Tomb Sweeping Day.",
+        "exampleZh": "人們通常在清明節掃墓。",
+        "example2": "We have a long weekend for Tomb Sweeping Day this year.",
+        "example2Zh": "我們今年清明節有連續假期。",
+        "supplement": "節日"
+      },
+      {
+        "word": "blow out",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[blo aʊt]",
+        "zh": "吹熄",
+        "example": "Make a wish and blow out the candles.",
+        "exampleZh": "許個願，然後把蠟燭吹熄。",
+        "example2": "The strong wind blew out the campfire.",
+        "example2Zh": "強風把營火吹熄了。",
+        "supplement": "如吹熄蠟燭"
+      },
+      {
+        "word": "commitment to simple living",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[kəˋmɪtmənt tu ˋsɪmpəl ˋlɪvɪŋ]",
+        "zh": "致力於簡樸生活",
+        "example": "His commitment to simple living inspires many people.",
+        "exampleZh": "他致力於簡樸生活的態度啟發了許多人。",
+        "example2": "We should show our commitment to simple living by using less plastic.",
+        "example2Zh": "我們應該藉由減少使用塑膠來展現我們對簡樸生活的投入。",
+        "supplement": "115-E4 必備 #66（英文要會拼：commitment）"
+      },
+      {
+        "word": "social interactions",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[ˋsoʃəl ɪntəˋrækʃənz]",
+        "zh": "社交互動",
+        "example": "Social interactions are important for teenagers.",
+        "exampleZh": "社交互動對青少年來說很重要。",
+        "example2": "Too much screen time can reduce face-to-face social interactions.",
+        "example2Zh": "過多的螢幕時間會減少面對面的社交互動。",
+        "supplement": "115-E4 必備 #49（英文要會拼：interactions）"
+      },
+      {
+        "word": "discard old clothes",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[dɪˋskɑrd old kloz]",
+        "zh": "丟棄舊衣",
+        "example": "Instead of throwing them away, you can donate rather than discard old clothes.",
+        "exampleZh": "與其丟掉，你可以捐贈而不是丟棄舊衣。",
+        "example2": "She decided to clean her closet and discard old clothes.",
+        "example2Zh": "她決定清理衣櫃並丟棄舊衣。",
+        "supplement": "115-E4 認得 #24"
+      },
+      {
+        "word": "a firm surface",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ə fɝm ˋsɝfɪs]",
+        "zh": "堅實的表面",
+        "example": "Please put the heavy box on a firm surface.",
+        "exampleZh": "請把這個重箱子放在堅實的表面上。",
+        "example2": "A good bed needs a firm surface to support your back.",
+        "example2Zh": "一張好床需要有堅實的表面來支撐你的背部。",
+        "supplement": "115-E4 認得 #60"
+      },
+      {
+        "word": "digital",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋdɪdʒɪtəl]",
+        "zh": "數位的、數字的",
+        "example": "We live in a digital world today.",
+        "exampleZh": "我們今天生活在一個數位化的世界裡。",
+        "example2": "Please take a look at the digital clock on the wall.",
+        "example2Zh": "請看一下牆上的數位時鐘。"
+      },
+      {
+        "word": "device",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[dɪˋvaɪs]",
+        "zh": "裝置、設備",
+        "example": "This electronic device makes our life much easier.",
+        "example2": "Make sure you turn off all electronic devices before sleeping.",
+        "exampleZh": "這個電子設備讓我們的生活便利許多。",
+        "example2Zh": "睡覺前請確保關閉所有電子設備。"
+      },
+      {
+        "word": "network",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋnɛt͵wɝk]",
+        "zh": "網路、網狀系統",
+        "example": "The computer network is down right now.",
+        "exampleZh": "電腦網路現在故障了。",
+        "example2": "Social networks help people stay in touch easily.",
+        "example2Zh": "社群網路幫助人們輕鬆保持聯繫。"
+      }
+    ],
+    "grammar": {
+      "title": "before 的詞性與句型",
+      "explanation": "各位同學好！今天我們來學『before』這個超級實用的字。它有兩種常見身份：1. 當「介系詞 (prep.)」時，後面要接動名詞（V-ing），表示「在……之前」（例如：before going to bed 睡覺前）；2. 當「連接詞 (conj.)」時，後面要接一個完整的子句（主詞＋動詞），表示「在……之前發生某事」（例如：before I go to bed 在我上床睡覺以前）。只要搞清楚後面接的是動名詞還是完整句子，就絕對不會考錯囉！",
+      "examples": [
+        {
+          "en": "Wash your hands before eating dinner.",
+          "zh": "吃晚餐前請先洗手。（before 作介系詞，後接動名詞 eating）"
+        },
+        {
+          "en": "Wash your hands before you eat dinner.",
+          "zh": "在你吃晚餐前請先洗手。（before 作連接詞，後接完整句子 you eat dinner）"
+        },
+        {
+          "en": "He checked his email before leaving the office.",
+          "zh": "他在離開辦公室之前檢查了電子郵件。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "You should finish your homework ____ you play video games.",
+          "options": [
+            "before",
+            "after",
+            "during",
+            "while"
+          ],
+          "answer": 0,
+          "explain": "空格後方「you play video games」是一個完整的句子（主詞 you + 動詞 play），因此需要用連接詞 before 來連接前後兩個子句，表示「在你玩電動之前」。",
+          "similar": {
+            "q": "Please turn off the lights ____ you leave the classroom.",
+            "options": [
+              "during",
+              "before",
+              "after",
+              "while"
+            ],
+            "answer": 1,
+            "explain": "「you leave the classroom」是完整句子，故選連接詞 before（在……之前）。"
+          }
+        },
+        {
+          "q": "Kevin always drinks a glass of warm milk ____ going to bed.",
+          "options": [
+            "after",
+            "before",
+            "because",
+            "if"
+          ],
+          "answer": 1,
+          "explain": "空格後方接的是動名詞短語「going to bed」，因此前面要搭配介系詞 before，表「在……之前」。",
+          "similar": {
+            "q": "Remember to check your answers ____ handing in the test paper.",
+            "options": [
+              "before",
+              "when",
+              "although",
+              "because"
+            ],
+            "answer": 0,
+            "explain": "「handing in...」是動名詞片語，前面需用介系詞 before。"
+          }
+        },
+        {
+          "q": "____ she went to Taipei, she called her mother to say goodbye.",
+          "options": [
+            "Before",
+            "If",
+            "Because",
+            "Although"
+          ],
+          "answer": 0,
+          "explain": "句意為「在她去台北之前，她打電話給媽媽道別」。空格後接完整子句「she went to Taipei」，故選連接詞 Before。",
+          "similar": {
+            "q": "____ he bought the new phone, he compared prices online.",
+            "options": [
+              "Before",
+              "While",
+              "Because",
+              "Though"
+            ],
+            "answer": 0,
+            "explain": "「he bought the new phone」是完整句子，表「在他買新手機之前」，故選 Before。"
+          }
+        },
+        {
+          "q": "I always brush my teeth ____ meals to keep them healthy.",
+          "options": [
+            "before",
+            "until",
+            "since",
+            "while"
+          ],
+          "answer": 0,
+          "explain": "「meals」是名詞，before 除了接動名詞外，也可以直接接名詞（如 before meals / before breakfast），表示「在飯前」。",
+          "similar": {
+            "q": "Take this medicine ____ bedtime to help you sleep better.",
+            "options": [
+              "before",
+              "during",
+              "while",
+              "until"
+            ],
+            "answer": 0,
+            "explain": "「bedtime」是名詞，表示在就寢時間之前，故用 before。"
+          }
+        },
+        {
+          "q": "The sun had set ____ we reached the top of the mountain.",
+          "options": [
+            "before",
+            "after",
+            "because",
+            "if"
+          ],
+          "answer": 0,
+          "explain": "空格後接完整句子「we reached...」，且句意指「在我們抵達山頂之前，太陽就已經下山了」，故選連接詞 before。",
+          "similar": {
+            "q": "The rain stopped ____ we got home.",
+            "options": [
+              "before",
+              "after",
+              "while",
+              "since"
+            ],
+            "answer": 0,
+            "explain": "結合上下文與子句結構，表示「在我们到家之前雨就停了」，選 before。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "科技",
+      "title": "The Power of Digital Devices",
+      "content": "Today, digital devices play a very important role in our daily lives. Whether we are studying, working, or having social interactions, we rely heavily on computer networks and smartphones. Before smart phones became popular, people had to use traditional letters or public phones to talk to friends who were far away. Now, with just a simple touch, we can connect with anyone instantly. However, too much screen time can also make us out of luck in terms of health, causing poor eyesight or a lack of face-to-face communication. Therefore, finding a balance is the key to enjoying modern technology.",
+      "vocab": [
+        {
+          "word": "role",
+          "pos": "n.",
+          "kk": "[rol]",
+          "zh": "角色、作用"
+        },
+        {
+          "word": "rely",
+          "pos": "v.",
+          "kk": "[rɪˋlaɪ]",
+          "zh": "依賴、依靠"
+        },
+        {
+          "word": "instantly",
+          "pos": "adv.",
+          "kk": "[ˋɪnstəntli]",
+          "zh": "立即、馬上"
+        },
+        {
+          "word": "eyesight",
+          "pos": "n.",
+          "kk": "[ˋaɪ͵saɪt]",
+          "zh": "視力"
+        },
+        {
+          "word": "technology",
+          "pos": "n.",
+          "kk": "[tɛkˋnɑlədʒɪ]",
+          "zh": "科技"
+        }
+      ],
+      "translation": "今天，數位設備在我們的日常生活中扮演著非常重要的角色。無論我們是在學習、工作還是進行社交互動，我們都極度依賴電腦網路和智慧型手機。在智慧型手機普及之前，人們必須使用傳統信件或公共電話與遠方的朋友通話。現在，只需輕輕一觸，我們就能立即與任何人聯繫。然而，過多的螢幕時間也可能讓我們的健康運氣變差，導致視力不良或缺乏面對面的溝通。因此，找到平衡點是享受現代科技的關鍵。",
+      "quiz": [
+        {
+          "q": "According to the article, what did people use before smartphones became popular?",
+          "options": [
+            "Digital clocks and smart TVs",
+            "Traditional letters or public phones",
+            "Computers and network cables",
+            "Social networks only"
+          ],
+          "answer": 1,
+          "explain": "文章中提到「Before smart phones became popular, people had to use traditional letters or public phones to talk to friends...」，因此選傳統信件或公用電話。"
+        },
+        {
+          "q": "What is one possible bad result of too much screen time mentioned in the text?",
+          "options": [
+            "Better eyesight",
+            "More face-to-face talks",
+            "Poor eyesight",
+            "Higher income"
+          ],
+          "answer": 2,
+          "explain": "文章指出過多螢幕時間會導致「poor eyesight or a lack of face-to-face communication」（視力不良或缺乏面對面溝通），故選 poor eyesight。"
+        },
+        {
+          "q": "What is the key to enjoying modern technology according to the writer?",
+          "options": [
+            "Finding a balance",
+            "Buying more digital devices",
+            "Stopping all social interactions",
+            "Throwing away old clothes"
+          ],
+          "answer": 0,
+          "explain": "文章結尾提到「therefore, finding a balance is the key to enjoying modern technology」，故選找到平衡。"
+        }
+      ],
+      "summary": "善用數位設備帶來便利的同時，也別忘了維持健康與生活的平衡。"
+    }
   }
 ]
