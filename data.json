@@ -5327,5 +5327,215 @@
       ],
       "summary": "善用數位設備帶來便利的同時，也別忘了維持健康與生活的平衡。"
     }
+  },
+  {
+    "day": 19,
+    "date": "2026/12/26",
+    "vocab": [
+      {
+        "word": "sense of belonging",
+        "source": "L5",
+        "pos": "n.phr.",
+        "kk": "[sɛns ʌv bəˋlɔŋɪŋ]",
+        "zh": "歸屬感",
+        "example": "Joining the school club gave him a strong sense of belonging.",
+        "exampleZh": "加入學校社團給了他強烈的歸屬感。",
+        "example2": "Good friends can help you build a sense of belonging in a new place.",
+        "example2Zh": "好朋友能幫你在一個新地方建立歸屬感。"
+      },
+      {
+        "word": "Christmas Eve",
+        "source": "L5",
+        "pos": "n.phr.",
+        "kk": "[ˋkrɪsməs iv]",
+        "zh": "聖誕夜；補充：節日",
+        "example": "We usually get together with family on Christmas Eve.",
+        "exampleZh": "我們通常在聖誕夜和家人聚在一起。",
+        "example2": "The children hung up their stockings on Christmas Eve.",
+        "example2Zh": "孩子們在聖誕夜掛上了他們的襪子。"
+      },
+      {
+        "word": "May God bless you.",
+        "source": "L5",
+        "pos": "sentence",
+        "kk": "[me gɑd blɛs ju]",
+        "zh": "神祝福你；補充：常用祝福語",
+        "example": "May God bless you and your family with peace and health.",
+        "example2": "May God bless you on your long journey.",
+        "exampleZh": "願上帝在你漫長的旅途中祝福你。",
+        "exampleZh2": "願上帝賜予你和你的家人平安與健康。"
+      },
+      {
+        "word": "be integral to",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[bi ˋɪntɪgrəl tu]",
+        "zh": "是…不可或缺的一部分；補充：115-E4 必備 #71（英文要會拼：integral）",
+        "example": "Teamwork is integral to a successful project.",
+        "exampleZh": "團隊合作是成功專案不可或缺的一部分。",
+        "example2": "Water is integral to all living things on Earth.",
+        "example2Zh": "水是地球上所有生物不可或缺的一部分。"
+      },
+      {
+        "word": "be persecuted for their beliefs",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[bi ˋpɝsɪ͵kjutɪd fɔr ðɛr bɪˋlifs]",
+        "zh": "因信仰遭受迫害；補充：115-E4 必備 #69（英文要會拼：persecuted）",
+        "example": "In history, some people were persecuted for their beliefs.",
+        "exampleZh": "歷史上，有些人因他們的信仰而遭受迫害。",
+        "example2": "Everyone has the right not to be persecuted for their beliefs.",
+        "example2Zh": "每個人都有權利不因其信仰而遭受迫害。"
+      },
+      {
+        "word": "a pay raise",
+        "source": "E4_RECOG",
+        "pos": "n.phr.",
+        "kk": "[ə pe rez]",
+        "zh": "加薪；補充：115-E4 認得 #43",
+        "example": "He hopes to get a pay raise after working hard all year.",
+        "exampleZh": "他希望能在一整年努力工作後得到加薪。",
+        "example2": "The boss refused her request for a pay raise.",
+        "example2Zh": "老闆拒絕了她加薪的要求。"
+      },
+      {
+        "word": "one-room schoolhouses",
+        "source": "E4_RECOG",
+        "pos": "n.phr.",
+        "kk": "[wʌn rum ˋskul͵haʊsɪz]",
+        "zh": "單一教室的校舍；補充：115-E4 認得 #86",
+        "example": "In the past, many children in the countryside studied in one-room schoolhouses.",
+        "exampleZh": "過去，鄉下的許多孩子都在單一教室的校舍裡讀書。",
+        "example2": "One-room schoolhouses are rare to see nowadays.",
+        "example2Zh": "現在單一教室的校舍已經很少見了。"
+      },
+      {
+        "word": "habit",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋhæbɪt]",
+        "zh": "習慣",
+        "example": "Reading before bed is a good habit.",
+        "exampleZh": "睡前閱讀是一個好習慣。",
+        "example2": "He is trying to break his bad habit of staying up late.",
+        "example2Zh": "他正在試著戒掉熬夜的壞習慣。"
+      },
+      {
+        "word": "choice",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[tʃɔɪs]",
+        "zh": "選擇",
+        "example": "You have to make a choice between the two books.",
+        "exampleZh": "你必須這兩本書中做出選擇。",
+        "example2": "It was a difficult choice, but she made it.",
+        "example2Zh": "這是一個艱難的選擇，但她做出了決定。"
+      },
+      {
+        "word": "simple",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋsɪmpəl]",
+        "zh": "簡單的",
+        "example": "This math problem is very simple; even kids can solve it.",
+        "exampleZh": "這題數學非常簡單，連小孩都能解開。",
+        "example2": "I prefer a simple lifestyle with less stress.",
+        "example2Zh": "我偏好壓力較小的簡單生活方式。"
+      }
+    ],
+    "grammar": {
+      "title": "before 的詞性與句型",
+      "explanation": "同學好！「before」在國中英文裡有兩種常見用法：\n1. 當「介系詞 (prep.)」用時：後面直接接動名词（V-ing）或名詞，表示「在……之前」（例如：before going to bed）。\n2. 當「連接詞 (conj.)」用時：後面接一個完整的子句（主詞＋動詞），表示「在……之前」（例如：before I go to bed）。",
+      "examples": [
+        {
+          "en": "Wash your hands before eating dinner.",
+          "zh": "吃晚餐前先洗手。（before 當介系詞，後接 V-ing）"
+        },
+        {
+          "en": "Please turn off the lights before you leave the room.",
+          "zh": "離開房間前請把燈關掉。（before 當連接詞，後接完整句子）"
+        },
+        {
+          "en": "She finished her homework before bedtime.",
+          "zh": "她在睡前寫完了功課。（before 後接名詞）"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "You should check your answers carefully ____ turning in the test paper.",
+          "options": [
+            "before",
+            "after",
+            "when",
+            "while"
+          ],
+          "answer": 0,
+          "explain": "空格後方接的是動名詞短語 turning in（交卷），表示在交卷「之前」應該仔細檢查答案，故選介系詞 before。",
+          "similar": {
+            "q": "Make sure to lock the door ____ you go out.",
+            "options": [
+              "before",
+              "during",
+              "after",
+              "until"
+            ],
+            "answer": 0,
+            "explain": "空格後方接的是完整句子 you go out（你出去），表示在出去「之前」要確定鎖門，故選連接詞 before。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "日常生活",
+      "title": "A Simple and Busy Day",
+      "content": "Every morning, I wake up early and try to build a good habit for the day. Before going to school, I always eat a simple breakfast with my family. On Christmas Eve last year, we stayed at home and talked about our wishes, which gave me a warm sense of belonging. Teamwork is integral to my school life, especially when my classmates and I prepare for big projects together. After a busy day, returning home always makes me feel relaxed.",
+      "vocab": [
+        {
+          "word": "wake up",
+          "pos": "phr.",
+          "kk": "[wek ʌp]",
+          "zh": "醒來"
+        },
+        {
+          "word": "breakfast",
+          "pos": "n.",
+          "kk": "[ˋbrɛkfəst]",
+          "zh": "早餐"
+        },
+        {
+          "word": "wish",
+          "pos": "n.",
+          "kk": "[wɪʃ]",
+          "zh": "願望"
+        },
+        {
+          "word": "warm",
+          "pos": "adj.",
+          "kk": "[wɔrm]",
+          "zh": "溫暖的"
+        },
+        {
+          "word": "project",
+          "pos": "n.",
+          "kk": "[ˋprɑdʒɛkt]",
+          "zh": "專案、計畫"
+        }
+      ],
+      "translation": "每天早上，我都很早醒來，並試著為今天建立一個好習慣。在上學之前，我都和家人一起吃簡單的早餐。去年聖誕夜，我們待在家裡談論各自的願望，這給了我溫暖的歸屬感。團隊合作是我學校生活不可或缺的一部分，特別是當我和同學一起準備大型專案時。經過忙碌的一天，回到家總是讓我感到放鬆。",
+      "quiz": [
+        {
+          "q": "What does the writer usually do before going to school?",
+          "options": [
+            "Eat a simple breakfast with family",
+            "Clean up the whole classroom",
+            "Buy Christmas gifts",
+            "Finish big projects alone"
+          ],
+          "answer": 0,
+          "explain": "短文中提到「Before going to school, I always eat a simple breakfast with my family.」，故選 A。"
+        }
+      ],
+      "summary": "作者透過分享早晨習慣、聖誕夜回憶與學校專案，展現出日常生活中的溫暖歸屬感。"
+    }
   }
 ]
