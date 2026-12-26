@@ -5537,5 +5537,215 @@
       ],
       "summary": "作者透過分享早晨習慣、聖誕夜回憶與學校專案，展現出日常生活中的溫暖歸屬感。"
     }
+  },
+  {
+    "day": 20,
+    "date": "2026/12/27",
+    "vocab": [
+      {
+        "word": "hundred / thousand",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[ˋhʌndrəd] / [ˋthaʊznd]",
+        "zh": "百 / 千 (補充：數字單位)",
+        "example": "There are hundreds of students in the school.",
+        "exampleZh": "學校裡有數百名學生。",
+        "example2": "The new computer costs about thirty thousand dollars.",
+        "example2Zh": "這臺新電腦大約要三萬元。"
+      },
+      {
+        "word": "date of birth",
+        "source": "L5",
+        "pos": "n.phr.",
+        "kk": "[det ʌv bɝθ]",
+        "zh": "出生日期",
+        "example": "Please write down your name and date of birth on the paper.",
+        "exampleZh": "請在這張紙上寫下你的名字和出生日期。",
+        "example2": "I can never remember my best friend's date of birth.",
+        "example2Zh": "我總是記不住我最好朋友的出生日期。"
+      },
+      {
+        "word": "Moon Festival",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[mun ˋfɛstəvəl]",
+        "zh": "中秋節 (補充：節日)",
+        "example": "We usually eat mooncakes and pomelos during the Moon Festival.",
+        "exampleZh": "我們通常在中秋節吃月餅和柚子。",
+        "example2": "What are your plans for the Moon Festival this year?",
+        "example2Zh": "你今年中秋節有什麼計畫？"
+      },
+      {
+        "word": "Learning to verify information and pay attention to warning signs can greatly reduce the risk of falling victim to online scams.",
+        "source": "E4_MUST",
+        "pos": "sent.",
+        "kk": "[ˋlɝnɪŋ tu ˋvɛrəˌfaɪ ...]",
+        "zh": "學會查證資訊並注意警訊，可以大幅降低成為網路詐騙受害者的風險。(補充：115-E4 必備 #100 翻譯句（重點拼寫：verify, warning, victim）)",
+        "example": "Learning to verify information and pay attention to warning signs can greatly reduce the risk of falling victim to online scams.",
+        "exampleZh": "學會查證資訊並注意警訊，可以大幅降低成為網路詐騙受害者的風險。",
+        "example2": "It is important to learn to verify information and pay attention to warning signs.",
+        "example2Zh": "學會查證資訊並注意警訊是很重要的。"
+      },
+      {
+        "word": "uphold their traditions",
+        "source": "E4_MUST",
+        "pos": "v.phr.",
+        "kk": "[ʌpˋhold ðɛr trəˋdɪʃənz]",
+        "zh": "維護傳統 (補充：115-E4 必備 #78（英文要會拼：uphold）)",
+        "example": "People in the village always uphold their traditions.",
+        "exampleZh": "村裡的人總是維護他們的傳統。",
+        "example2": "It is our duty to uphold their traditions.",
+        "example2Zh": "維護他們的傳統是我們的責任。"
+      },
+      {
+        "word": "filter feeders",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ˋfɪltɚ ˋfidɚz]",
+        "zh": "濾食性動物 (補充：115-E4 認得 #65)",
+        "example": "Whales and clams are known as filter feeders.",
+        "exampleZh": "鯨魚和蛤蜊被稱為濾食性動物。",
+        "example2": "Filter feeders clean the ocean water by eating tiny bits of food.",
+        "example2Zh": "濾食性動物透過吃微小的食物碎屑來淨化海水。"
+      },
+      {
+        "word": "a reliable source",
+        "source": "E4_RECOG",
+        "pos": "n.phr.",
+        "kk": "[ə rɪˋlaɪəbəl sors]",
+        "zh": "可靠的消息來源 (補充：115-E4 認得 #8)",
+        "example": "Always check if the news comes from a reliable source.",
+        "exampleZh": "務必檢查新聞是否來自可靠的消息來源。",
+        "example2": "The journalist refused to name her reliable source.",
+        "example2Zh": "該記者拒絕透露她那可靠的消息來源。"
+      },
+      {
+        "word": "discover",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[dɪˋskʌvɚ]",
+        "zh": "發現、發覺",
+        "example": "Scientists want to discover new planets in space.",
+        "exampleZh": "科學家想要在太空中發現新的行星。",
+        "example2": "She discovered a new way to solve the math problem.",
+        "example2Zh": "她發現了一個解決這道數學題的新方法。"
+      },
+      {
+        "word": "knowledge",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋnɑlɪdʒ]",
+        "zh": "知識、學問",
+        "example": "Reading books can help us get more knowledge.",
+        "exampleZh": "閱讀書籍可以幫助我們獲得更多知識。",
+        "example2": "He has a lot of knowledge about science.",
+        "example2Zh": "他擁有許多關於科學的知識。"
+      },
+      {
+        "word": "improve",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[ɪmˋpruv]",
+        "zh": "改善、增進",
+        "example": "You need to practice more to improve your English.",
+        "exampleZh": "你需要多練習來增進你的英文。",
+        "example2": "The weather improved in the afternoon.",
+        "example2Zh": "下午的天氣變好了。"
+      }
+    ],
+    "grammar": {
+      "title": "使役動詞 (make, have, let) 的用法",
+      "explanation": "各位同學好！在國中會考中，使役動詞 make（迫使）、have（叫、使）、let（讓）超級愛考！它們的後面接了另一個人或受詞之後，主要動詞要用「原形動詞」（如果是被動關係則用過去分詞，國中常考主動）。記住口訣：使役動詞三兄弟，後面原形動詞跟著你！",
+      "examples": [
+        {
+          "en": "Mom makes me clean my room every weekend.",
+          "zh": "媽媽每個週末叫我打掃房間。"
+        },
+        {
+          "en": "The teacher had us read the text before class.",
+          "zh": "老師叫我們在課前讀這篇文章。"
+        },
+        {
+          "en": "Let me help you with your science homework.",
+          "zh": "讓我來幫你做自然作業。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The funny movie always makes people ____.",
+          "options": [
+            "laugh",
+            "to laugh",
+            "laughing",
+            "laughed"
+          ],
+          "answer": 0,
+          "explain": "「make」是使役動詞，表示「使、讓」，後面接原形動詞，所以選 (A) laugh。",
+          "similar": {
+            "q": "Our English teacher lets us ____ in class sometimes.",
+            "options": [
+              "to sing",
+              "sing",
+              "singing",
+              "sang"
+            ],
+            "answer": 1,
+            "explain": "「let」也是使役動詞，後面必須接原形動詞 sing。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "科學",
+      "title": "The Wonder of Science",
+      "content": "Science plays a very important role in our daily lives. From the moment we check the weather on our digital devices to the moment we look up at the starry night sky, science is all around us. Scientists work hard every day to discover new things and gather knowledge. They always look for a reliable source of information and verify facts carefully to make sure they are correct. Sometimes, they even study fascinating creatures like filter feeders in the ocean to understand life better. Learning science not only helps us improve our world but also allows us to uphold our traditions of curiosity and exploration.",
+      "vocab": [
+        {
+          "word": "role",
+          "pos": "n.",
+          "kk": "[rol]",
+          "zh": "角色、作用"
+        },
+        {
+          "word": "starry",
+          "pos": "adj.",
+          "kk": "[ˋstɑrɪ]",
+          "zh": "滿天星斗的"
+        },
+        {
+          "word": "gather",
+          "pos": "v.",
+          "kk": "[ˋɡæðɚ]",
+          "zh": "收集、聚集"
+        },
+        {
+          "word": "creature",
+          "pos": "n.",
+          "kk": "[ˋkritʃɚ]",
+          "zh": "生物"
+        },
+        {
+          "word": "curiosity",
+          "pos": "n.",
+          "kk": "[ͭkjʊrɪˋɑsətɪ]",
+          "zh": "好奇心"
+        }
+      ],
+      "translation": "科學在我們的日常生活中扮演著非常重要的角色。從我們在數位裝置上查看天氣的那一刻起，到我們仰望滿天星斗的夜空，科學無處不在。科學家們每天努力工作以發現新事物並收集知識。他們總是尋找可靠的消息來源並仔細查證事實以確保其正確性。有時候，他們甚至研究海洋中像濾食性動物這樣迷人的生物，以更好地理解生命。學習科學不僅幫助我們改善世界，也讓我們得以維護好奇心與探索的傳統。",
+      "quiz": [
+        {
+          "q": "According to the article, what do scientists do to make sure facts are correct?",
+          "options": [
+            "They ignore warning signs.",
+            "They verify facts carefully.",
+            "They ask filter feeders.",
+            "They stay away from digital devices."
+          ],
+          "answer": 1,
+          "explain": "根據文章內容「and verify facts carefully to make sure they are correct」，科學家會仔細查證事實以確保正確。"
+        }
+      ],
+      "summary": "科學充斥在我們的日常生活中，科學家透過查證資訊與探索自然來改善世界並傳承精神。"
+    }
   }
 ]
