@@ -5747,5 +5747,215 @@
       ],
       "summary": "科學充斥在我們的日常生活中，科學家透過查證資訊與探索自然來改善世界並傳承精神。"
     }
+  },
+  {
+    "day": 21,
+    "date": "2026/12/28",
+    "vocab": [
+      {
+        "word": "think about",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[θɪŋk əˋbaʊt]",
+        "zh": "仔細考慮；深入思考；補充：後接 V-ing / 名詞",
+        "example": "You need to think about your future before making a choice.",
+        "exampleZh": "在做選擇之前，你需要仔細考慮你的未來。",
+        "example2": "She is thinking about studying abroad next year.",
+        "example2Zh": "她正在考慮明年出國留學。"
+      },
+      {
+        "word": "Dragon Boat Festival",
+        "source": "L5",
+        "pos": "n. phr.",
+        "kk": "[ˋdrægən bot ˋfɛstəvəl]",
+        "zh": "端午節；補充：節日",
+        "example": "We always eat rice dumplings during the Dragon Boat Festival.",
+        "exampleZh": "我們總是在端午節吃粽子。",
+        "example2": "The Dragon Boat Festival is an important traditional holiday in Taiwan.",
+        "example2Zh": "端午節是台灣一個重要的傳統節日。"
+      },
+      {
+        "word": "photographer",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[fəˋtɑgrəfɚ]",
+        "zh": "攝影師",
+        "example": "The photographer took many beautiful pictures of the wild animals.",
+        "exampleZh": "那位攝影師拍了許多野生動物的美麗照片。",
+        "example2": "He wants to be a professional photographer when he grows up.",
+        "example2Zh": "他長大後想成為一名專業的攝影師。"
+      },
+      {
+        "word": "from different perspectives",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[frɑm ˋdɪfərənt pɚˋspɛktɪvz]",
+        "zh": "從不同的角度；補充：115-E4 必備 #97（英文要會拼：perspectives）",
+        "example": "We should look at the problem from different perspectives.",
+        "exampleZh": "我們應該從不同的角度來看這個問題。",
+        "example2": "Listening to others helps us see things from different perspectives.",
+        "example2Zh": "傾聽他人有助於我們從不同的角度看待事情。"
+      },
+      {
+        "word": "reject modern conveniences",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[rɪˋdʒɛkt ˋmɑdɚn kənˋvinjənsɪz]",
+        "zh": "拒絕現代便利設施；補充：115-E4 必備 #72（英文要會拼：reject）",
+        "example": "Some people choose to live in the countryside and reject modern conveniences.",
+        "exampleZh": "有些人選擇住在鄉下並拒絕現代便利設施。",
+        "example2": "It is hard for most young people to reject modern conveniences today.",
+        "example2Zh": "對大多數現代年輕人來說，要拒絕現代便利設施是很難的。"
+      },
+      {
+        "word": "lower-latitude waters",
+        "source": "E4_RECOG",
+        "pos": "n. phr.",
+        "kk": "[ˋloɚ ˋlætə͵tud ˋwɔtɚz]",
+        "zh": "低緯度水域；補充：115-E4 認得 #69",
+        "example": "Whales often swim to lower-latitude waters during the winter.",
+        "exampleZh": "鯨魚經常在冬天游到低緯度水域。",
+        "example2": "The temperature of lower-latitude waters is usually higher.",
+        "example2Zh": "低緯度水域的溫度通常較高。"
+      },
+      {
+        "word": "an intimate relationship",
+        "source": "E4_RECOG",
+        "pos": "n. phr.",
+        "kk": "[ən ˋɪntəmɪt rɪˋleʃən͵ʃɪp]",
+        "zh": "親密的關係；補充：115-E4 認得 #26",
+        "example": "Dogs and humans have shared an intimate relationship for thousands of years.",
+        "exampleZh": "狗和人類已經分享了數千年的親密關係。",
+        "example2": "Building an intimate relationship takes time and trust.",
+        "example2Zh": "建立親密的關係需要時間與信任。"
+      },
+      {
+        "word": "forest",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋfɔrɪst]",
+        "zh": "森林",
+        "example": "Many wild animals live in this green forest.",
+        "exampleZh": "許多野生動物住在這座綠色的森林裡。",
+        "example2": "We should protect the forest and plant more trees.",
+        "example2Zh": "我們應該保護森林並種植更多的樹。"
+      },
+      {
+        "word": "danger",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋdendʒɚ]",
+        "zh": "危險",
+        "example": "The little boy did not realize he was in danger.",
+        "exampleZh": "那個小男孩沒有意識到他身處危險之中。",
+        "example2": "Firefighters often put themselves in danger to save others.",
+        "example2Zh": "消防員常把自己置於危險之中來拯救他人。"
+      },
+      {
+        "word": "safe",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[sef]",
+        "zh": "安全的",
+        "example": "Please stay home and keep safe during the typhoon.",
+        "exampleZh": "颱風天請待在家裡保持安全。",
+        "example2": "Is it safe to drink this water?",
+        "example2Zh": "喝這水安全嗎？"
+      }
+    ],
+    "grammar": {
+      "title": "使役動詞 (make, have, let) 的用法",
+      "explanation": "同學好！「使役動詞」就是「叫某人做某事」的意思。最常考的三個字是 make（強迫）、have（叫/安排）、let（讓）。它們後面接人稱受詞時，要用「原形動詞 (V)」喔！如果主動改被動，或用 get，規則會不太一樣，但國中會考最愛考的就是後面直接加原形動詞！",
+      "examples": [
+        {
+          "en": "My mother makes me clean my room every weekend.",
+          "zh": "我媽媽每個週末叫我打掃房間。"
+        },
+        {
+          "en": "The teacher had the students write a report.",
+          "zh": "老師叫學生們寫一份報告。"
+        },
+        {
+          "en": "Let me help you think about this question.",
+          "zh": "讓我幫你思考這個問題。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The boss made his workers ____ overtime without extra pay, which made everyone angry.",
+          "options": [
+            "work",
+            "to work",
+            "working",
+            "worked"
+          ],
+          "answer": 0,
+          "explain": "make 是使役動詞，後面接人稱受詞（his workers）時，要用原形動詞（work），所以選 A。",
+          "similar": {
+            "q": "My father wouldn't let me ____ out late on school nights.",
+            "options": [
+              "stay",
+              "to stay",
+              "staying",
+              "stayed"
+            ],
+            "answer": 0,
+            "explain": "let 也是使役動詞，後面接受詞 me 之後，必須用原形動詞 stay。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "動物",
+      "title": "Our Animal Friends in the Forest",
+      "content": "Animals in the forest have an intimate relationship with nature. When we think about wild animals, we often see them from different perspectives. Some people like to watch them through the camera of a professional photographer. However, some human activities put these creatures in danger. To protect our planet, we should never reject modern conveniences in a smart way, but we must learn to live safely with animals. Let's work together to save their homes.",
+      "vocab": [
+        {
+          "word": "nature",
+          "pos": "n.",
+          "kk": "[ˋnetʃɚ]",
+          "zh": "大自然"
+        },
+        {
+          "word": "wild",
+          "pos": "adj.",
+          "kk": "[waɪld]",
+          "zh": "野生的"
+        },
+        {
+          "word": "creature",
+          "pos": "n.",
+          "kk": "[ˋkritʃɚ]",
+          "zh": "生物"
+        },
+        {
+          "word": "home",
+          "pos": "n.",
+          "kk": "[hom]",
+          "zh": "家園"
+        },
+        {
+          "word": "together",
+          "pos": "adv.",
+          "kk": "[təˋgɛðɚ]",
+          "zh": "一起"
+        }
+      ],
+      "translation": "森林裡的動物與大自然有著親密的關係。當我們思考野生動物時，我們經常從不同的角度看待牠們。有些人喜歡透過專業攝影師的鏡頭來觀賞牠們。然而，一些人類活動將這些生物置於危險之中。為了保護我們的地球，我們不一定要以極端方式拒絕現代便利，但我們必須學會與動物安全共存。讓我們一起努力拯救牠們的家園。",
+      "quiz": [
+        {
+          "q": "What do animals in the forest share with nature according to the text?",
+          "options": [
+            "An intimate relationship",
+            "A business contract",
+            "Modern conveniences",
+            "A dangerous camera"
+          ],
+          "answer": 0,
+          "explain": "短文第一句提到「Animals in the forest have an intimate relationship with nature.」，故選 A。"
+        }
+      ],
+      "summary": "我們應從不同角度關懷森林動物，並與大自然和平共存以保護地球。"
+    }
   }
 ]
