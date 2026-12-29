@@ -5957,5 +5957,215 @@
       ],
       "summary": "我們應從不同角度關懷森林動物，並與大自然和平共存以保護地球。"
     }
+  },
+  {
+    "day": 22,
+    "date": "2026/12/30",
+    "vocab": [
+      {
+        "word": "be in luck",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[bi ɪn lʌk]",
+        "zh": "運氣好；補充：反義：out of luck",
+        "example": "You are in luck because there is one ticket left.",
+        "exampleZh": "你真走運，因為還剩下一張票。",
+        "example2": "If we leave now, we'll be in luck and catch the bus.",
+        "example2Zh": "如果我們現在離開，就會運氣好趕上公車。"
+      },
+      {
+        "word": "domestic animal",
+        "source": "L5",
+        "pos": "n. phr.",
+        "kk": "[dəˋmɛstɪk ˋænəməl]",
+        "zh": "家養動物；補充：反義：wild animal",
+        "example": "A dog is a common domestic animal that people keep at home.",
+        "exampleZh": "狗是人們養在家裡常見的家養動物。",
+        "example2": "Cows and sheep are useful domestic animals for farmers.",
+        "example2Zh": "乳牛和綿羊是對農夫很有用的家養動物。"
+      },
+      {
+        "word": "Chinese New Year",
+        "source": "L5",
+        "pos": "n. phr.",
+        "kk": "[tʃaɪˋniz nju jɪr]",
+        "zh": "春節；補充：節日",
+        "example": "Families always get together to have a big dinner during Chinese New Year.",
+        "example2": "Children love Chinese New Year because they can get red envelopes.",
+        "exampleZh": "孩子們很喜歡春節，因為他們可以拿到紅包。",
+        "example2Zh": "家人們總是在春節期間聚在一起吃大餐。"
+      },
+      {
+        "word": "spark heated debates",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[spɑrk ˋhitɪd dɪˋbets]",
+        "zh": "引發激烈辯論；補充：115-E4 必備 #13（英文要會拼：spark）",
+        "example": "The new rule about school uniforms sparked heated debates among students.",
+        "exampleZh": "關於校服的新規定在學生之間引發了激烈的辯論。",
+        "example2": "The movie's surprising ending sparked heated debates online.",
+        "example2Zh": "這部電影令人驚訝的結局在網路上引發了激烈的辯論。"
+      },
+      {
+        "word": "work around the clock",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[wɝk əˋraʊnd ðə klɑk]",
+        "zh": "全天候工作；補充：115-E4 必備 #14（英文要會拼：clock）",
+        "example": "The doctors and nurses worked around the clock to save the patients.",
+        "exampleZh": "醫生和護理師們日夜不停地工作以拯救病患。",
+        "example2": "Rescue teams worked around the clock after the earthquake.",
+        "example2Zh": "地震過後，救援團隊全天候進行搜救。"
+      },
+      {
+        "word": "bishops",
+        "source": "E4_RECOG",
+        "pos": "n.",
+        "kk": "[ˋbɪʃəps]",
+        "zh": "主教；補充：115-E4 認得 #85",
+        "example": "The bishops gathered in the church for an important meeting.",
+        "exampleZh": "主教們聚集在教堂裡參加一場重要的會議。",
+        "example2": "He talked with the church bishops about the community project.",
+        "example2Zh": "他與教會的主教們談論了社區計畫。"
+      },
+      {
+        "word": "individually",
+        "source": "E4_RECOG",
+        "pos": "adv.",
+        "kk": "[ˌɪndəˋvɪdʒuəli]",
+        "zh": "個別地；補充：115-E4 認得 #13",
+        "example": "The teacher checked each student's homework individually.",
+        "exampleZh": "老師逐一檢查每個學生的作業。",
+        "example2": "We need to look at these problems individually.",
+        "example2Zh": "我們需要逐一檢視這些問題。"
+      },
+      {
+        "word": "celebrate",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[ˋsɛlə͵bret]",
+        "zh": "慶祝",
+        "example": "We are going to celebrate my grandma's birthday this weekend.",
+        "exampleZh": "我們這個週末要慶祝我奶奶的生日。",
+        "example2": "People sing and dance to celebrate the happy festival.",
+        "example2Zh": "人們唱歌跳舞來慶祝這個快樂的節日。"
+      },
+      {
+        "word": "market",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋmɑrkɪt]",
+        "zh": "市場",
+        "example": "Mom goes to the traditional market to buy fresh vegetables every morning.",
+        "exampleZh": "媽媽每天早上都去傳統市場買新鮮蔬菜。",
+        "example2": "The night market is famous for its delicious local food.",
+        "example2Zh": "這個夜市以美味的在地小吃而聞名。"
+      },
+      {
+        "word": "culture",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋkʌltʃɚ]",
+        "zh": "文化",
+        "example": "Learning a new language helps us understand a different culture.",
+        "exampleZh": "學習新語言有助於我們理解不同的文化。",
+        "example2": "Every country has its own unique food culture.",
+        "example2Zh": "每個國家都有自己獨特的飲食文化。"
+      }
+    ],
+    "grammar": {
+      "title": "使役動詞 (make, have, let) 的用法",
+      "explanation": "各位同學好！當我們要表達「讓某人做某事」時，常用使役動詞 make, have, let。它們後面接人稱受詞時，必須使用「原形動詞」喔！特別注意：如果是被動語態或感官動詞概念不同，但國中會考最愛考的就是 make/have/let + 受詞 + 原形動詞（V.）。",
+      "examples": [
+        {
+          "en": "Mom makes me clean my room every weekend.",
+          "zh": "媽媽每個週末都叫我打掃房間。"
+        },
+        {
+          "en": "The teacher had the students read the article aloud.",
+          "zh": "老師讓學生們把這篇文章朗讀出來。"
+        },
+        {
+          "en": "Let me help you with your heavy bag.",
+          "zh": "讓我來幫你拿這個重書包。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "My father often lets me ____ computer games after I finish my homework.",
+          "options": [
+            "play",
+            "plays",
+            "to play",
+            "playing"
+          ],
+          "answer": 0,
+          "explain": "句中的 lets 是使役動詞，後面接受詞 me 之後，要用「原形動詞」，所以選 play。",
+          "similar": {
+            "q": "The boss made the workers ____ overtime yesterday.",
+            "options": [
+              "work",
+              "working",
+              "to work",
+              "worked"
+            ],
+            "answer": 0,
+            "explain": "made 是使役動詞的過去式，後面接受詞後方一樣要用原形動詞 work。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "文化",
+      "title": "Celebrating Our Culture Together",
+      "content": "Culture is like a bridge that connects the past and the future. During Chinese New Year, families gather around to celebrate their traditions. People buy gifts at the busy market and prepare special food. Some domestic animals are even dressed up in festive styles. We share stories, eat together, and make sure our customs stay alive. Understanding our culture helps us know who we are and where we come from.",
+      "vocab": [
+        {
+          "word": "bridge",
+          "pos": "n.",
+          "kk": "[brɪdʒ]",
+          "zh": "橋樑"
+        },
+        {
+          "word": "connect",
+          "pos": "v.",
+          "kk": "[kəˋnɛkt]",
+          "zh": "連接"
+        },
+        {
+          "word": "tradition",
+          "pos": "n.",
+          "kk": "[trəˋdɪʃən]",
+          "zh": "傳統"
+        },
+        {
+          "word": "festive",
+          "pos": "adj.",
+          "kk": "[ˋfɛstɪv]",
+          "zh": "節日的、喜慶的"
+        },
+        {
+          "word": "custom",
+          "pos": "n.",
+          "kk": "[ˋkʌstəm]",
+          "zh": "習俗"
+        }
+      ],
+      "translation": "文化就像一座連接過去與未來的橋樑。在春節期間，家人們聚在一起慶祝他們的傳統。人們在熱鬧的市場買禮品並準備特殊的食物。有些家養動物甚至被裝扮成節日的風格。我們分享故事、一起用餐，並確保我們的習俗得以延續。理解我們的文化有助於我們了解自己是誰以及我們來自何方。",
+      "quiz": [
+        {
+          "q": "What is culture compared to in the passage?",
+          "options": [
+            "A busy market",
+            "A bridge connecting the past and the future",
+            "A domestic animal",
+            "A special holiday dinner"
+          ],
+          "answer": 1,
+          "explain": "文章第一句提到「Culture is like a bridge that connects the past and the future.」，因此答案是選項 B。"
+        }
+      ],
+      "summary": "文化是連接過去與未來的橋樑，透過慶祝傳統節日與分享習俗，能幫助我們了解自己的根源。"
+    }
   }
 ]
