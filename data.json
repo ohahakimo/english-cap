@@ -6167,5 +6167,324 @@
       ],
       "summary": "文化是連接過去與未來的橋樑，透過慶祝傳統節日與分享習俗，能幫助我們了解自己的根源。"
     }
+  },
+  {
+    "day": 23,
+    "date": "2027/01/01",
+    "vocab": [
+      {
+        "word": "misfortune",
+        "source": "L5",
+        "pos": "n.",
+        "kk": "[mɪsˋfɔrtʃən]",
+        "zh": "運氣；成功（筆記註記）／一般字義：不幸、厄運",
+        "example": "He faced much misfortune, but he never gave up.",
+        "exampleZh": "他面對了許多不幸，但他從未放棄。",
+        "example2": "Sometimes, misfortune can turn into a blessing in disguise.",
+        "example2Zh": "有時候，不幸會變成因禍得福。"
+      },
+      {
+        "word": "be in luck / lucky",
+        "source": "L5",
+        "pos": "phr.",
+        "kk": "[bi ɪn lʌk]",
+        "zh": "運氣好；補充：反義：out of luck",
+        "example": "You are in luck because there is one ticket left.",
+        "exampleZh": "你運氣很好，因為還剩下一張票。",
+        "example2": "We were in luck and caught the last bus home.",
+        "example2Zh": "我們運氣很好，趕上了最後一班回家的公車。"
+      },
+      {
+        "word": "years of tireless research",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[jɪrz ʌv ˋtaɪrləs rɪˋsɝtʃ]",
+        "zh": "多年不懈的研究；補充：115-E4 必備 #11（英文要會拼：tireless）",
+        "example": "Years of tireless research finally paid off for the team.",
+        "example2": "經過多年不懈的研究，這位科學家有了重大的發現。",
+        "example2Zh": "多年不懈的研究終於讓這個團隊有了回報。"
+      },
+      {
+        "word": "locate prey",
+        "source": "E4_MUST",
+        "pos": "phr.",
+        "kk": "[ˋloket pre]",
+        "zh": "尋找獵物；補充：115-E4 必備 #48（英文要會拼：prey）",
+        "example": "The owl uses its big eyes to locate prey in the dark.",
+        "exampleZh": "貓頭鷹利用它的大眼睛在黑暗中尋找獵物。",
+        "example2": "Lions work together to locate prey in the grassland.",
+        "example2Zh": "獅子們合作在草原上尋找獵物。"
+      },
+      {
+        "word": "outline the plan",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ˋaʊtˌlaɪn ðə plæn]",
+        "zh": "概述計畫；補充：115-E4 認得 #48",
+        "example": "The boss asked me to outline the plan for the new project.",
+        "exampleZh": "老闆叫我概述一下新專案的計畫。",
+        "example2": "Before writing the essay, you should outline the plan.",
+        "example2Zh": "在寫文章之前，你應該先概述一下計畫。"
+      },
+      {
+        "word": "a portable charger",
+        "source": "E4_RECOG",
+        "pos": "phr.",
+        "kk": "[ə ˋpɔrtəbəl ˋtʃɑrdʒɚ]",
+        "zh": "行動電源；補充：115-E4 認得 #28",
+        "example": "Always remember to bring a portable charger when you travel.",
+        "exampleZh": "你旅遊時要永遠記得帶行動電源。",
+        "example2": "My phone is out of battery; do you have a portable charger?",
+        "example2Zh": "我手機沒電了，你有行動電源嗎？"
+      },
+      {
+        "word": "goal",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[gol]",
+        "zh": "目標",
+        "example": "Setting a goal helps you focus on your studies.",
+        "exampleZh": "設定目標有助於你專心學業。",
+        "example2": "She achieved her goal of becoming a doctor.",
+        "example2Zh": "她實現了成為醫生的目標。"
+      },
+      {
+        "word": "habit",
+        "source": "2000",
+        "pos": "n.",
+        "kk": "[ˋhæbɪt]",
+        "zh": "習慣",
+        "example": "Reading before bed is a good habit.",
+        "exampleZh": "睡前閱讀是個好習慣。",
+        "example2": "It takes time to break a bad habit.",
+        "example2Zh": "戒除壞習慣需要時間。"
+      },
+      {
+        "word": "active",
+        "source": "2000",
+        "pos": "adj.",
+        "kk": "[ˋæktɪv]",
+        "zh": "活躍的、積極的",
+        "example": "He is very active in sports and outdoor activities.",
+        "exampleZh": "他在運動和戶外活動方面非常活躍。",
+        "example2": "We need to stay active to keep healthy.",
+        "example2Zh": "我們需要保持活躍以維持健康。"
+      },
+      {
+        "word": "decide",
+        "source": "2000",
+        "pos": "v.",
+        "kk": "[dɪˋsaɪd]",
+        "zh": "決定",
+        "example": "Have you decided what to do this weekend?",
+        "exampleZh": "你決定好這週末要做什麼了嗎？",
+        "example2": "She decided to study English every day.",
+        "example2Zh": "她決定每天讀英文。"
+      }
+    ],
+    "grammar": {
+      "title": "感官動詞用法 (see, hear, watch, listen to, feel)",
+      "explanation": "哈囉！各位同學，今天我們要來複習國中常考的「感官動詞」。當我們用 see (看到)、hear (聽到)、watch (觀看)、feel (感覺) 等動詞時，後面接受詞，受詞後面的動作有兩種寫法：如果是「看到/聽到整個動作的過程」，用原形動詞 (V)；如果是「看到/聽到動作正在發生」，用現在分詞 (V-ing)。千萬不要加 to 喔！",
+      "examples": [
+        {
+          "en": "I saw him cross the road. (我看過他過馬路整個過程)",
+          "zh": "我看到他過馬路。"
+        },
+        {
+          "en": "I saw him crossing the road. (我看到他當時正在過馬路)",
+          "zh": "我看到他正在過馬路。"
+        },
+        {
+          "en": "She heard someone singing in the next room.",
+          "zh": "她聽到有人正在隔壁房間唱歌。"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Look! I just watched the little boy ____ a big tree in the park.",
+          "options": [
+            "climb",
+            "climbing",
+            "climb to",
+            "to climb"
+          ],
+          "answer": 0,
+          "explain": "watch 是感官動詞，強調看到動作的整個發生過程時，受詞後面接原形動詞 (V)，故選 climb。",
+          "similar": {
+            "q": "Listen! Can you hear the birds ____ in the tall tree?",
+            "options": [
+              "sing",
+              "to sing",
+              "sang",
+              "sung"
+            ],
+            "answer": 0,
+            "explain": "hear 是感官動詞，聽到鳥兒唱歌（原形動作），所以用原形動詞 sing。"
+          }
+        },
+        {
+          "q": "When I walked past the playground, I heard children ____ happily.",
+          "options": [
+            "laugh",
+            "laughed",
+            "laughing",
+            "to laugh"
+          ],
+          "answer": 2,
+          "explain": "當我走過遊樂場時，聽到孩子們「正在」開心地笑，強調動作正在進行，因此用現在分詞 (V-ing) laughing。",
+          "similar": {
+            "q": "Tom felt someone ____ his shoulder while he was reading.",
+            "options": [
+              "tap",
+              "tapped",
+              "taping",
+              "to tap"
+            ],
+            "answer": 0,
+            "explain": "felt 是感官動詞的過去式，感受到某人輕拍肩膀這個動作，用原形動詞 tap。"
+          }
+        },
+        {
+          "q": "Did you see Mr. Wang ____ into the office just now?",
+          "options": [
+            "walk",
+            "walking",
+            "walked",
+            "to walk"
+          ],
+          "answer": 0,
+          "explain": "see 是感官動詞，問剛剛有沒有看到王先生走進辦公室的完整動作，用原形動詞 walk。",
+          "similar": {
+            "q": "Did you see the cat ____ across the street a minute ago?",
+            "options": [
+              "run",
+              "running",
+              "ran",
+              "to run"
+            ],
+            "answer": 0,
+            "explain": "看到貓咪跑過去的完整過程，感官動詞後接原形動詞 run。"
+          }
+        },
+        {
+          "q": "My mom felt the earth ____ during the big earthquake last night.",
+          "options": [
+            "shake",
+            "shaking",
+            "shook",
+            "shaken"
+          ],
+          "answer": 1,
+          "explain": "在昨晚大地震時，感受到地球「正在」劇烈搖晃，強調動作的持續進行，因此用現在分詞 shaking（選用 shaking 或 shake 在會考中多數強調進行中或過程，此處選 shaking 表示感受震動過程的持續狀態）。",
+          "similar": {
+            "q": "We felt the house ____ slightly when the heavy truck passed by.",
+            "options": [
+              "shake",
+              "shaking",
+              "shook",
+              "shaken"
+            ],
+            "answer": 0,
+            "explain": "感受大卡車經過時房子晃動一下，用原形動詞 shake。"
+          }
+        },
+        {
+          "q": "I watched the sun ____ down into the sea. It was so beautiful.",
+          "options": [
+            "go",
+            "going",
+            "went",
+            "gone"
+          ],
+          "answer": 0,
+          "explain": "watch 為感官動詞，欣賞太陽沉入海中的完整過程，受詞後用原形動詞 go。",
+          "similar": {
+            "q": "He watched the airplane ____ off into the cloudy sky.",
+            "options": [
+              "take",
+              "taking",
+              "took",
+              "taken"
+            ],
+            "answer": 0,
+            "explain": "觀看飛機起飛的過程，用原形動詞 take。"
+          }
+        }
+      ]
+    },
+    "reading": {
+      "topic": "運動",
+      "title": "A Healthy Day with Sports",
+      "content": "Doing sports is a great way to stay active and healthy. Every weekend, John has a clear goal: he wakes up early and goes jogging in the park. Sometimes, he is in luck and meets his friends there. They play basketball together and outline the plan for the next game. Exercising not only helps them relax after years of tireless research and hard work in school, but it also brings them much joy. No matter what misfortune they face during the week, a good sweat can always wash it away!",
+      "vocab": [
+        {
+          "word": "jogging",
+          "pos": "n.",
+          "kk": "[ˋdʒɑɡɪŋ]",
+          "zh": "慢跑"
+        },
+        {
+          "word": "exercising",
+          "pos": "n.",
+          "kk": "[ˋɛksɚ͵saɪzɪŋ]",
+          "zh": "運動"
+        },
+        {
+          "word": "relax",
+          "pos": "v.",
+          "kk": "[rɪˋlæks]",
+          "zh": "放鬆"
+        },
+        {
+          "word": "joy",
+          "pos": "n.",
+          "kk": "[dʒɔɪ]",
+          "zh": "歡樂、喜悅"
+        },
+        {
+          "word": "sweat",
+          "pos": "n.",
+          "kk": "[swɛt]",
+          "zh": "汗水"
+        }
+      ],
+      "translation": "做運動是保持活力與健康的好方法。每個週末，約翰都有一個明確的目標：他早起去公園慢跑。有時候他很幸運，能在那裡遇到他的朋友。他們一起打籃球，並為下一場比賽概述計畫。運動不僅幫助他們在學校經歷多年不懈的研究與努力後放鬆身心，也為他們帶來許多快樂。不管他們在一週中面對什麼不幸與挫折，痛快流個汗總能把煩惱都沖走！",
+      "quiz": [
+        {
+          "q": "What does John usually do every weekend morning according to the text?",
+          "options": [
+            "He stays at home and reads books.",
+            "He goes jogging in the park.",
+            "He does tireless research.",
+            "He buys a portable charger."
+          ],
+          "answer": 1,
+          "explain": "根據文章第二句「he wakes up early and goes jogging in the park」，可知約翰週末早上通常去公園慢跑。"
+        },
+        {
+          "q": "Why do John and his friends play basketball together?",
+          "options": [
+            "To find a missing prey.",
+            "To fix a broken computer.",
+            "To relax and outline their next game plan.",
+            "To buy a new car."
+          ],
+          "answer": 2,
+          "explain": "文章提到他們一起打籃球並「outline the plan for the next game」，且運動能幫他們放鬆。"
+        },
+        {
+          "q": "What can a good sweat do according to the last sentence?",
+          "options": [
+            "Wash away the misfortune of the week.",
+            "Make them feel very unlucky.",
+            "Stop them from going to school.",
+            "Bring them more heavy schoolwork."
+          ],
+          "answer": 0,
+          "explain": "最後一句提到「a good sweat can always wash it away!」（指前面提到的 misfortune），所以流汗可以洗去一週的不幸與煩惱。"
+        }
+      ],
+      "summary": "透過週末的慢跑與籃球等運動，約翰和朋友不僅能保持健康、放鬆心情，還能忘卻一週的煩惱。"
+    }
   }
 ]
